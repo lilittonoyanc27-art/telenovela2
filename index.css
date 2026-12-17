@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", "Noto Serif Armenian", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Armenian", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-burgundy-950: #24060D;
+  --color-burgundy-900: #3A0A16;
+  --color-burgundy-800: #551020;
+  --color-burgundy-700: #7A1628;
+  --color-burgundy-600: #961E33;
+  --color-gold-600: #A8731A;
+  --color-gold-500: #C88E26;
+  --color-gold-400: #E0AC43;
+  --color-gold-300: #F3C969;
+  --color-amber-600: #D46522;
+  --color-cream-50: #FFFDF8;
+  --color-cream-100: #FAF3E6;
+  --color-cream-200: #F2E4CC;
+  --color-cream-300: #E5CFAF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16.5px;
+    scroll-behavior: smooth;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      font-size: 18px;
+    }
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 35mm cinema film sprocket border accent */
+.film-strip-edge {
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(243, 201, 105, 0.35) 0px,
+    rgba(243, 201, 105, 0.35) 14px,
+    transparent 14px,
+    transparent 28px
+  );
+  background-size: 28px 6px;
+  background-repeat: repeat-x;
+}
+
+/* 3D Flashcard Flip */
+.flashcard-scene {
+  perspective: 1200px;
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.flashcard-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+}
+
+/* Subtle custom scrollbars for cinema transcript panels */
+.cinema-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.cinema-scroll::-webkit-scrollbar-track {
+  background: rgba(58, 10, 22, 0.06);
+  border-radius: 9999px;
+}
+
+.cinema-scroll::-webkit-scrollbar-thumb {
+  background: rgba(122, 22, 40, 0.32);
+  border-radius: 9999px;
+}
+
+.cinema-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(122, 22, 40, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flashcard-inner {
+    transition: none;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

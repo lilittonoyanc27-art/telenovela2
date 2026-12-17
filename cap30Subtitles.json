@@ -1,0 +1,7106 @@
+[
+  {
+    "id": "c30-0001",
+    "episode": 30,
+    "timecode": "1:12",
+    "start": 72,
+    "end": 78.5,
+    "es": "La verdad...",
+    "hy": "Ճշմարտությունը..."
+  },
+  {
+    "id": "c30-0002",
+    "episode": 30,
+    "timecode": "1:21",
+    "start": 81,
+    "end": 87.5,
+    "es": "¡Suscríbete!",
+    "hy": "Բաժանորդագրվի՛ր։",
+    "unclear": true
+  },
+  {
+    "id": "c30-0003",
+    "episode": 30,
+    "timecode": "2:03",
+    "start": 123,
+    "end": 123.75,
+    "es": "¡Mili, pará!",
+    "hy": "Միլի՛, կանգ առ։"
+  },
+  {
+    "id": "c30-0004",
+    "episode": 30,
+    "timecode": "2:03",
+    "start": 123.75,
+    "end": 124.5,
+    "es": "¡Mili!",
+    "hy": "Միլի՛։"
+  },
+  {
+    "id": "c30-0005",
+    "episode": 30,
+    "timecode": "2:04",
+    "start": 124,
+    "end": 128,
+    "es": "¡Mili, no te escapes, por favor!",
+    "hy": "Միլի՛, մի փախիր, խնդրում եմ։",
+    "grammar": "Imperativo negativo — Արգելական հրամայական, որը կազմվում է «no + Presente de subjuntivo» բանաձևով։"
+  },
+  {
+    "id": "c30-0006",
+    "episode": 30,
+    "timecode": "2:08",
+    "start": 128,
+    "end": 130,
+    "es": "No, pará, no, pará, porque me vas a matar.",
+    "hy": "Ոչ, կանգ առ, կանգ առ, թե չէ ինձ կսպանես։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0007",
+    "episode": 30,
+    "timecode": "2:10",
+    "start": 130,
+    "end": 132,
+    "es": "Si me seguís pegando, me vas a lastimar de verdad, ¿ok?",
+    "hy": "Եթե շարունակես ինձ խփել, իսկապես կվնասես ինձ, լա՞վ։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0008",
+    "episode": 30,
+    "timecode": "2:12",
+    "start": 132,
+    "end": 133.5,
+    "es": "¿En serio?",
+    "hy": "Լո՞ւրջ։"
+  },
+  {
+    "id": "c30-0009",
+    "episode": 30,
+    "timecode": "2:13",
+    "start": 133,
+    "end": 134.5,
+    "es": "Y claro, hermano, me pegaste.",
+    "hy": "Իհարկե, եղբայր, ինձ խփեցիր։"
+  },
+  {
+    "id": "c30-0010",
+    "episode": 30,
+    "timecode": "2:14",
+    "start": 134,
+    "end": 137,
+    "es": "Ya me vas a mandar al hospital si me seguís pegando.",
+    "hy": "Եթե շարունակես ինձ խփել, արդեն հիվանդանոց ես ուղարկելու։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0011",
+    "episode": 30,
+    "timecode": "2:17",
+    "start": 137,
+    "end": 138.5,
+    "es": "Bueno, está bien, Gamusa.",
+    "hy": "Լավ, բավական է, Գամուսա։"
+  },
+  {
+    "id": "c30-0012",
+    "episode": 30,
+    "timecode": "2:18",
+    "start": 138,
+    "end": 139.5,
+    "es": "Está bien, nada, tranquilo.",
+    "hy": "Լավ, ոչինչ, հանգստացիր։"
+  },
+  {
+    "id": "c30-0013",
+    "episode": 30,
+    "timecode": "2:19",
+    "start": 139,
+    "end": 140.5,
+    "es": "Gracias, mi héroe.",
+    "hy": "Շնորհակալություն, իմ հերոս։"
+  },
+  {
+    "id": "c30-0014",
+    "episode": 30,
+    "timecode": "2:20",
+    "start": 140,
+    "end": 142,
+    "es": "Está bien, yo me voy.",
+    "hy": "Լավ, ես գնում եմ։"
+  },
+  {
+    "id": "c30-0015",
+    "episode": 30,
+    "timecode": "2:22",
+    "start": 142,
+    "end": 146,
+    "es": "Pero vos, mucho ojito.",
+    "hy": "Բայց դու շատ զգույշ եղիր։"
+  },
+  {
+    "id": "c30-0016",
+    "episode": 30,
+    "timecode": "2:26",
+    "start": 146,
+    "end": 149,
+    "es": "Me llego a enterar de que le tocaste un pelo a la Mili,",
+    "hy": "Եթե հանկարծ իմանամ, որ Միլիի գլխից մի մազ ես պակասեցրել,"
+  },
+  {
+    "id": "c30-0017",
+    "episode": 30,
+    "timecode": "2:29",
+    "start": 149,
+    "end": 151,
+    "es": "y yo vengo y te fajo otra vez.",
+    "hy": "ես կգամ ու նորից քեզ ծեծ կտամ։",
+    "note": "«Fajar» (արգենտինյան խոսակցական) — Ծեծել, հարվածել։"
+  },
+  {
+    "id": "c30-0018",
+    "episode": 30,
+    "timecode": "2:31",
+    "start": 151,
+    "end": 152.5,
+    "es": "¿Me entendiste?",
+    "hy": "Հասկացա՞ր ինձ։"
+  },
+  {
+    "id": "c30-0019",
+    "episode": 30,
+    "timecode": "2:32",
+    "start": 152,
+    "end": 154,
+    "es": "Te reviento.",
+    "hy": "Ջարդուխուրդ կանեմ քեզ։"
+  },
+  {
+    "id": "c30-0020",
+    "episode": 30,
+    "timecode": "2:34",
+    "start": 154,
+    "end": 156,
+    "es": "Sí, Gamusa.",
+    "hy": "Այո, Գամուսա։"
+  },
+  {
+    "id": "c30-0021",
+    "episode": 30,
+    "timecode": "2:36",
+    "start": 156,
+    "end": 158,
+    "es": "Para vos, señor Gamusa.",
+    "hy": "Քեզ համար՝ պարոն Գամուսա։"
+  },
+  {
+    "id": "c30-0022",
+    "episode": 30,
+    "timecode": "2:38",
+    "start": 158,
+    "end": 161,
+    "es": "¿Ok?",
+    "hy": "Հասկացա՞ր։"
+  },
+  {
+    "id": "c30-0023",
+    "episode": 30,
+    "timecode": "2:41",
+    "start": 161,
+    "end": 162.5,
+    "es": "¿Ok?",
+    "hy": "Հասկացա՞ր։"
+  },
+  {
+    "id": "c30-0024",
+    "episode": 30,
+    "timecode": "2:42",
+    "start": 162,
+    "end": 168.5,
+    "es": "¿Me querés decir qué cuernos estás haciendo acá?",
+    "hy": "Կասե՞ս՝ գրողը տանի, ի՞նչ ես անում այստեղ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0025",
+    "episode": 30,
+    "timecode": "2:49",
+    "start": 169,
+    "end": 170.5,
+    "es": "¿Qué le pasa?",
+    "hy": "Ի՞նչ պատահեց ձեզ։"
+  },
+  {
+    "id": "c30-0026",
+    "episode": 30,
+    "timecode": "2:50",
+    "start": 170,
+    "end": 171.5,
+    "es": "¡No!",
+    "hy": "Ո՛չ։"
+  },
+  {
+    "id": "c30-0027",
+    "episode": 30,
+    "timecode": "2:51",
+    "start": 171,
+    "end": 172.5,
+    "es": "¡No!",
+    "hy": "Ո՛չ։"
+  },
+  {
+    "id": "c30-0028",
+    "episode": 30,
+    "timecode": "2:52",
+    "start": 172,
+    "end": 175,
+    "es": "¡No!",
+    "hy": "Ո՛չ։"
+  },
+  {
+    "id": "c30-0029",
+    "episode": 30,
+    "timecode": "2:55",
+    "start": 175,
+    "end": 179,
+    "es": "¡Pues, hija, no puedo!",
+    "hy": "Բայց չեմ կարող, նա չի կարող դուստրս լինել։"
+  },
+  {
+    "id": "c30-0030",
+    "episode": 30,
+    "timecode": "2:59",
+    "start": 179,
+    "end": 180.5,
+    "es": "No lo puedo creer.",
+    "hy": "Չեմ կարողանում հավատալ։",
+    "note": "«No puedo creerlo» — Չեմ կարող հավատալ։"
+  },
+  {
+    "id": "c30-0031",
+    "episode": 30,
+    "timecode": "3:00",
+    "start": 180,
+    "end": 186,
+    "es": "¿Por qué?",
+    "hy": "Ինչո՞ւ։"
+  },
+  {
+    "id": "c30-0032",
+    "episode": 30,
+    "timecode": "3:06",
+    "start": 186,
+    "end": 189,
+    "es": "Basta, esa es una palabra inmerecida.",
+    "hy": "Բավական է, դա անարժան խոսք է։"
+  },
+  {
+    "id": "c30-0033",
+    "episode": 30,
+    "timecode": "3:09",
+    "start": 189,
+    "end": 191,
+    "es": "Inmerecida es esta situación, ¿me entiende bien?",
+    "hy": "Անարժանը այս իրավիճակն է, ինձ լա՞վ եք հասկանում։"
+  },
+  {
+    "id": "c30-0034",
+    "episode": 30,
+    "timecode": "3:11",
+    "start": 191,
+    "end": 192.5,
+    "es": "Los chicos...",
+    "hy": "Երեխաները..."
+  },
+  {
+    "id": "c30-0035",
+    "episode": 30,
+    "timecode": "3:12",
+    "start": 192,
+    "end": 195,
+    "es": "Los chicos no son bastardos.",
+    "hy": "Երեխաները ապօրինածին չեն։"
+  },
+  {
+    "id": "c30-0036",
+    "episode": 30,
+    "timecode": "3:15",
+    "start": 195,
+    "end": 197,
+    "es": "A lo sumo son huérfanos.",
+    "hy": "Առավելագույնը՝ որբ են։"
+  },
+  {
+    "id": "c30-0037",
+    "episode": 30,
+    "timecode": "3:17",
+    "start": 197,
+    "end": 203.5,
+    "es": "Pero no es el caso de Mili porque se encontró al padre.",
+    "hy": "Բայց դա Միլիի դեպքը չէ, որովհետև նրա հայրը գտնվեց։"
+  },
+  {
+    "id": "c30-0038",
+    "episode": 30,
+    "timecode": "3:36",
+    "start": 216,
+    "end": 218,
+    "es": "¿Ya lo sabés?",
+    "hy": "Արդեն գիտե՞ս։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0039",
+    "episode": 30,
+    "timecode": "3:38",
+    "start": 218,
+    "end": 224.5,
+    "es": "Soltame, dale.",
+    "hy": "Բաց թող ինձ, արի։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0040",
+    "episode": 30,
+    "timecode": "3:45",
+    "start": 225,
+    "end": 228,
+    "es": "Mirá, oíme bien.",
+    "hy": "Նայիր, լավ լսիր ինձ։"
+  },
+  {
+    "id": "c30-0041",
+    "episode": 30,
+    "timecode": "3:48",
+    "start": 228,
+    "end": 230,
+    "es": "¿Por qué no te querés subir al auto?",
+    "hy": "Ինչո՞ւ չես ուզում նստել մեքենան։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0042",
+    "episode": 30,
+    "timecode": "3:48",
+    "start": 230,
+    "end": 232,
+    "es": "Porque no tengo ganas de subirme a tu camioneta, ¿te parece?",
+    "hy": "Որովհետև ցանկություն չունեմ քո մեքենան նստելու, պա՞րզ է։",
+    "note": "«Tener ganas de» — Ցանկանալ ինչ-որ բան անել։"
+  },
+  {
+    "id": "c30-0043",
+    "episode": 30,
+    "timecode": "3:52",
+    "start": 232,
+    "end": 234,
+    "es": "Mirame, Milagros.",
+    "hy": "Նայիր ինձ, Միլագրոս։",
+    "grammar": "Pronombres de objeto directo e indirecto — Ուղիղ և անուղղակի խնդրի դերանունների համադրություն կամ միացում բային։"
+  },
+  {
+    "id": "c30-0044",
+    "episode": 30,
+    "timecode": "3:54",
+    "start": 234,
+    "end": 236,
+    "es": "Mirame, mirame.",
+    "hy": "Նայիր ինձ, նայիր ինձ։",
+    "grammar": "Pronombres de objeto directo e indirecto — Ուղիղ և անուղղակի խնդրի դերանունների համադրություն կամ միացում բային։"
+  },
+  {
+    "id": "c30-0045",
+    "episode": 30,
+    "timecode": "3:56",
+    "start": 236,
+    "end": 237.5,
+    "es": "Sí, sí, sí.",
+    "hy": "Այո, այո, այո։"
+  },
+  {
+    "id": "c30-0046",
+    "episode": 30,
+    "timecode": "3:57",
+    "start": 237,
+    "end": 240,
+    "es": "¿Te gusto?",
+    "hy": "Դուր գալի՞ս եմ քեզ։"
+  },
+  {
+    "id": "c30-0047",
+    "episode": 30,
+    "timecode": "4:00",
+    "start": 240,
+    "end": 245,
+    "es": "Te estoy preguntando si te gusto.",
+    "hy": "Քեզ հարցնում եմ՝ դուր գալի՞ս եմ քեզ։"
+  },
+  {
+    "id": "c30-0048",
+    "episode": 30,
+    "timecode": "4:05",
+    "start": 245,
+    "end": 246.5,
+    "es": "¿Vos cómo andás?",
+    "hy": "Իսկ դու ո՞նց ես։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0049",
+    "episode": 30,
+    "timecode": "4:06",
+    "start": 246,
+    "end": 251,
+    "es": "Bueno, acá no se animó mucho, pero tampoco se está mintiendo.",
+    "hy": "Դե, այստեղ շատ չհամարձակվեց, բայց նաև չի ստում։"
+  },
+  {
+    "id": "c30-0050",
+    "episode": 30,
+    "timecode": "4:11",
+    "start": 251,
+    "end": 251.75,
+    "es": "Está bien.",
+    "hy": "Լավ։"
+  },
+  {
+    "id": "c30-0051",
+    "episode": 30,
+    "timecode": "4:11",
+    "start": 251.75,
+    "end": 252.5,
+    "es": "Ahora la tengo clara.",
+    "hy": "Հիմա ամեն ինչ պարզ է ինձ համար։"
+  },
+  {
+    "id": "c30-0052",
+    "episode": 30,
+    "timecode": "4:12",
+    "start": 252,
+    "end": 253.5,
+    "es": "¿La tenés clara?",
+    "hy": "Ամեն ինչ պա՞րզ է քեզ համար։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0053",
+    "episode": 30,
+    "timecode": "4:13",
+    "start": 253,
+    "end": 255,
+    "es": "Ajá.",
+    "hy": "Ըհը։"
+  },
+  {
+    "id": "c30-0054",
+    "episode": 30,
+    "timecode": "4:15",
+    "start": 255,
+    "end": 258,
+    "es": "Creo que no la tenés clara.",
+    "hy": "Կարծում եմ՝ ոչինչ էլ պարզ չէ քեզ համար։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0055",
+    "episode": 30,
+    "timecode": "4:18",
+    "start": 258,
+    "end": 260,
+    "es": "¿Qué...",
+    "hy": "Ի՞նչ..."
+  },
+  {
+    "id": "c30-0056",
+    "episode": 30,
+    "timecode": "4:20",
+    "start": 260,
+    "end": 263,
+    "es": "...pasa vos conmigo?",
+    "hy": "...է կատարվում քեզ հետ իմ հարցում։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0057",
+    "episode": 30,
+    "timecode": "4:23",
+    "start": 263,
+    "end": 266,
+    "es": "No, no me pareció lo más correcto hablar yo con ella, ¿no?",
+    "hy": "Ոչ, ինձ ամենաճիշտը չթվաց, որ ես խոսեմ նրա հետ, չէ՞։"
+  },
+  {
+    "id": "c30-0058",
+    "episode": 30,
+    "timecode": "4:26",
+    "start": 266,
+    "end": 269,
+    "es": "Qué mejor que usted, el padre, para contarle toda la verdad.",
+    "hy": "Ո՞վ ավելի լավ, քան դուք՝ հայրը, կարող է նրան պատմել ամբողջ ճշմարտությունը։"
+  },
+  {
+    "id": "c30-0059",
+    "episode": 30,
+    "timecode": "4:29",
+    "start": 269,
+    "end": 271,
+    "es": "¿Quiénes más están al tanto de esto?",
+    "hy": "Ուրիշ ովքե՞ր են տեղյակ սրանից։"
+  },
+  {
+    "id": "c30-0060",
+    "episode": 30,
+    "timecode": "4:31",
+    "start": 271,
+    "end": 272.5,
+    "es": "¿De que yo estoy aquí?",
+    "hy": "Որ ես այստե՞ղ եմ։"
+  },
+  {
+    "id": "c30-0061",
+    "episode": 30,
+    "timecode": "4:32",
+    "start": 272,
+    "end": 274,
+    "es": "No, de que esa chica es mi hija.",
+    "hy": "Ոչ, որ այդ աղջիկն իմ դուստրն է։"
+  },
+  {
+    "id": "c30-0062",
+    "episode": 30,
+    "timecode": "4:34",
+    "start": 274,
+    "end": 276,
+    "es": "La Madre Superiora,",
+    "hy": "Մայրապետը,"
+  },
+  {
+    "id": "c30-0063",
+    "episode": 30,
+    "timecode": "4:36",
+    "start": 276,
+    "end": 277.5,
+    "es": "yo,",
+    "hy": "ես,"
+  },
+  {
+    "id": "c30-0064",
+    "episode": 30,
+    "timecode": "4:37",
+    "start": 277,
+    "end": 279,
+    "es": "y bueno, ahora usted.",
+    "hy": "և դե, հիմա՝ դուք։"
+  },
+  {
+    "id": "c30-0065",
+    "episode": 30,
+    "timecode": "4:37",
+    "start": 279,
+    "end": 281,
+    "es": "No, no, no lo tiene que saber nadie más.",
+    "hy": "Ոչ, ոչ, ուրիշ ոչ ոք չպետք է իմանա։"
+  },
+  {
+    "id": "c30-0066",
+    "episode": 30,
+    "timecode": "4:41",
+    "start": 281,
+    "end": 284,
+    "es": "Me tiene que jurar que nadie más tiene que saber el secreto.",
+    "hy": "Պետք է երդվեք ինձ, որ ուրիշ ոչ ոք չպետք է իմանա այս գաղտնիքը։"
+  },
+  {
+    "id": "c30-0067",
+    "episode": 30,
+    "timecode": "4:44",
+    "start": 284,
+    "end": 285.5,
+    "es": "Pero es que...",
+    "hy": "Բայց չէ՞ որ..."
+  },
+  {
+    "id": "c30-0068",
+    "episode": 30,
+    "timecode": "4:45",
+    "start": 285,
+    "end": 285.75,
+    "es": "No, nada.",
+    "hy": "Ոչ, ոչ մի բայց։"
+  },
+  {
+    "id": "c30-0069",
+    "episode": 30,
+    "timecode": "4:45",
+    "start": 285.75,
+    "end": 286.5,
+    "es": "¿Cómo que no es su hija?",
+    "hy": "Ինչպե՞ս թե ձեր դուստրը չէ։"
+  },
+  {
+    "id": "c30-0070",
+    "episode": 30,
+    "timecode": "4:46",
+    "start": 286,
+    "end": 288,
+    "es": "No, esa chica no puede ser hija mía.",
+    "hy": "Ոչ, այդ աղջիկը չի կարող իմ դուստրը լինել։"
+  },
+  {
+    "id": "c30-0071",
+    "episode": 30,
+    "timecode": "4:48",
+    "start": 288,
+    "end": 290,
+    "es": "Sería la ruina para mí, para mi familia.",
+    "hy": "Դա կործանում կլինի ինձ համար, իմ ընտանիքի համար։",
+    "grammar": "Condicional simple — Պայմանական եղանակ. ցանկություն, քաղաքավարի խնդրանք կամ ենթադրյալ արդյունք։"
+  },
+  {
+    "id": "c30-0072",
+    "episode": 30,
+    "timecode": "4:50",
+    "start": 290,
+    "end": 293,
+    "es": "Mi mujer no lo soportaría, ni mis hijos.",
+    "hy": "Կինս չի դիմանա դրան, ոչ էլ երեխաներս։"
+  },
+  {
+    "id": "c30-0073",
+    "episode": 30,
+    "timecode": "4:53",
+    "start": 293,
+    "end": 295,
+    "es": "Ni mi carrera política que recién empieza.",
+    "hy": "Ոչ էլ իմ քաղաքական կարիերան, որը նոր է սկսվում։"
+  },
+  {
+    "id": "c30-0074",
+    "episode": 30,
+    "timecode": "4:55",
+    "start": 295,
+    "end": 296.5,
+    "es": "Pero entienda bien esto.",
+    "hy": "Բայց սա լավ հասկացեք։"
+  },
+  {
+    "id": "c30-0075",
+    "episode": 30,
+    "timecode": "4:56",
+    "start": 296,
+    "end": 297.5,
+    "es": "Ya veo.",
+    "hy": "Հասկանում եմ։"
+  },
+  {
+    "id": "c30-0076",
+    "episode": 30,
+    "timecode": "4:57",
+    "start": 297,
+    "end": 299,
+    "es": "Bueno, yo le voy a dar plata para...",
+    "hy": "Լավ, ես փող կտամ, որ...",
+    "note": "«Plata» (արգենտինյան) — Փող, գումար։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0077",
+    "episode": 30,
+    "timecode": "4:59",
+    "start": 299,
+    "end": 301,
+    "es": "...que tenga una vida decente.",
+    "hy": "...նա արժանապատիվ կյանք ունենա։"
+  },
+  {
+    "id": "c30-0078",
+    "episode": 30,
+    "timecode": "5:01",
+    "start": 301,
+    "end": 304,
+    "es": "Pero no la quiero en mi casa.",
+    "hy": "Բայց նրան իմ տանը չեմ ուզում։"
+  },
+  {
+    "id": "c30-0079",
+    "episode": 30,
+    "timecode": "5:04",
+    "start": 304,
+    "end": 310.5,
+    "es": "No la quiero en mi vida.",
+    "hy": "Նրան իմ կյանքում չեմ ուզում։"
+  },
+  {
+    "id": "c30-0080",
+    "episode": 30,
+    "timecode": "5:14",
+    "start": 314,
+    "end": 316,
+    "es": "El señor Damián Rapallo, por favor.",
+    "hy": "Պարոն Դամիան Ռապալյոյին, խնդրում եմ։"
+  },
+  {
+    "id": "c30-0081",
+    "episode": 30,
+    "timecode": "5:16",
+    "start": 316,
+    "end": 318,
+    "es": "Sí, ¿quién lo busca?",
+    "hy": "Այո, ո՞վ է հարցնում նրան։"
+  },
+  {
+    "id": "c30-0082",
+    "episode": 30,
+    "timecode": "5:18",
+    "start": 318,
+    "end": 324,
+    "es": "Leticia, avísele por favor que me está esperando.",
+    "hy": "Լետիսիան է, հայտնեք նրան, խնդրում եմ, նա ինձ սպասում է։"
+  },
+  {
+    "id": "c30-0083",
+    "episode": 30,
+    "timecode": "5:24",
+    "start": 324,
+    "end": 326,
+    "es": "De la...",
+    "hy": "Ինչ-որ...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0084",
+    "episode": 30,
+    "timecode": "5:26",
+    "start": 326,
+    "end": 330,
+    "es": "Sí, para el señor Damián, la señora Leticia.",
+    "hy": "Այո, պարոն Դամիանի մոտ՝ տիկին Լետիսիան է։"
+  },
+  {
+    "id": "c30-0085",
+    "episode": 30,
+    "timecode": "5:30",
+    "start": 330,
+    "end": 332,
+    "es": "Señorita Leticia.",
+    "hy": "Օրիորդ Լետիսիա։"
+  },
+  {
+    "id": "c30-0086",
+    "episode": 30,
+    "timecode": "5:32",
+    "start": 332,
+    "end": 333.5,
+    "es": "Ah, disculpe.",
+    "hy": "Ա՜հ, ներեցեք։"
+  },
+  {
+    "id": "c30-0087",
+    "episode": 30,
+    "timecode": "5:33",
+    "start": 333,
+    "end": 335,
+    "es": "Señorita Leticia, sí.",
+    "hy": "Օրիորդ Լետիսիա, այո։"
+  },
+  {
+    "id": "c30-0088",
+    "episode": 30,
+    "timecode": "5:35",
+    "start": 335,
+    "end": 337,
+    "es": "Bueno, lo espero.",
+    "hy": "Լավ, կսպասեմ նրան։"
+  },
+  {
+    "id": "c30-0089",
+    "episode": 30,
+    "timecode": "5:37",
+    "start": 337,
+    "end": 338.5,
+    "es": "Tome asiento, por favor.",
+    "hy": "Նստեք, խնդրում եմ։"
+  },
+  {
+    "id": "c30-0090",
+    "episode": 30,
+    "timecode": "5:38",
+    "start": 338,
+    "end": 341,
+    "es": "Gracias.",
+    "hy": "Շնորհակալություն։"
+  },
+  {
+    "id": "c30-0091",
+    "episode": 30,
+    "timecode": "5:41",
+    "start": 341,
+    "end": 344,
+    "es": "Sí, muy bien, le digo.",
+    "hy": "Այո, շատ լավ, կփոխանցեմ։"
+  },
+  {
+    "id": "c30-0092",
+    "episode": 30,
+    "timecode": "5:44",
+    "start": 344,
+    "end": 345.5,
+    "es": "Ya viene para acá, eh.",
+    "hy": "Հեսա գալիս է այստեղ։"
+  },
+  {
+    "id": "c30-0093",
+    "episode": 30,
+    "timecode": "5:45",
+    "start": 345,
+    "end": 351.5,
+    "es": "Muy amable.",
+    "hy": "Շատ սիրալիր եք։"
+  },
+  {
+    "id": "c30-0094",
+    "episode": 30,
+    "timecode": "6:04",
+    "start": 364,
+    "end": 365.5,
+    "es": "¡Leticia!",
+    "hy": "Լետիսիա՛։"
+  },
+  {
+    "id": "c30-0095",
+    "episode": 30,
+    "timecode": "6:05",
+    "start": 365,
+    "end": 367,
+    "es": "Hola, linda.",
+    "hy": "Բարև, գեղեցկուհի։"
+  },
+  {
+    "id": "c30-0096",
+    "episode": 30,
+    "timecode": "6:07",
+    "start": 367,
+    "end": 372,
+    "es": "Bien.",
+    "hy": "Լավ։"
+  },
+  {
+    "id": "c30-0097",
+    "episode": 30,
+    "timecode": "6:12",
+    "start": 372,
+    "end": 373.5,
+    "es": "¿De acuerdo?",
+    "hy": "Համաձա՞յն ես։"
+  },
+  {
+    "id": "c30-0098",
+    "episode": 30,
+    "timecode": "6:13",
+    "start": 373,
+    "end": 374.5,
+    "es": "Ya, decime rápido.",
+    "hy": "Հիմա արագ ասա ինձ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0099",
+    "episode": 30,
+    "timecode": "6:14",
+    "start": 374,
+    "end": 376,
+    "es": "¿Está la nueva mucama ahí?",
+    "hy": "Նոր աղախինը այնտե՞ղ է։"
+  },
+  {
+    "id": "c30-0100",
+    "episode": 30,
+    "timecode": "6:16",
+    "start": 376,
+    "end": 377.5,
+    "es": "¡Milagros!",
+    "hy": "Միլագրո՛սը։"
+  },
+  {
+    "id": "c30-0101",
+    "episode": 30,
+    "timecode": "6:17",
+    "start": 377,
+    "end": 380,
+    "es": "¡La que atiende a mi madre!",
+    "hy": "Այն մեկը, որ մորս է խնամում։"
+  },
+  {
+    "id": "c30-0102",
+    "episode": 30,
+    "timecode": "6:20",
+    "start": 380,
+    "end": 383,
+    "es": "Ay, bueno...",
+    "hy": "Ա՜յ, լավ..."
+  },
+  {
+    "id": "c30-0103",
+    "episode": 30,
+    "timecode": "6:23",
+    "start": 383,
+    "end": 384.5,
+    "es": "Yo voy para allá.",
+    "hy": "Ես հիմա գալիս եմ այնտեղ։"
+  },
+  {
+    "id": "c30-0104",
+    "episode": 30,
+    "timecode": "6:24",
+    "start": 384,
+    "end": 388,
+    "es": "Pero escuchame, vos vas a hacer lo que yo te diga.",
+    "hy": "Բայց լսիր ինձ, դու անելու ես այն, ինչ ես քեզ ասեմ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0105",
+    "episode": 30,
+    "timecode": "6:28",
+    "start": 388,
+    "end": 390,
+    "es": "No, no, oíme bien, oíme bien.",
+    "hy": "Ոչ, ոչ, լավ լսիր ինձ, լավ լսիր ինձ։"
+  },
+  {
+    "id": "c30-0106",
+    "episode": 30,
+    "timecode": "6:30",
+    "start": 390,
+    "end": 393,
+    "es": "No la dejes entrar.",
+    "hy": "Թույլ մի տուր նրան ներս մտնել։",
+    "grammar": "Imperativo negativo — Արգելական հրամայական, որը կազմվում է «no + Presente de subjuntivo» բանաձևով։"
+  },
+  {
+    "id": "c30-0107",
+    "episode": 30,
+    "timecode": "6:33",
+    "start": 393,
+    "end": 395,
+    "es": "Así como escuchás:",
+    "hy": "Ճիշտ այնպես, ինչպես լսում ես.",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0108",
+    "episode": 30,
+    "timecode": "6:35",
+    "start": 395,
+    "end": 400,
+    "es": "metés todas sus cosas en un bolso y no la dejes entrar por nada del mundo.",
+    "hy": "նրա բոլոր իրերը լցրու պայուսակի մեջ և աշխարհում ոչ մի բանի համար ներս չթողնես։",
+    "grammar": "Imperativo negativo — Արգելական հրամայական, որը կազմվում է «no + Presente de subjuntivo» բանաձևով։"
+  },
+  {
+    "id": "c30-0109",
+    "episode": 30,
+    "timecode": "6:40",
+    "start": 400,
+    "end": 402,
+    "es": "¿Estamos?",
+    "hy": "Պա՞րզ է։"
+  },
+  {
+    "id": "c30-0110",
+    "episode": 30,
+    "timecode": "6:42",
+    "start": 402,
+    "end": 403.5,
+    "es": "¿Amiga?",
+    "hy": "Ընկերուհի՞։"
+  },
+  {
+    "id": "c30-0111",
+    "episode": 30,
+    "timecode": "6:43",
+    "start": 403,
+    "end": 406,
+    "es": "Sí, amiga, ¿qué tiene de malo que seamos amigos?",
+    "hy": "Այո, ընկերուհի, ի՞նչ վատ բան կա, որ մենք ընկերներ լինենք։"
+  },
+  {
+    "id": "c30-0112",
+    "episode": 30,
+    "timecode": "6:46",
+    "start": 406,
+    "end": 408,
+    "es": "No, nada tiene de malo que seamos amigos.",
+    "hy": "Ոչ, ոչ մի վատ բան չկա, որ ընկերներ լինենք։"
+  },
+  {
+    "id": "c30-0113",
+    "episode": 30,
+    "timecode": "6:48",
+    "start": 408,
+    "end": 409.5,
+    "es": "¿Pero?",
+    "hy": "Բա՞յց։"
+  },
+  {
+    "id": "c30-0114",
+    "episode": 30,
+    "timecode": "6:49",
+    "start": 409,
+    "end": 411,
+    "es": "Pero que yo no puedo ser tu amiga.",
+    "hy": "Բայց ես չեմ կարող քո ընկերուհին լինել։"
+  },
+  {
+    "id": "c30-0115",
+    "episode": 30,
+    "timecode": "6:51",
+    "start": 411,
+    "end": 411.75,
+    "es": "¿Por qué?",
+    "hy": "Ինչո՞ւ։"
+  },
+  {
+    "id": "c30-0116",
+    "episode": 30,
+    "timecode": "6:51",
+    "start": 411.75,
+    "end": 412.5,
+    "es": "Dame una razón.",
+    "hy": "Ինձ մի պատճառ ասա։"
+  },
+  {
+    "id": "c30-0117",
+    "episode": 30,
+    "timecode": "6:52",
+    "start": 412,
+    "end": 412.75,
+    "es": "¡Un montón de razones, no!",
+    "hy": "Մի ամբողջ շարք պատճառներ կան։"
+  },
+  {
+    "id": "c30-0118",
+    "episode": 30,
+    "timecode": "6:52",
+    "start": 412.75,
+    "end": 413.5,
+    "es": "¡Bueno, dame una!",
+    "hy": "Դե լավ, գոնե մեկը ասա։"
+  },
+  {
+    "id": "c30-0119",
+    "episode": 30,
+    "timecode": "6:53",
+    "start": 413,
+    "end": 415,
+    "es": "¿Qué le vas a decir a tu vieja, por ejemplo?",
+    "hy": "Օրինակ՝ ի՞նչ ես ասելու մորդ։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0120",
+    "episode": 30,
+    "timecode": "6:55",
+    "start": 415,
+    "end": 418,
+    "es": "«Mamá, te presento a mi nueva amiga, la sirvienta».",
+    "hy": "«Մամա, ծանոթացիր իմ նոր ընկերուհու՝ սպասուհու հետ»։"
+  },
+  {
+    "id": "c30-0121",
+    "episode": 30,
+    "timecode": "6:58",
+    "start": 418,
+    "end": 419.5,
+    "es": "A tu novia, ¿qué le vas a decir?",
+    "hy": "Իսկ ընկերուհուդ ի՞նչ ես ասելու։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0122",
+    "episode": 30,
+    "timecode": "6:59",
+    "start": 419,
+    "end": 420.5,
+    "es": "No, no tiene por qué enterarse.",
+    "hy": "Ոչ, նա պարտավոր չէ իմանալ։"
+  },
+  {
+    "id": "c30-0123",
+    "episode": 30,
+    "timecode": "7:00",
+    "start": 420,
+    "end": 422.5,
+    "es": "¿Ves?",
+    "hy": "Տեսնո՞ւմ ես։"
+  },
+  {
+    "id": "c30-0124",
+    "episode": 30,
+    "timecode": "7:00",
+    "start": 422.5,
+    "end": 425,
+    "es": "¿Viste que somos bien diferentes, nene?",
+    "hy": "Տեսա՞ր, որ մենք շատ տարբեր ենք, տղա ջան։"
+  },
+  {
+    "id": "c30-0125",
+    "episode": 30,
+    "timecode": "7:05",
+    "start": 425,
+    "end": 431,
+    "es": "Yo no miento jamás.",
+    "hy": "Ես երբեք չեմ ստում։"
+  },
+  {
+    "id": "c30-0126",
+    "episode": 30,
+    "timecode": "7:11",
+    "start": 431,
+    "end": 435,
+    "es": "Voy a volver a mi casa, me da lo mismo.",
+    "hy": "Ես կվերադառնամ տուն, ինձ համար միևնույն է։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0127",
+    "episode": 30,
+    "timecode": "7:15",
+    "start": 435,
+    "end": 438,
+    "es": "No estamos de acuerdo.",
+    "hy": "Մենք համաձայն չենք։"
+  },
+  {
+    "id": "c30-0128",
+    "episode": 30,
+    "timecode": "7:18",
+    "start": 438,
+    "end": 440,
+    "es": "Ivo, Ivo, cada cual con sus amigos, ¿te parece?",
+    "hy": "Իվո, Իվո, ամեն մեկը իր ընկերների հետ, համաձա՞յն ես։"
+  },
+  {
+    "id": "c30-0129",
+    "episode": 30,
+    "timecode": "7:20",
+    "start": 440,
+    "end": 441.5,
+    "es": "Milagros.",
+    "hy": "Միլագրոս։"
+  },
+  {
+    "id": "c30-0130",
+    "episode": 30,
+    "timecode": "7:21",
+    "start": 441,
+    "end": 447.5,
+    "es": "Nos vemos en la casa, señor.",
+    "hy": "Տանը կտեսնվենք, պարոն։"
+  },
+  {
+    "id": "c30-0131",
+    "episode": 30,
+    "timecode": "7:29",
+    "start": 449,
+    "end": 450.5,
+    "es": "No, no.",
+    "hy": "Ոչ, ոչ։"
+  },
+  {
+    "id": "c30-0132",
+    "episode": 30,
+    "timecode": "7:30",
+    "start": 450,
+    "end": 454,
+    "es": "¿Cómo va a pensar que la señorita Vicky va a pensar que ustedes...?",
+    "hy": "Ինչպե՞ս կարող եք մտածել, որ օրիորդ Վիկին կմտածի, թե դուք...",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0133",
+    "episode": 30,
+    "timecode": "7:34",
+    "start": 454,
+    "end": 455.5,
+    "es": "Sí, dígalo.",
+    "hy": "Այո, ասեք։"
+  },
+  {
+    "id": "c30-0134",
+    "episode": 30,
+    "timecode": "7:35",
+    "start": 455,
+    "end": 457,
+    "es": "Dígalo, trolo.",
+    "hy": "Ասեք, համասեռամոլ։"
+  },
+  {
+    "id": "c30-0135",
+    "episode": 30,
+    "timecode": "7:37",
+    "start": 457,
+    "end": 460,
+    "es": "No, bueno, usemos otra palabra más moderna.",
+    "hy": "Ոչ, դե, ավելի ժամանակակից բառ օգտագործենք։"
+  },
+  {
+    "id": "c30-0136",
+    "episode": 30,
+    "timecode": "7:40",
+    "start": 460,
+    "end": 461.5,
+    "es": "Gay, gay.",
+    "hy": "Գեյ, գեյ։"
+  },
+  {
+    "id": "c30-0137",
+    "episode": 30,
+    "timecode": "7:41",
+    "start": 461,
+    "end": 462.5,
+    "es": "Gay, gay.",
+    "hy": "Գեյ, գեյ։"
+  },
+  {
+    "id": "c30-0138",
+    "episode": 30,
+    "timecode": "7:42",
+    "start": 462,
+    "end": 463.5,
+    "es": "Se la mastica... [Expresión coloquial poco clara]",
+    "hy": "Խոսակցական արտահայտություն [Անհստակ հատված]",
+    "unclear": true,
+    "grammar": "Pronombres de objeto directo e indirecto — Ուղիղ և անուղղակի խնդրի դերանունների համադրություն կամ միացում բային։"
+  },
+  {
+    "id": "c30-0139",
+    "episode": 30,
+    "timecode": "7:43",
+    "start": 463,
+    "end": 464.5,
+    "es": "Bueno, bueno, dejemos eso.",
+    "hy": "Լավ, լավ, թողնենք դա։"
+  },
+  {
+    "id": "c30-0140",
+    "episode": 30,
+    "timecode": "7:44",
+    "start": 464,
+    "end": 465.5,
+    "es": "Maraca, ¿qué más?",
+    "hy": "Էլ ի՞նչ կասեք։"
+  },
+  {
+    "id": "c30-0141",
+    "episode": 30,
+    "timecode": "7:45",
+    "start": 465,
+    "end": 467,
+    "es": "Bueno, sí, pero usted no es nada de eso.",
+    "hy": "Դե այո, բայց դուք այդպիսին չեք։"
+  },
+  {
+    "id": "c30-0142",
+    "episode": 30,
+    "timecode": "7:47",
+    "start": 467,
+    "end": 469,
+    "es": "Usted es...",
+    "hy": "Դուք..."
+  },
+  {
+    "id": "c30-0143",
+    "episode": 30,
+    "timecode": "7:49",
+    "start": 469,
+    "end": 474,
+    "es": "Sí, eso lo sabe usted, lo sabe Ramón, lo sé yo, pero la señorita Victoria piensa otra cosa.",
+    "hy": "Այո, դա դուք գիտեք, Ռամոնը գիտի, ես գիտեմ, բայց օրիորդ Վիկտորիան ուրիշ բան է մտածում։"
+  },
+  {
+    "id": "c30-0144",
+    "episode": 30,
+    "timecode": "7:54",
+    "start": 474,
+    "end": 476,
+    "es": "Esto es por culpa de un perro.",
+    "hy": "Այս ամենը մի շան մեղքով է։"
+  },
+  {
+    "id": "c30-0145",
+    "episode": 30,
+    "timecode": "7:56",
+    "start": 476,
+    "end": 479,
+    "es": "Tranquilo, tranquilo, no te pongas así, porque no es para tanto.",
+    "hy": "Հանգիստ, հանգիստ, այդպես մի նեղվիր, այդքան էլ լուրջ չէ։",
+    "note": "«No es para tanto» — Այդքան էլ լուրջ չէ / չարժե այդքան չափազանցնել։"
+  },
+  {
+    "id": "c30-0146",
+    "episode": 30,
+    "timecode": "7:59",
+    "start": 479,
+    "end": 481,
+    "es": "¿No es para tanto?",
+    "hy": "Այդքան էլ լուրջ չէ՞։",
+    "note": "«No es para tanto» — Այդքան էլ լուրջ չէ / չարժե այդքան չափազանցնել։"
+  },
+  {
+    "id": "c30-0147",
+    "episode": 30,
+    "timecode": "8:01",
+    "start": 481,
+    "end": 482.5,
+    "es": "No, no es para tanto.",
+    "hy": "Ոչ, այդքան էլ լուրջ չէ։",
+    "note": "«No es para tanto» — Այդքան էլ լուրջ չէ / չարժե այդքան չափազանցնել։"
+  },
+  {
+    "id": "c30-0148",
+    "episode": 30,
+    "timecode": "8:02",
+    "start": 482,
+    "end": 485,
+    "es": "Claro que no, déjela que piense lo que quiera,",
+    "hy": "Իհարկե ոչ, թողեք ինչ ուզում է մտածի,"
+  },
+  {
+    "id": "c30-0149",
+    "episode": 30,
+    "timecode": "8:05",
+    "start": 485,
+    "end": 488,
+    "es": "¿o usted va a estar pendiente de lo que piensan los demás?",
+    "hy": "թե՞ դուք պետք է կախված լինեք ուրիշների կարծիքից։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0150",
+    "episode": 30,
+    "timecode": "8:08",
+    "start": 488,
+    "end": 492,
+    "es": "Si todos sabemos que usted es un buen machote, ¿o no?",
+    "hy": "Չէ՞ որ բոլորս գիտենք, որ դուք իսկական տղամարդ եք, այդպես չէ՞։"
+  },
+  {
+    "id": "c30-0151",
+    "episode": 30,
+    "timecode": "8:12",
+    "start": 492,
+    "end": 493.5,
+    "es": "Sí, claro.",
+    "hy": "Այո, իհարկե։"
+  },
+  {
+    "id": "c30-0152",
+    "episode": 30,
+    "timecode": "8:13",
+    "start": 493,
+    "end": 498,
+    "es": "A ver, vos no me entendés, porque también piensa de mí eso, pero piensa también que vos sos muñeca,",
+    "hy": "Տես, դու ինձ չես հասկանում, որովհետև իմ մասին էլ է այդպես մտածում, բայց քո մասին էլ է նույնը կարծում,",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0153",
+    "episode": 30,
+    "timecode": "8:18",
+    "start": 498,
+    "end": 502,
+    "es": "con el pañuelito, con los tiradores, sí, con todo eso, estabas conmigo, piensa lo mismo de vos.",
+    "hy": "թաշկինակով, կախիչներով, այո, այդ ամենով, ինձ հետ էիր, քո մասին էլ է նույնը մտածում։"
+  },
+  {
+    "id": "c30-0154",
+    "episode": 30,
+    "timecode": "8:22",
+    "start": 502,
+    "end": 503.5,
+    "es": "¿Me decís que estaba en tu posición, amigo?",
+    "hy": "Ասում ես՝ իմ մասին էլ է նո՞ւյնը մտածում, ընկեր։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0155",
+    "episode": 30,
+    "timecode": "8:23",
+    "start": 503,
+    "end": 506,
+    "es": "Estaba lo mismo porque estabas atrás, ¿qué te creés que piensa de eso?",
+    "hy": "Նույնը, որովհետև հետևում էիր կանգնած, ի՞նչ ես կարծում՝ ինչ մտածեց։"
+  },
+  {
+    "id": "c30-0156",
+    "episode": 30,
+    "timecode": "8:26",
+    "start": 506,
+    "end": 508,
+    "es": "Sí, claro, claro, creo.",
+    "hy": "Այո, իհարկե, իհարկե, կարծում եմ։"
+  },
+  {
+    "id": "c30-0157",
+    "episode": 30,
+    "timecode": "8:28",
+    "start": 508,
+    "end": 510,
+    "es": "No sé qué claro.",
+    "hy": "Չգիտեմ՝ ինչն է պարզ։"
+  },
+  {
+    "id": "c30-0158",
+    "episode": 30,
+    "timecode": "8:30",
+    "start": 510,
+    "end": 511.5,
+    "es": "Yo pienso lo mismo, hay que aclarar.",
+    "hy": "Ես էլ եմ նույնը կարծում, պետք է պարզաբանել։"
+  },
+  {
+    "id": "c30-0159",
+    "episode": 30,
+    "timecode": "8:31",
+    "start": 511,
+    "end": 512.5,
+    "es": "Hay que aclarar.",
+    "hy": "Պետք է պարզաբանել։"
+  },
+  {
+    "id": "c30-0160",
+    "episode": 30,
+    "timecode": "8:32",
+    "start": 512,
+    "end": 516,
+    "es": "Sí, pero ojo, porque usted bastante mete la pata.",
+    "hy": "Այո, բայց զգույշ, որովհետև դուք հաճախ եք սխալ թույլ տալիս։",
+    "note": "«Meter la pata» — Սխալ թույլ տալ, անհարմար վիճակում հայտնվել։"
+  },
+  {
+    "id": "c30-0161",
+    "episode": 30,
+    "timecode": "8:36",
+    "start": 516,
+    "end": 516.75,
+    "es": "¿Meto la pata?",
+    "hy": "Ե՞ս եմ սխալ թույլ տալիս։",
+    "note": "«Meter la pata» — Սխալ թույլ տալ, անհարմար վիճակում հայտնվել։"
+  },
+  {
+    "id": "c30-0162",
+    "episode": 30,
+    "timecode": "8:36",
+    "start": 516.75,
+    "end": 517.5,
+    "es": "Sí, usted.",
+    "hy": "Այո, դուք։"
+  },
+  {
+    "id": "c30-0163",
+    "episode": 30,
+    "timecode": "8:37",
+    "start": 517,
+    "end": 518.5,
+    "es": "Tengo una idea.",
+    "hy": "Մի գաղափար ունեմ։"
+  },
+  {
+    "id": "c30-0164",
+    "episode": 30,
+    "timecode": "8:38",
+    "start": 518,
+    "end": 518.75,
+    "es": "¿Cuál?",
+    "hy": "Ո՞րը։"
+  },
+  {
+    "id": "c30-0165",
+    "episode": 30,
+    "timecode": "8:38",
+    "start": 518.75,
+    "end": 519.5,
+    "es": "Tengo una idea.",
+    "hy": "Մի գաղափար ունեմ։"
+  },
+  {
+    "id": "c30-0166",
+    "episode": 30,
+    "timecode": "8:39",
+    "start": 519,
+    "end": 520.5,
+    "es": "Bueno, a ver, decime.",
+    "hy": "Դե, տեսնենք, ասա ինձ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0167",
+    "episode": 30,
+    "timecode": "8:40",
+    "start": 520,
+    "end": 523,
+    "es": "¿Dónde está la señorita Victoria?",
+    "hy": "Որտե՞ղ է օրիորդ Վիկտորիան։"
+  },
+  {
+    "id": "c30-0168",
+    "episode": 30,
+    "timecode": "8:43",
+    "start": 523,
+    "end": 526,
+    "es": "Muy bien, porque voy a arreglar un lío que armó un perro.",
+    "hy": "Շատ լավ, որովհետև գնում եմ հարթելու մի շան սարքած պատմությունը։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0169",
+    "episode": 30,
+    "timecode": "8:46",
+    "start": 526,
+    "end": 527.5,
+    "es": "Ay, cómo me duele.",
+    "hy": "Ա՜յ, ոնց է ցավում։"
+  },
+  {
+    "id": "c30-0170",
+    "episode": 30,
+    "timecode": "8:47",
+    "start": 527,
+    "end": 528.5,
+    "es": "El tío Damián...",
+    "hy": "Քեռի Դամիանը..."
+  },
+  {
+    "id": "c30-0171",
+    "episode": 30,
+    "timecode": "8:48",
+    "start": 528,
+    "end": 529.5,
+    "es": "Sí, como lo oís.",
+    "hy": "Այո, ինչպես որ լսում ես։"
+  },
+  {
+    "id": "c30-0172",
+    "episode": 30,
+    "timecode": "8:49",
+    "start": 529,
+    "end": 530.5,
+    "es": "El tío Damián...",
+    "hy": "Քեռի Դամիանը..."
+  },
+  {
+    "id": "c30-0173",
+    "episode": 30,
+    "timecode": "8:50",
+    "start": 530,
+    "end": 533,
+    "es": "...viene con una amiga para presentarnos.",
+    "hy": "...գալիս է մի ընկերուհու հետ՝ մեզ ծանոթացնելու։"
+  },
+  {
+    "id": "c30-0174",
+    "episode": 30,
+    "timecode": "8:53",
+    "start": 533,
+    "end": 536,
+    "es": "Ay, pero para mí está de novio.",
+    "hy": "Ա՜յ, բայց ինձ թվում է՝ ընկերուհի է գտել։"
+  },
+  {
+    "id": "c30-0175",
+    "episode": 30,
+    "timecode": "8:56",
+    "start": 536,
+    "end": 538,
+    "es": "Ay, no te puedo creer, mamá.",
+    "hy": "Ա՜յ, չեմ կարողանում հավատալ քեզ, մամա։"
+  },
+  {
+    "id": "c30-0176",
+    "episode": 30,
+    "timecode": "8:58",
+    "start": 538,
+    "end": 540,
+    "es": "Yo tampoco lo puedo creer.",
+    "hy": "Ես էլ չեմ կարողանում հավատալ։"
+  },
+  {
+    "id": "c30-0177",
+    "episode": 30,
+    "timecode": "9:00",
+    "start": 540,
+    "end": 543,
+    "es": "Mirá, te aseguro que si no fuera...",
+    "hy": "Նայիր, վստահեցնում եմ քեզ, որ եթե չլիներ...",
+    "grammar": "Oración condicional con «si» + Imperfecto de subjuntivo — Անիրական կամ քիչ հավանական պայման ներկայում/ապագայում։"
+  },
+  {
+    "id": "c30-0178",
+    "episode": 30,
+    "timecode": "9:03",
+    "start": 543,
+    "end": 547,
+    "es": "...porque estoy tan deprimida, lo celebraría.",
+    "hy": "...որ այսքան ընկճված եմ, կտոնեի դա։",
+    "grammar": "Condicional simple — Պայմանական եղանակ. ցանկություն, քաղաքավարի խնդրանք կամ ենթադրյալ արդյունք։"
+  },
+  {
+    "id": "c30-0179",
+    "episode": 30,
+    "timecode": "9:07",
+    "start": 547,
+    "end": 548.5,
+    "es": "Ay, mamá, ¿por qué estás deprimida?",
+    "hy": "Ա՜յ, մամա, ինչո՞ւ ես ընկճված։"
+  },
+  {
+    "id": "c30-0180",
+    "episode": 30,
+    "timecode": "9:08",
+    "start": 548,
+    "end": 551,
+    "es": "¿Qué te pasa?",
+    "hy": "Ի՞նչ է պատահել քեզ։"
+  },
+  {
+    "id": "c30-0181",
+    "episode": 30,
+    "timecode": "9:11",
+    "start": 551,
+    "end": 557,
+    "es": "Nada especial.",
+    "hy": "Առանձնապես ոչինչ։"
+  },
+  {
+    "id": "c30-0182",
+    "episode": 30,
+    "timecode": "9:17",
+    "start": 557,
+    "end": 559,
+    "es": "Otra vez usted acá, ¿qué quiere? Váyase.",
+    "hy": "Նորի՞ց դուք այստեղ, ի՞նչ եք ուզում, գնացեք։"
+  },
+  {
+    "id": "c30-0183",
+    "episode": 30,
+    "timecode": "9:19",
+    "start": 559,
+    "end": 561,
+    "es": "Un segundito, que quiero mostrarle algo.",
+    "hy": "Մի վայրկյան, ձեզ մի բան եմ ուզում ցույց տալ։"
+  },
+  {
+    "id": "c30-0184",
+    "episode": 30,
+    "timecode": "9:21",
+    "start": 561,
+    "end": 562.5,
+    "es": "No quiero que me muestre nada.",
+    "hy": "Չեմ ուզում, որ ինձ ոչինչ ցույց տաք։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0185",
+    "episode": 30,
+    "timecode": "9:22",
+    "start": 562,
+    "end": 563.5,
+    "es": "Ya me mostró lo suficiente.",
+    "hy": "Արդեն բավականաչափ ցույց տվեցիք։"
+  },
+  {
+    "id": "c30-0186",
+    "episode": 30,
+    "timecode": "9:23",
+    "start": 563,
+    "end": 564.5,
+    "es": "No, que no es lo su...",
+    "hy": "Ոչ, դա այն չէ..."
+  },
+  {
+    "id": "c30-0187",
+    "episode": 30,
+    "timecode": "9:24",
+    "start": 564,
+    "end": 565,
+    "es": "Mire.",
+    "hy": "Նայեք։"
+  },
+  {
+    "id": "c30-0188",
+    "episode": 30,
+    "timecode": "9:24",
+    "start": 565,
+    "end": 566,
+    "es": "¿Qué hago con eso?",
+    "hy": "Ի՞նչ անեմ սրա հետ։"
+  },
+  {
+    "id": "c30-0189",
+    "episode": 30,
+    "timecode": "9:26",
+    "start": 566,
+    "end": 567.5,
+    "es": "Mi documento, léalo.",
+    "hy": "Իմ անձնագիրն է, կարդացեք։"
+  },
+  {
+    "id": "c30-0190",
+    "episode": 30,
+    "timecode": "9:27",
+    "start": 567,
+    "end": 569,
+    "es": "Ahí, donde dice sexo.",
+    "hy": "Այնտեղ, որտեղ գրված է «սեռ»։"
+  },
+  {
+    "id": "c30-0191",
+    "episode": 30,
+    "timecode": "9:29",
+    "start": 569,
+    "end": 570.5,
+    "es": "¿Qué dice?",
+    "hy": "Ի՞նչ է գրված։"
+  },
+  {
+    "id": "c30-0192",
+    "episode": 30,
+    "timecode": "9:30",
+    "start": 570,
+    "end": 572,
+    "es": "¿Qué dice?",
+    "hy": "Ի՞նչ է գրված։"
+  },
+  {
+    "id": "c30-0193",
+    "episode": 30,
+    "timecode": "9:32",
+    "start": 572,
+    "end": 574,
+    "es": "¿Dice masculino?",
+    "hy": "Գրվա՞ծ է՝ արական։"
+  },
+  {
+    "id": "c30-0194",
+    "episode": 30,
+    "timecode": "9:34",
+    "start": 574,
+    "end": 579,
+    "es": "Entonces, está bien claro que de nacimiento soy masculino y lo he mantenido durante toda la vida.",
+    "hy": "Ուրեմն միանգամայն պարզ է, որ ծնունդով տղամարդ եմ և ամբողջ կյանքում այդպես եմ մնացել։"
+  },
+  {
+    "id": "c30-0195",
+    "episode": 30,
+    "timecode": "9:39",
+    "start": 579,
+    "end": 581,
+    "es": "Porque...",
+    "hy": "Որովհետև..."
+  },
+  {
+    "id": "c30-0196",
+    "episode": 30,
+    "timecode": "9:41",
+    "start": 581,
+    "end": 583,
+    "es": "...soy bien macho.",
+    "hy": "...ես իսկական տղամարդ եմ։"
+  },
+  {
+    "id": "c30-0197",
+    "episode": 30,
+    "timecode": "9:43",
+    "start": 583,
+    "end": 588,
+    "es": "Pero la colimba no la hizo, Morgan.",
+    "hy": "Բայց բանակում չեք ծառայել, Մորգան։",
+    "note": "«La colimba» (արգենտինյան) — Պարտադիր զինվորական ծառայություն։"
+  },
+  {
+    "id": "c30-0198",
+    "episode": 30,
+    "timecode": "9:48",
+    "start": 588,
+    "end": 594.5,
+    "es": "[Música de transición]",
+    "hy": "[Երաժշտական անցում]",
+    "unclear": true
+  },
+  {
+    "id": "c30-0199",
+    "episode": 30,
+    "timecode": "9:55",
+    "start": 595,
+    "end": 601.5,
+    "es": "Y...",
+    "hy": "Եվ...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0200",
+    "episode": 30,
+    "timecode": "10:08",
+    "start": 608,
+    "end": 614.5,
+    "es": "[Música de transición]",
+    "hy": "[Երաժշտական անցում]",
+    "unclear": true
+  },
+  {
+    "id": "c30-0201",
+    "episode": 30,
+    "timecode": "10:20",
+    "start": 620,
+    "end": 626.5,
+    "es": "Y...",
+    "hy": "Եվ...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0202",
+    "episode": 30,
+    "timecode": "10:30",
+    "start": 630,
+    "end": 634,
+    "es": "Pobre ilusa.",
+    "hy": "Խեղճ միամիտ։"
+  },
+  {
+    "id": "c30-0203",
+    "episode": 30,
+    "timecode": "10:34",
+    "start": 634,
+    "end": 636,
+    "es": "¿Qué estás haciendo?",
+    "hy": "Ի՞նչ ես անում։"
+  },
+  {
+    "id": "c30-0204",
+    "episode": 30,
+    "timecode": "10:36",
+    "start": 636,
+    "end": 638,
+    "es": "Nada que a usted le incumba.",
+    "hy": "Ոչինչ, որ ձեզ վերաբերի։"
+  },
+  {
+    "id": "c30-0205",
+    "episode": 30,
+    "timecode": "10:38",
+    "start": 638,
+    "end": 642,
+    "es": "¿Cómo que no me incumbe?",
+    "hy": "Ինչպե՞ս թե ինձ չի վերաբերում։"
+  },
+  {
+    "id": "c30-0206",
+    "episode": 30,
+    "timecode": "10:42",
+    "start": 642,
+    "end": 642.75,
+    "es": "Claro que me incumbe.",
+    "hy": "Իհարկե ինձ վերաբերում է։"
+  },
+  {
+    "id": "c30-0207",
+    "episode": 30,
+    "timecode": "10:42",
+    "start": 642.75,
+    "end": 643.5,
+    "es": "Estaba revisando la limpieza.",
+    "hy": "Մաքրությունն էի ստուգում։"
+  },
+  {
+    "id": "c30-0208",
+    "episode": 30,
+    "timecode": "10:43",
+    "start": 643,
+    "end": 647,
+    "es": "Ya está limpia, retírese.",
+    "hy": "Արդեն մաքուր է, հեռացեք։"
+  },
+  {
+    "id": "c30-0209",
+    "episode": 30,
+    "timecode": "10:47",
+    "start": 647,
+    "end": 651,
+    "es": "¿Dónde habrá ido a parar esa foto?",
+    "hy": "Ո՞ւր կարող էր կորած լինել այդ լուսանկարը։"
+  },
+  {
+    "id": "c30-0210",
+    "episode": 30,
+    "timecode": "10:51",
+    "start": 651,
+    "end": 655,
+    "es": "¡Ay, un momentito!",
+    "hy": "Ա՜յ, մի րոպե։"
+  },
+  {
+    "id": "c30-0211",
+    "episode": 30,
+    "timecode": "10:55",
+    "start": 655,
+    "end": 657,
+    "es": "¡Adelante!",
+    "hy": "Նե՛րս արի։"
+  },
+  {
+    "id": "c30-0212",
+    "episode": 30,
+    "timecode": "10:57",
+    "start": 657,
+    "end": 658.5,
+    "es": "Si estás ocupada vengo más tarde.",
+    "hy": "Եթե զբաղված ես, ավելի ուշ կգամ։"
+  },
+  {
+    "id": "c30-0213",
+    "episode": 30,
+    "timecode": "10:58",
+    "start": 658,
+    "end": 664.5,
+    "es": "No, no, estaba revisando unas cosas sin importancia, pasá.",
+    "hy": "Ոչ, ոչ, անկարևոր մի քանի իր էի ստուգում, ներս արի։"
+  },
+  {
+    "id": "c30-0214",
+    "episode": 30,
+    "timecode": "11:06",
+    "start": 666,
+    "end": 668,
+    "es": "¿Es una visita oficial?",
+    "hy": "Պաշտոնակա՞ն այց է։"
+  },
+  {
+    "id": "c30-0215",
+    "episode": 30,
+    "timecode": "11:08",
+    "start": 668,
+    "end": 669.5,
+    "es": "¿Eh?",
+    "hy": "Հը՞։"
+  },
+  {
+    "id": "c30-0216",
+    "episode": 30,
+    "timecode": "11:09",
+    "start": 669,
+    "end": 673,
+    "es": "No, no, no, abuela, no, vine a hacerte una pregunta nada más.",
+    "hy": "Ոչ, ոչ, տատիկ, ոչ, պարզապես եկա քեզ մի հարց տալու։"
+  },
+  {
+    "id": "c30-0217",
+    "episode": 30,
+    "timecode": "11:13",
+    "start": 673,
+    "end": 676,
+    "es": "Siempre andás con preguntas, ¿no?",
+    "hy": "Միշտ հարցերով ես շրջում, չէ՞։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0218",
+    "episode": 30,
+    "timecode": "11:16",
+    "start": 676,
+    "end": 679,
+    "es": "Bueno, sos la única que me dice la verdad.",
+    "hy": "Դե, դու միակն ես, որ ինձ ճշմարտությունն է ասում։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0219",
+    "episode": 30,
+    "timecode": "11:19",
+    "start": 679,
+    "end": 683,
+    "es": "Bueno, por lo visto tengo fama de confiable.",
+    "hy": "Դե, ըստ երևույթին՝ վստահելի մարդու համբավ ունեմ։",
+    "note": "«Por lo visto» — Ըստ երևույթին, ինչպես երևում է։"
+  },
+  {
+    "id": "c30-0220",
+    "episode": 30,
+    "timecode": "11:23",
+    "start": 683,
+    "end": 686,
+    "es": "Preguntá.",
+    "hy": "Հարցրու՛։"
+  },
+  {
+    "id": "c30-0221",
+    "episode": 30,
+    "timecode": "11:26",
+    "start": 686,
+    "end": 689,
+    "es": "Abuela, ¿yo tengo un hermano?",
+    "hy": "Տատիկ, ես եղբայր ունե՞մ։"
+  },
+  {
+    "id": "c30-0222",
+    "episode": 30,
+    "timecode": "11:29",
+    "start": 689,
+    "end": 691,
+    "es": "Quiero saber de él.",
+    "hy": "Ուզում եմ իմանալ նրա մասին։"
+  },
+  {
+    "id": "c30-0223",
+    "episode": 30,
+    "timecode": "11:31",
+    "start": 691,
+    "end": 692.5,
+    "es": "¿Un hermano?",
+    "hy": "Եղբա՞յր։"
+  },
+  {
+    "id": "c30-0224",
+    "episode": 30,
+    "timecode": "11:32",
+    "start": 692,
+    "end": 694,
+    "es": "Bueno, abuela...",
+    "hy": "Դե, տատիկ..."
+  },
+  {
+    "id": "c30-0225",
+    "episode": 30,
+    "timecode": "11:34",
+    "start": 694,
+    "end": 698,
+    "es": "...yo conozco la historia de mamá y papá.",
+    "hy": "...ես գիտեմ մայրիկի ու հայրիկի պատմությունը։"
+  },
+  {
+    "id": "c30-0226",
+    "episode": 30,
+    "timecode": "11:38",
+    "start": 698,
+    "end": 700,
+    "es": "¿Y qué es lo que sabés?",
+    "hy": "Իսկ ի՞նչ գիտես դու։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0227",
+    "episode": 30,
+    "timecode": "11:40",
+    "start": 700,
+    "end": 703,
+    "es": "Que yo nací antes de que ellos dos se casaran.",
+    "hy": "Որ ես ծնվել եմ նախքան նրանց ամուսնանալը։"
+  },
+  {
+    "id": "c30-0228",
+    "episode": 30,
+    "timecode": "11:43",
+    "start": 703,
+    "end": 705,
+    "es": "Bueno, pero...",
+    "hy": "Դե, բայց..."
+  },
+  {
+    "id": "c30-0229",
+    "episode": 30,
+    "timecode": "11:45",
+    "start": 705,
+    "end": 706.5,
+    "es": "...se casaron, que es todo lo que importa.",
+    "hy": "...նրանք ամուսնացան, ինչն ամենակարևորն է։"
+  },
+  {
+    "id": "c30-0230",
+    "episode": 30,
+    "timecode": "11:46",
+    "start": 706,
+    "end": 708,
+    "es": "Todo de acuerdo, sí.",
+    "hy": "Ամեն ինչ պարզ է, այո։"
+  },
+  {
+    "id": "c30-0231",
+    "episode": 30,
+    "timecode": "11:48",
+    "start": 708,
+    "end": 714.5,
+    "es": "Pero antes, papá la engañó a mamá.",
+    "hy": "Բայց նախկինում հայրիկը խաբել է մայրիկին։"
+  },
+  {
+    "id": "c30-0232",
+    "episode": 30,
+    "timecode": "12:02",
+    "start": 722,
+    "end": 724,
+    "es": "Espere acá.",
+    "hy": "Այստեղ սպասեք։"
+  },
+  {
+    "id": "c30-0233",
+    "episode": 30,
+    "timecode": "12:04",
+    "start": 724,
+    "end": 725.5,
+    "es": "¿Qué pasa, Bernardo?",
+    "hy": "Ի՞նչ է պատահել, Բեռնարդո։"
+  },
+  {
+    "id": "c30-0234",
+    "episode": 30,
+    "timecode": "12:05",
+    "start": 725,
+    "end": 727,
+    "es": "¿Tiene una cara de que le aprietan los zapatos?",
+    "hy": "Դեմքդ այնպիսին է, կարծես կոշիկներդ սեղմում են։"
+  },
+  {
+    "id": "c30-0235",
+    "episode": 30,
+    "timecode": "12:07",
+    "start": 727,
+    "end": 728.5,
+    "es": "Tome, coma granola que le va a hacer bien...",
+    "hy": "Վերցրեք, գրանոլա կերեք, օգուտ կտա...",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0236",
+    "episode": 30,
+    "timecode": "12:08",
+    "start": 728,
+    "end": 729.5,
+    "es": "No.",
+    "hy": "Ո՛չ։"
+  },
+  {
+    "id": "c30-0237",
+    "episode": 30,
+    "timecode": "12:09",
+    "start": 729,
+    "end": 732,
+    "es": "Espere acá que el señor Federico quiere hablar con usted.",
+    "hy": "Այստեղ սպասեք, պարոն Ֆեդերիկոն ուզում է խոսել ձեզ հետ։"
+  },
+  {
+    "id": "c30-0238",
+    "episode": 30,
+    "timecode": "12:12",
+    "start": 732,
+    "end": 733.5,
+    "es": "¿Conmigo?",
+    "hy": "Ի՞նձ հետ։"
+  },
+  {
+    "id": "c30-0239",
+    "episode": 30,
+    "timecode": "12:13",
+    "start": 733,
+    "end": 734.5,
+    "es": "Sí.",
+    "hy": "Այո։"
+  },
+  {
+    "id": "c30-0240",
+    "episode": 30,
+    "timecode": "12:14",
+    "start": 734,
+    "end": 735.5,
+    "es": "Bueno, lo voy a buscar adentro.",
+    "hy": "Լավ, գնամ ներսում փնտրեմ նրան։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0241",
+    "episode": 30,
+    "timecode": "12:15",
+    "start": 735,
+    "end": 736.5,
+    "es": "Le dije que espere acá.",
+    "hy": "Ձեզ ասացի՝ այստեղ սպասեք։"
+  },
+  {
+    "id": "c30-0242",
+    "episode": 30,
+    "timecode": "12:16",
+    "start": 736,
+    "end": 738,
+    "es": "Pero...",
+    "hy": "Բայց..."
+  },
+  {
+    "id": "c30-0243",
+    "episode": 30,
+    "timecode": "12:18",
+    "start": 738,
+    "end": 739.5,
+    "es": "¿Qué hace con mi bolso?",
+    "hy": "Ի՞նչ եք անում իմ պայուսակով։"
+  },
+  {
+    "id": "c30-0244",
+    "episode": 30,
+    "timecode": "12:19",
+    "start": 739,
+    "end": 742,
+    "es": "El señor Federico ya se lo va a explicar.",
+    "hy": "Պարոն Ֆեդերիկոն արդեն ձեզ կբացատրի։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0245",
+    "episode": 30,
+    "timecode": "12:22",
+    "start": 742,
+    "end": 745,
+    "es": "Aunque no sé si usted puede explicarme esto.",
+    "hy": "Թեև չգիտեմ՝ դուք կարո՞ղ եք ինձ բացատրել սա։"
+  },
+  {
+    "id": "c30-0246",
+    "episode": 30,
+    "timecode": "12:25",
+    "start": 745,
+    "end": 750,
+    "es": "Escúcheme, le voy a contar algo por su bien.",
+    "hy": "Լսեք ինձ, ձեր լավի համար մի բան եմ պատմելու։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0247",
+    "episode": 30,
+    "timecode": "12:30",
+    "start": 750,
+    "end": 752,
+    "es": "No sé por qué le cuento esto.",
+    "hy": "Չգիտեմ՝ ինչու եմ ձեզ սա պատմում։"
+  },
+  {
+    "id": "c30-0248",
+    "episode": 30,
+    "timecode": "12:32",
+    "start": 752,
+    "end": 756,
+    "es": "No sé, pero se lo tengo que contar.",
+    "hy": "Չգիտեմ, բայց պետք է պատմեմ ձեզ։",
+    "grammar": "Pronombres de objeto directo e indirecto — Ուղիղ և անուղղակի խնդրի դերանունների համադրություն կամ միացում բային։"
+  },
+  {
+    "id": "c30-0249",
+    "episode": 30,
+    "timecode": "12:36",
+    "start": 756,
+    "end": 759,
+    "es": "Usted es una empleada doméstica.",
+    "hy": "Դուք տնային աշխատող եք։"
+  },
+  {
+    "id": "c30-0250",
+    "episode": 30,
+    "timecode": "12:39",
+    "start": 759,
+    "end": 759.75,
+    "es": "Bernardo, por favor.",
+    "hy": "Բեռնարդո, խնդրում եմ։"
+  },
+  {
+    "id": "c30-0251",
+    "episode": 30,
+    "timecode": "12:39",
+    "start": 759.75,
+    "end": 760.5,
+    "es": "¡Chocolate por la noticia!",
+    "hy": "Ի՜նչ «նորություն» հայտնեցիք։",
+    "note": "«¡Chocolate por la noticia!» (արգենտինյան հեգնական) — «Ի՜նչ մեծ նորություն» (երբ ասվում է բոլորին հայտնի բան)։"
+  },
+  {
+    "id": "c30-0252",
+    "episode": 30,
+    "timecode": "12:40",
+    "start": 760,
+    "end": 763,
+    "es": "Escuche bien, mi hermana también lo fue.",
+    "hy": "Լավ լսեք, իմ քույրն էլ է եղել։"
+  },
+  {
+    "id": "c30-0253",
+    "episode": 30,
+    "timecode": "12:43",
+    "start": 763,
+    "end": 767,
+    "es": "Trabajó como mucama en una casa y se enamoró del hijo del patrón.",
+    "hy": "Աշխատեց որպես աղախին մի տանը և սիրահարվեց տիրոջ որդուն։"
+  },
+  {
+    "id": "c30-0254",
+    "episode": 30,
+    "timecode": "12:47",
+    "start": 767,
+    "end": 770,
+    "es": "Y le fue muy mal, ¿me escuchó?",
+    "hy": "Եվ շատ վատ ավարտ ունեցավ, լսեցի՞ք։"
+  },
+  {
+    "id": "c30-0255",
+    "episode": 30,
+    "timecode": "12:50",
+    "start": 770,
+    "end": 774,
+    "es": "La humillaron, la destruyeron.",
+    "hy": "Նրան նվաստացրին, կործանեցին։"
+  },
+  {
+    "id": "c30-0256",
+    "episode": 30,
+    "timecode": "12:54",
+    "start": 774,
+    "end": 780.5,
+    "es": "Eso jamás funciona.",
+    "hy": "Դա երբեք չի ստացվում։"
+  },
+  {
+    "id": "c30-0257",
+    "episode": 30,
+    "timecode": "13:07",
+    "start": 787,
+    "end": 793,
+    "es": "Nunca hay que mirar para arriba.",
+    "hy": "Երբեք չպետք է չափից վերև նայել։"
+  },
+  {
+    "id": "c30-0258",
+    "episode": 30,
+    "timecode": "13:13",
+    "start": 793,
+    "end": 795,
+    "es": "¿Qué?",
+    "hy": "Ի՞նչ։"
+  },
+  {
+    "id": "c30-0259",
+    "episode": 30,
+    "timecode": "13:15",
+    "start": 795,
+    "end": 796.5,
+    "es": "¿Qué querés que te diga?",
+    "hy": "Ի՞նչ ես ուզում, որ քեզ ասեմ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0260",
+    "episode": 30,
+    "timecode": "13:16",
+    "start": 796,
+    "end": 797.5,
+    "es": "La verdad.",
+    "hy": "Ճշմարտությունը։"
+  },
+  {
+    "id": "c30-0261",
+    "episode": 30,
+    "timecode": "13:17",
+    "start": 797,
+    "end": 798.5,
+    "es": "La verdad.",
+    "hy": "Ճշմարտությունը։"
+  },
+  {
+    "id": "c30-0262",
+    "episode": 30,
+    "timecode": "13:18",
+    "start": 798,
+    "end": 799.5,
+    "es": "Quiero saber la verdad nada más.",
+    "hy": "Ուզում եմ իմանալ միայն ճշմարտությունը։"
+  },
+  {
+    "id": "c30-0263",
+    "episode": 30,
+    "timecode": "13:19",
+    "start": 799,
+    "end": 801,
+    "es": "¿Y vos pensás que eso te va a ayudar en algo?",
+    "hy": "Իսկ դու կարծում ես՝ դա քեզ ինչ-որ բանով կօգնի՞։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0264",
+    "episode": 30,
+    "timecode": "13:21",
+    "start": 801,
+    "end": 806,
+    "es": "Me va a ayudar muchísimo más que las mentiras que me dijeron hasta ahora.",
+    "hy": "Ինձ շատ ավելի կօգնի, քան այն ստերը, որ մինչ այժմ ինձ ասել են։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0265",
+    "episode": 30,
+    "timecode": "13:26",
+    "start": 806,
+    "end": 807.5,
+    "es": "Bueno, está bien.",
+    "hy": "Դե լավ։"
+  },
+  {
+    "id": "c30-0266",
+    "episode": 30,
+    "timecode": "13:27",
+    "start": 807,
+    "end": 808.5,
+    "es": "¿Querés saber la verdad?",
+    "hy": "Ուզո՞ւմ ես իմանալ ճշմարտությունը։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0267",
+    "episode": 30,
+    "timecode": "13:28",
+    "start": 808,
+    "end": 809.5,
+    "es": "Sí.",
+    "hy": "Այո՛։"
+  },
+  {
+    "id": "c30-0268",
+    "episode": 30,
+    "timecode": "13:29",
+    "start": 809,
+    "end": 810.5,
+    "es": "De acuerdo.",
+    "hy": "Համաձայն եմ։"
+  },
+  {
+    "id": "c30-0269",
+    "episode": 30,
+    "timecode": "13:30",
+    "start": 810,
+    "end": 815,
+    "es": "Me parece bien que la sepas.",
+    "hy": "Ինձ ճիշտ է թվում, որ իմանաս այն։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0270",
+    "episode": 30,
+    "timecode": "13:35",
+    "start": 815,
+    "end": 821.5,
+    "es": "Tu papá tuvo otro hijo.",
+    "hy": "Քո հայրը ուրիշ երեխա է ունեցել։"
+  },
+  {
+    "id": "c30-0271",
+    "episode": 30,
+    "timecode": "13:43",
+    "start": 823,
+    "end": 826,
+    "es": "Por favor, no digas que yo te lo conté.",
+    "hy": "Խնդրում եմ, չասես, որ ես եմ քեզ պատմել։",
+    "grammar": "Imperativo negativo — Արգելական հրամայական, որը կազմվում է «no + Presente de subjuntivo» բանաձևով։"
+  },
+  {
+    "id": "c30-0272",
+    "episode": 30,
+    "timecode": "13:46",
+    "start": 826,
+    "end": 829,
+    "es": "En esta casa hemos jurado no hablar más de este asunto.",
+    "hy": "Այս տանը մենք երդվել ենք այլևս չխոսել այս հարցի մասին։"
+  },
+  {
+    "id": "c30-0273",
+    "episode": 30,
+    "timecode": "13:49",
+    "start": 829,
+    "end": 833,
+    "es": "Por favor, guardá el secreto.",
+    "hy": "Խնդրում եմ, պահի՛ր գաղտնիքը։",
+    "note": "«Guardar el secreto» — Գաղտնիքը պահել։"
+  },
+  {
+    "id": "c30-0274",
+    "episode": 30,
+    "timecode": "13:53",
+    "start": 833,
+    "end": 839.5,
+    "es": "Sí, no te preocupes.",
+    "hy": "Այո, մի անհանգստացիր։",
+    "grammar": "Imperativo negativo — Արգելական հրամայական, որը կազմվում է «no + Presente de subjuntivo» բանաձևով։"
+  },
+  {
+    "id": "c30-0275",
+    "episode": 30,
+    "timecode": "14:00",
+    "start": 840,
+    "end": 845,
+    "es": "Quiero saber dónde está mi hermano.",
+    "hy": "Ուզում եմ իմանալ՝ որտեղ է իմ եղբայրը։"
+  },
+  {
+    "id": "c30-0276",
+    "episode": 30,
+    "timecode": "14:05",
+    "start": 845,
+    "end": 847,
+    "es": "Por favor, Milagros, no haga ningún escándalo, ¿sí?",
+    "hy": "Խնդրում եմ, Միլագրոս, ոչ մի սկանդալ մի սարքեք, լա՞վ։",
+    "grammar": "Imperativo negativo — Արգելական հրամայական, որը կազմվում է «no + Presente de subjuntivo» բանաձևով։"
+  },
+  {
+    "id": "c30-0277",
+    "episode": 30,
+    "timecode": "14:07",
+    "start": 847,
+    "end": 848.5,
+    "es": "No voy a hacer ningún escándalo.",
+    "hy": "Ես ոչ մի սկանդալ չեմ սարքելու։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0278",
+    "episode": 30,
+    "timecode": "14:08",
+    "start": 848,
+    "end": 851,
+    "es": "Pero tranquilícese, por su bien.",
+    "hy": "Բայց հանգստացեք՝ ձեր իսկ լավի համար։"
+  },
+  {
+    "id": "c30-0279",
+    "episode": 30,
+    "timecode": "14:11",
+    "start": 851,
+    "end": 857,
+    "es": "¡Suscríbete!",
+    "hy": "Բաժանորդագրվի՛ր։",
+    "unclear": true
+  },
+  {
+    "id": "c30-0280",
+    "episode": 30,
+    "timecode": "14:17",
+    "start": 857,
+    "end": 860,
+    "es": "Vení para acá, subí, que no tengo mucho tiempo, vamos, subí.",
+    "hy": "Արի այստեղ, նստիր, շատ ժամանակ չունեմ, դե, նստիր։"
+  },
+  {
+    "id": "c30-0281",
+    "episode": 30,
+    "timecode": "14:20",
+    "start": 860,
+    "end": 866.5,
+    "es": "Sentate ahí.",
+    "hy": "Նստիր այնտեղ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0282",
+    "episode": 30,
+    "timecode": "14:31",
+    "start": 871,
+    "end": 872.5,
+    "es": "Mi hermana, Luisa.",
+    "hy": "Քույրս՝ Լուիսան։"
+  },
+  {
+    "id": "c30-0283",
+    "episode": 30,
+    "timecode": "14:32",
+    "start": 872,
+    "end": 873.5,
+    "es": "Hola, mucho gusto.",
+    "hy": "Բարև, շատ հաճելի է։"
+  },
+  {
+    "id": "c30-0284",
+    "episode": 30,
+    "timecode": "14:33",
+    "start": 873,
+    "end": 874.5,
+    "es": "Encantada, eh.",
+    "hy": "Շատ ուրախ եմ։"
+  },
+  {
+    "id": "c30-0285",
+    "episode": 30,
+    "timecode": "14:34",
+    "start": 874,
+    "end": 877,
+    "es": "Mi consentida sobrina, Victoria, Vicky para nosotros.",
+    "hy": "Իմ սիրելի զարմուհին՝ Վիկտորիան, մեզ համար՝ Վիկի։"
+  },
+  {
+    "id": "c30-0286",
+    "episode": 30,
+    "timecode": "14:37",
+    "start": 877,
+    "end": 879,
+    "es": "No, Victoria, Victoria.",
+    "hy": "Ոչ, Վիկտորիա, Վիկտորիա։"
+  },
+  {
+    "id": "c30-0287",
+    "episode": 30,
+    "timecode": "14:39",
+    "start": 879,
+    "end": 879.75,
+    "es": "¿Cómo estás?",
+    "hy": "Ինչպե՞ս ես։"
+  },
+  {
+    "id": "c30-0288",
+    "episode": 30,
+    "timecode": "14:39",
+    "start": 879.75,
+    "end": 880.5,
+    "es": "Hola, querida.",
+    "hy": "Բարև, սիրելիս։"
+  },
+  {
+    "id": "c30-0289",
+    "episode": 30,
+    "timecode": "14:40",
+    "start": 880,
+    "end": 882,
+    "es": "Bien, muy bien.",
+    "hy": "Լավ, շատ լավ։"
+  },
+  {
+    "id": "c30-0290",
+    "episode": 30,
+    "timecode": "14:42",
+    "start": 882,
+    "end": 884,
+    "es": "¿Es tu amiga, tío?",
+    "hy": "Քո ընկերուհի՞ն է, քեռի։"
+  },
+  {
+    "id": "c30-0291",
+    "episode": 30,
+    "timecode": "14:44",
+    "start": 884,
+    "end": 885.5,
+    "es": "Sí, es una amiga.",
+    "hy": "Այո, ընկերուհի է։"
+  },
+  {
+    "id": "c30-0292",
+    "episode": 30,
+    "timecode": "14:45",
+    "start": 885,
+    "end": 886.5,
+    "es": "¿Amiga?",
+    "hy": "Ընկերուհի՞։"
+  },
+  {
+    "id": "c30-0293",
+    "episode": 30,
+    "timecode": "14:46",
+    "start": 886,
+    "end": 888,
+    "es": "Es una muy buena amiga.",
+    "hy": "Շատ լավ ընկերուհի է։"
+  },
+  {
+    "id": "c30-0294",
+    "episode": 30,
+    "timecode": "14:48",
+    "start": 888,
+    "end": 889.5,
+    "es": "Buenísima, mi hija.",
+    "hy": "Հրաշալի է, աղջիկս։"
+  },
+  {
+    "id": "c30-0295",
+    "episode": 30,
+    "timecode": "14:49",
+    "start": 889,
+    "end": 892,
+    "es": "¡Escondida la tenías, sinvergüenza!",
+    "hy": "Թաքցրած էիր պահում, անամո՛թ։"
+  },
+  {
+    "id": "c30-0296",
+    "episode": 30,
+    "timecode": "14:52",
+    "start": 892,
+    "end": 895,
+    "es": "Es que acá todo el mundo está tan ocupado de sí mismo, se está mirando el ombligo,",
+    "hy": "Որովհետև այստեղ բոլորն այնքան են տարված իրենցով, միայն իրենց մասին են մտածում,",
+    "note": "«Mirarse el ombligo» — Միայն իր մասին մտածել, եսասեր լինել։"
+  },
+  {
+    "id": "c30-0297",
+    "episode": 30,
+    "timecode": "14:55",
+    "start": 895,
+    "end": 896.5,
+    "es": "que a quién le iba a contar.",
+    "hy": "ում պիտի պատմեի։"
+  },
+  {
+    "id": "c30-0298",
+    "episode": 30,
+    "timecode": "14:56",
+    "start": 896,
+    "end": 898,
+    "es": "No seas falso.",
+    "hy": "Կեղծավոր մի եղիր։",
+    "grammar": "Imperativo negativo — Արգելական հրամայական, որը կազմվում է «no + Presente de subjuntivo» բանաձևով։"
+  },
+  {
+    "id": "c30-0299",
+    "episode": 30,
+    "timecode": "14:58",
+    "start": 898,
+    "end": 898.5,
+    "es": "¿Cómo?",
+    "hy": "Ինչպե՞ս։"
+  },
+  {
+    "id": "c30-0300",
+    "episode": 30,
+    "timecode": "14:58",
+    "start": 898.5,
+    "end": 899,
+    "es": "¿Qué?",
+    "hy": "Ի՞նչ։"
+  },
+  {
+    "id": "c30-0301",
+    "episode": 30,
+    "timecode": "14:58",
+    "start": 899,
+    "end": 899.5,
+    "es": "Qué disparate.",
+    "hy": "Ի՜նչ անհեթեթություն։"
+  },
+  {
+    "id": "c30-0302",
+    "episode": 30,
+    "timecode": "14:59",
+    "start": 899,
+    "end": 902,
+    "es": "Me contó Damián que cultivás flores como para concurso.",
+    "hy": "Դամիանն ինձ պատմեց, որ մրցույթի արժանի ծաղիկներ ես աճեցնում։"
+  },
+  {
+    "id": "c30-0303",
+    "episode": 30,
+    "timecode": "15:02",
+    "start": 902,
+    "end": 903.5,
+    "es": "Ah, ¿te contó eso?",
+    "hy": "Ա՜հ, դա՞ պատմեց քեզ։"
+  },
+  {
+    "id": "c30-0304",
+    "episode": 30,
+    "timecode": "15:03",
+    "start": 903,
+    "end": 904.5,
+    "es": "Sí, ¿verdad?",
+    "hy": "Այո, ճի՞շտ է։"
+  },
+  {
+    "id": "c30-0305",
+    "episode": 30,
+    "timecode": "15:04",
+    "start": 904,
+    "end": 906,
+    "es": "Tengo unas rosas...",
+    "hy": "Մի քանի վարդեր ունեմ..."
+  },
+  {
+    "id": "c30-0306",
+    "episode": 30,
+    "timecode": "15:06",
+    "start": 906,
+    "end": 908,
+    "es": "Bueno, en realidad tenía unas rosas maravillosas.",
+    "hy": "Դե, իրականում հրաշալի վարդեր ունեի։"
+  },
+  {
+    "id": "c30-0307",
+    "episode": 30,
+    "timecode": "15:08",
+    "start": 908,
+    "end": 910,
+    "es": "Pero ahora tengo estas glicinas, ¿querés verlas?",
+    "hy": "Բայց հիմա այս գլիցինիաներն ունեմ, ուզո՞ւմ ես տեսնել։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0308",
+    "episode": 30,
+    "timecode": "15:10",
+    "start": 910,
+    "end": 911.5,
+    "es": "Ay, me encantaría.",
+    "hy": "Ա՜յ, մեծ հաճույքով։"
+  },
+  {
+    "id": "c30-0309",
+    "episode": 30,
+    "timecode": "15:11",
+    "start": 911,
+    "end": 912.5,
+    "es": "Sí, claro.",
+    "hy": "Այո, իհարկե։"
+  },
+  {
+    "id": "c30-0310",
+    "episode": 30,
+    "timecode": "15:12",
+    "start": 912,
+    "end": 913,
+    "es": "¡Buenas tardes, señora!",
+    "hy": "Բարի օր, տիկին։"
+  },
+  {
+    "id": "c30-0311",
+    "episode": 30,
+    "timecode": "15:12",
+    "start": 913,
+    "end": 914,
+    "es": "¡Buenas tardes, señora!",
+    "hy": "Բարի օր, տիկին։"
+  },
+  {
+    "id": "c30-0312",
+    "episode": 30,
+    "timecode": "15:14",
+    "start": 914,
+    "end": 916,
+    "es": "¿Quieren que les sirva el té ahora?",
+    "hy": "Ուզո՞ւմ եք թեյը հիմա մատուցեմ։"
+  },
+  {
+    "id": "c30-0313",
+    "episode": 30,
+    "timecode": "15:16",
+    "start": 916,
+    "end": 917.5,
+    "es": "No, Lina, después.",
+    "hy": "Ոչ, Լինա, հետո։"
+  },
+  {
+    "id": "c30-0314",
+    "episode": 30,
+    "timecode": "15:17",
+    "start": 917,
+    "end": 923.5,
+    "es": "¿Seguro?",
+    "hy": "Վստա՞հ եք։"
+  },
+  {
+    "id": "c30-0315",
+    "episode": 30,
+    "timecode": "15:32",
+    "start": 932,
+    "end": 934,
+    "es": "¿Me vas a decir que en todo el viaje usted no me dirigió la palabra y yo...",
+    "hy": "Ինձ ասելու եք, որ ամբողջ ճանապարհին դուք ինձ հետ մի բառ չփոխանակեցիք, իսկ ես...",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0316",
+    "episode": 30,
+    "timecode": "15:34",
+    "start": 934,
+    "end": 937,
+    "es": "...muzzarella, pero me quiere decir...",
+    "hy": "...լուռ մնացի, բայց կասե՞ք ինձ...",
+    "note": "«Hacerse / quedarse muzzarella» (արգենտինյան) — Լռել, ոչինչ չասել։"
+  },
+  {
+    "id": "c30-0317",
+    "episode": 30,
+    "timecode": "15:37",
+    "start": 937,
+    "end": 939,
+    "es": "...por qué no me habla?",
+    "hy": "...ինչո՞ւ ինձ հետ չեք խոսում։"
+  },
+  {
+    "id": "c30-0318",
+    "episode": 30,
+    "timecode": "15:39",
+    "start": 939,
+    "end": 940.5,
+    "es": "No tengo nada que hablar con vos, solo te traje aquí.",
+    "hy": "Քեզ հետ խոսելու ոչինչ չունեմ, պարզապես քեզ այստեղ բերեցի։"
+  },
+  {
+    "id": "c30-0319",
+    "episode": 30,
+    "timecode": "15:40",
+    "start": 940,
+    "end": 942,
+    "es": "Sí, ya veo que me trajo con mi bolso.",
+    "hy": "Այո, տեսնում եմ, որ պայուսակովս բերեցիք։"
+  },
+  {
+    "id": "c30-0320",
+    "episode": 30,
+    "timecode": "15:42",
+    "start": 942,
+    "end": 943.5,
+    "es": "¿Que me echó?",
+    "hy": "Ինձ աշխատանքից հեռացրի՞ք։"
+  },
+  {
+    "id": "c30-0321",
+    "episode": 30,
+    "timecode": "15:43",
+    "start": 943,
+    "end": 944.5,
+    "es": "Sí, sí, está, ¿viste? En serio, te echo yo.",
+    "hy": "Այո, այո, տեսա՞ր, լուրջ եմ ասում, ես եմ քեզ հեռացնում։"
+  },
+  {
+    "id": "c30-0322",
+    "episode": 30,
+    "timecode": "15:44",
+    "start": 944,
+    "end": 947,
+    "es": "Pero, pero...",
+    "hy": "Բայց, բայց..."
+  },
+  {
+    "id": "c30-0323",
+    "episode": 30,
+    "timecode": "15:47",
+    "start": 947,
+    "end": 949,
+    "es": "Qué loco, sí.",
+    "hy": "Ի՜նչ խենթություն է։"
+  },
+  {
+    "id": "c30-0324",
+    "episode": 30,
+    "timecode": "15:49",
+    "start": 949,
+    "end": 953,
+    "es": "¡Fuerte!",
+    "hy": "Դաժան է։"
+  },
+  {
+    "id": "c30-0325",
+    "episode": 30,
+    "timecode": "15:53",
+    "start": 953,
+    "end": 955,
+    "es": "Vení, Leticia,",
+    "hy": "Արի, Լետիսիա,"
+  },
+  {
+    "id": "c30-0326",
+    "episode": 30,
+    "timecode": "15:55",
+    "start": 955,
+    "end": 957,
+    "es": "mirá qué te parecen estos pájaros del paraíso.",
+    "hy": "նայիր՝ ինչպես են քեզ թվում այս դրախտային ծաղիկները։"
+  },
+  {
+    "id": "c30-0327",
+    "episode": 30,
+    "timecode": "15:57",
+    "start": 957,
+    "end": 960,
+    "es": "Son divinas las estrelitzias.",
+    "hy": "Սքանչելի են ստրիլիցիաները։"
+  },
+  {
+    "id": "c30-0328",
+    "episode": 30,
+    "timecode": "16:00",
+    "start": 960,
+    "end": 961.5,
+    "es": "¿Te gustan?",
+    "hy": "Դուր գալի՞ս են քեզ։"
+  },
+  {
+    "id": "c30-0329",
+    "episode": 30,
+    "timecode": "16:01",
+    "start": 961,
+    "end": 963,
+    "es": "Claro, son divinas.",
+    "hy": "Իհարկե, հիասքանչ են։"
+  },
+  {
+    "id": "c30-0330",
+    "episode": 30,
+    "timecode": "16:03",
+    "start": 963,
+    "end": 965,
+    "es": "¡Te felicito!",
+    "hy": "Շնորհավորում եմ քեզ։"
+  },
+  {
+    "id": "c30-0331",
+    "episode": 30,
+    "timecode": "16:05",
+    "start": 965,
+    "end": 966.5,
+    "es": "Tenés una mano bárbara.",
+    "hy": "Հրաշալի ձեռք ունես։",
+    "note": "«Bárbaro/a» (արգենտինյան) — Հիանալի, սքանչելի, ընտիր։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0332",
+    "episode": 30,
+    "timecode": "16:06",
+    "start": 966,
+    "end": 968,
+    "es": "Es que les dedico mucho tiempo, ¿sabés?",
+    "hy": "Որովհետև դրանց շատ ժամանակ եմ նվիրում, գիտե՞ս։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0333",
+    "episode": 30,
+    "timecode": "16:08",
+    "start": 968,
+    "end": 970,
+    "es": "Porque son como...",
+    "hy": "Որովհետև նրանք նման են..."
+  },
+  {
+    "id": "c30-0334",
+    "episode": 30,
+    "timecode": "16:10",
+    "start": 970,
+    "end": 972,
+    "es": "...como criaturas.",
+    "hy": "...մանուկների։"
+  },
+  {
+    "id": "c30-0335",
+    "episode": 30,
+    "timecode": "16:12",
+    "start": 972,
+    "end": 974,
+    "es": "En realidad son mis criaturas.",
+    "hy": "Իրականում դրանք իմ զավակներն են։"
+  },
+  {
+    "id": "c30-0336",
+    "episode": 30,
+    "timecode": "16:14",
+    "start": 974,
+    "end": 975.5,
+    "es": "¡Qué encanto!",
+    "hy": "Ի՜նչ հմայք է։"
+  },
+  {
+    "id": "c30-0337",
+    "episode": 30,
+    "timecode": "16:15",
+    "start": 975,
+    "end": 976.5,
+    "es": "¡Qué encanto!",
+    "hy": "Ի՜նչ հմայք է։"
+  },
+  {
+    "id": "c30-0338",
+    "episode": 30,
+    "timecode": "16:16",
+    "start": 976,
+    "end": 979,
+    "es": "Yo no dejo ni que el jardinero las toque.",
+    "hy": "Ես նույնիսկ այգեպանին չեմ թողնում դիպչել դրանց։"
+  },
+  {
+    "id": "c30-0339",
+    "episode": 30,
+    "timecode": "16:19",
+    "start": 979,
+    "end": 982,
+    "es": "No, no, no, porque yo creo en el refrán.",
+    "hy": "Ոչ, ոչ, ոչ, որովհետև ես հավատում եմ ասացվածքին։"
+  },
+  {
+    "id": "c30-0340",
+    "episode": 30,
+    "timecode": "16:22",
+    "start": 982,
+    "end": 983.5,
+    "es": "¿Sabés?",
+    "hy": "Գիտե՞ս։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0341",
+    "episode": 30,
+    "timecode": "16:23",
+    "start": 983,
+    "end": 988,
+    "es": "Si querés las cosas bien hechas, hacelas vos misma.",
+    "hy": "Եթե ուզում ես, որ գործը լավ արվի, ինքդ արա։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0342",
+    "episode": 30,
+    "timecode": "16:28",
+    "start": 988,
+    "end": 991,
+    "es": "Muy bien pensado.",
+    "hy": "Շատ ճիշտ է մտածված։"
+  },
+  {
+    "id": "c30-0343",
+    "episode": 30,
+    "timecode": "16:31",
+    "start": 991,
+    "end": 992.5,
+    "es": "Quería hacerte una pregunta.",
+    "hy": "Ուզում էի քեզ մի հարց տալ։"
+  },
+  {
+    "id": "c30-0344",
+    "episode": 30,
+    "timecode": "16:32",
+    "start": 992,
+    "end": 993.5,
+    "es": "Sí.",
+    "hy": "Այո։"
+  },
+  {
+    "id": "c30-0345",
+    "episode": 30,
+    "timecode": "16:33",
+    "start": 993,
+    "end": 997,
+    "es": "La chica, la que estaba sirviendo el té...",
+    "hy": "Այն աղջիկը, որը թեյ էր մատուցում..."
+  },
+  {
+    "id": "c30-0346",
+    "episode": 30,
+    "timecode": "16:37",
+    "start": 997,
+    "end": 999,
+    "es": "¿Cómo se llama?",
+    "hy": "Ինչպե՞ս է նրա անունը։"
+  },
+  {
+    "id": "c30-0347",
+    "episode": 30,
+    "timecode": "16:39",
+    "start": 999,
+    "end": 1000.5,
+    "es": "¿Cómo la llamaste?",
+    "hy": "Ինչպե՞ս կանչեցիր նրան։"
+  },
+  {
+    "id": "c30-0348",
+    "episode": 30,
+    "timecode": "16:40",
+    "start": 1000,
+    "end": 1002,
+    "es": "Lina.",
+    "hy": "Լինա։"
+  },
+  {
+    "id": "c30-0349",
+    "episode": 30,
+    "timecode": "16:42",
+    "start": 1002,
+    "end": 1002.75,
+    "es": "Ah, Lina.",
+    "hy": "Ա՜հ, Լինա։"
+  },
+  {
+    "id": "c30-0350",
+    "episode": 30,
+    "timecode": "16:42",
+    "start": 1002.75,
+    "end": 1003.5,
+    "es": "Ah.",
+    "hy": "Ա՜հ։"
+  },
+  {
+    "id": "c30-0351",
+    "episode": 30,
+    "timecode": "16:43",
+    "start": 1003,
+    "end": 1004.5,
+    "es": "¿Y ese es su nombre, Lina?",
+    "hy": "Եվ դա նրա անո՞ւնն է՝ Լինա։"
+  },
+  {
+    "id": "c30-0352",
+    "episode": 30,
+    "timecode": "16:44",
+    "start": 1004,
+    "end": 1006,
+    "es": "Lina.",
+    "hy": "Լինա։"
+  },
+  {
+    "id": "c30-0353",
+    "episode": 30,
+    "timecode": "16:46",
+    "start": 1006,
+    "end": 1007.5,
+    "es": "Sí, Lina, Butterfly.",
+    "hy": "Այո, Լինա, «Թիթեռնիկ»։"
+  },
+  {
+    "id": "c30-0354",
+    "episode": 30,
+    "timecode": "16:47",
+    "start": 1007,
+    "end": 1011,
+    "es": "Ay, no sé, porque de los nombres se ocupa el mayordomo.",
+    "hy": "Ա՜յ, չգիտեմ, որովհետև անուններով պալատապետն է զբաղվում։"
+  },
+  {
+    "id": "c30-0355",
+    "episode": 30,
+    "timecode": "16:51",
+    "start": 1011,
+    "end": 1012.5,
+    "es": "Yo me ocupo de las estrelitzias.",
+    "hy": "Ես զբաղվում եմ ստրիլիցիաներով։"
+  },
+  {
+    "id": "c30-0356",
+    "episode": 30,
+    "timecode": "16:52",
+    "start": 1012,
+    "end": 1013.5,
+    "es": "¿Te encantan?",
+    "hy": "Շա՞տ ես սիրում դրանք։"
+  },
+  {
+    "id": "c30-0357",
+    "episode": 30,
+    "timecode": "16:53",
+    "start": 1013,
+    "end": 1016,
+    "es": "¿No te gustan las estrelitzias?",
+    "hy": "Քեզ դուր չե՞ն գալիս ստրիլիցիաները։"
+  },
+  {
+    "id": "c30-0358",
+    "episode": 30,
+    "timecode": "16:56",
+    "start": 1016,
+    "end": 1017.5,
+    "es": "¡Ay, Leticia, decime!",
+    "hy": "Ա՜յ, Լետիսիա, ասա ինձ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0359",
+    "episode": 30,
+    "timecode": "16:57",
+    "start": 1017,
+    "end": 1020,
+    "es": "No, sí, divinas, divinas, divinas, de verdad.",
+    "hy": "Ոչ, այո, սքանչելի են, սքանչելի, իսկապես։"
+  },
+  {
+    "id": "c30-0360",
+    "episode": 30,
+    "timecode": "17:00",
+    "start": 1020,
+    "end": 1021.5,
+    "es": "Señora, hay un llamado para usted.",
+    "hy": "Տիկին, ձեզ հեռախոսազանգ կա։"
+  },
+  {
+    "id": "c30-0361",
+    "episode": 30,
+    "timecode": "17:01",
+    "start": 1021,
+    "end": 1023,
+    "es": "Ay, por favor, no estoy para nadie.",
+    "hy": "Ա՜յ, խնդրում եմ, ոչ ոքի համար չկամ։"
+  },
+  {
+    "id": "c30-0362",
+    "episode": 30,
+    "timecode": "17:03",
+    "start": 1023,
+    "end": 1026,
+    "es": "Sí, el doctor Astigueta de Italia.",
+    "hy": "Այո, դոկտոր Աստիգետան է՝ Իտալիայից։"
+  },
+  {
+    "id": "c30-0363",
+    "episode": 30,
+    "timecode": "17:06",
+    "start": 1026,
+    "end": 1028,
+    "es": "¿Él?",
+    "hy": "Նա՞։"
+  },
+  {
+    "id": "c30-0364",
+    "episode": 30,
+    "timecode": "17:08",
+    "start": 1028,
+    "end": 1029.5,
+    "es": "Dígale que ya voy.",
+    "hy": "Ասեք նրան՝ հիմա գալիս եմ։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0365",
+    "episode": 30,
+    "timecode": "17:09",
+    "start": 1029,
+    "end": 1032,
+    "es": "Bien, señora.",
+    "hy": "Լավ, տիկին։"
+  },
+  {
+    "id": "c30-0366",
+    "episode": 30,
+    "timecode": "17:12",
+    "start": 1032,
+    "end": 1033.5,
+    "es": "Leticia, ¿no te importa?",
+    "hy": "Լետիսիա, դեմ չե՞ս։"
+  },
+  {
+    "id": "c30-0367",
+    "episode": 30,
+    "timecode": "17:13",
+    "start": 1033,
+    "end": 1034,
+    "es": "No.",
+    "hy": "Ոչ։"
+  },
+  {
+    "id": "c30-0368",
+    "episode": 30,
+    "timecode": "17:13",
+    "start": 1034,
+    "end": 1035,
+    "es": "Te dejo un momento, ya vuelvo.",
+    "hy": "Մի րոպեով թողնում եմ քեզ, հիմա կվերադառնամ։"
+  },
+  {
+    "id": "c30-0369",
+    "episode": 30,
+    "timecode": "17:15",
+    "start": 1035,
+    "end": 1041,
+    "es": "Está todo bien.",
+    "hy": "Ամեն ինչ կարգին է։"
+  },
+  {
+    "id": "c30-0370",
+    "episode": 30,
+    "timecode": "17:21",
+    "start": 1041,
+    "end": 1047.5,
+    "es": "Lina...",
+    "hy": "Լինա..."
+  },
+  {
+    "id": "c30-0371",
+    "episode": 30,
+    "timecode": "17:28",
+    "start": 1048,
+    "end": 1054,
+    "es": "Y lo que yo solicito a las autoridades de este convento, bueno, a usted, madre, es que...",
+    "hy": "Եվ այն, ինչ խնդրում եմ այս վանքի ղեկավարությունից, այսինքն՝ ձեզանից, մայրապետ, այն է, որ..."
+  },
+  {
+    "id": "c30-0372",
+    "episode": 30,
+    "timecode": "17:34",
+    "start": 1054,
+    "end": 1056,
+    "es": "...por favor guarde el secreto.",
+    "hy": "...խնդրում եմ, պահեք գաղտնիքը։",
+    "note": "«Guardar el secreto» — Գաղտնիքը պահել։"
+  },
+  {
+    "id": "c30-0373",
+    "episode": 30,
+    "timecode": "17:36",
+    "start": 1056,
+    "end": 1057.5,
+    "es": "Pero señor Di Carlo...",
+    "hy": "Բայց պարոն Դի Կառլո..."
+  },
+  {
+    "id": "c30-0374",
+    "episode": 30,
+    "timecode": "17:37",
+    "start": 1057,
+    "end": 1060,
+    "es": "No, no, no, guarde el secreto, si no mi familia va a ser una tragedia.",
+    "hy": "Ոչ, ոչ, ոչ, պահեք գաղտնիքը, թե չէ իմ ընտանիքում ողբերգություն կլինի։",
+    "note": "«Guardar el secreto» — Գաղտնիքը պահել։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0375",
+    "episode": 30,
+    "timecode": "17:40",
+    "start": 1060,
+    "end": 1061.5,
+    "es": "Pero...",
+    "hy": "Բայց..."
+  },
+  {
+    "id": "c30-0376",
+    "episode": 30,
+    "timecode": "17:41",
+    "start": 1061,
+    "end": 1067,
+    "es": "Ustedes no conocen muchos detalles, eso los haría aceptar sin discutir.",
+    "hy": "Դուք շատ մանրամասներ չգիտեք, դրանք ձեզ կստիպեին առանց վիճելու համաձայնվել։"
+  },
+  {
+    "id": "c30-0377",
+    "episode": 30,
+    "timecode": "17:47",
+    "start": 1067,
+    "end": 1073,
+    "es": "Si se descubre lo de esta chica, tanto mi familia como mi carrera política se deshacen.",
+    "hy": "Եթե այս աղջկա պատմությունը բացահայտվի, թե՛ ընտանիքս, թե՛ քաղաքական կարիերաս կփլուզվեն։"
+  },
+  {
+    "id": "c30-0378",
+    "episode": 30,
+    "timecode": "17:53",
+    "start": 1073,
+    "end": 1074.5,
+    "es": "Totalmente.",
+    "hy": "Ամբողջությամբ։"
+  },
+  {
+    "id": "c30-0379",
+    "episode": 30,
+    "timecode": "17:54",
+    "start": 1074,
+    "end": 1076,
+    "es": "Pero Milagros también es de su familia.",
+    "hy": "Բայց Միլագրոսն էլ է ձեր ընտանիքից։"
+  },
+  {
+    "id": "c30-0380",
+    "episode": 30,
+    "timecode": "17:56",
+    "start": 1076,
+    "end": 1081,
+    "es": "Es que no quiero a esa chica en mi casa.",
+    "hy": "Բանն այն է, որ այդ աղջկան իմ տանը չեմ ուզում։"
+  },
+  {
+    "id": "c30-0381",
+    "episode": 30,
+    "timecode": "18:01",
+    "start": 1081,
+    "end": 1086,
+    "es": "Yo sé que su manutención cuesta dinero, pero les voy a acercar una suma...",
+    "hy": "Ես գիտեմ, որ նրա պահպանումը փող արժե, բայց ձեզ կփոխանցեմ մի գումար...",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0382",
+    "episode": 30,
+    "timecode": "18:06",
+    "start": 1086,
+    "end": 1092,
+    "es": "...bastante considerable para que la tengan aquí.",
+    "hy": "...բավականին զգալի, որպեսզի նրան այստեղ պահեք։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0383",
+    "episode": 30,
+    "timecode": "18:12",
+    "start": 1092,
+    "end": 1096,
+    "es": "Por favor, dele una oportunidad a Cholito, ella realmente es...",
+    "hy": "Խնդրում եմ, մի հնարավորություն տվեք Չոլիտոյին, նա իսկապես..."
+  },
+  {
+    "id": "c30-0384",
+    "episode": 30,
+    "timecode": "18:16",
+    "start": 1096,
+    "end": 1099,
+    "es": "...por favor, dele una oportunidad.",
+    "hy": "...խնդրում եմ, մի հնարավորություն տվեք նրան։"
+  },
+  {
+    "id": "c30-0385",
+    "episode": 30,
+    "timecode": "18:19",
+    "start": 1099,
+    "end": 1101,
+    "es": "Está bien, padre Manuel.",
+    "hy": "Լավ, հայր Մանուել։"
+  },
+  {
+    "id": "c30-0386",
+    "episode": 30,
+    "timecode": "18:21",
+    "start": 1101,
+    "end": 1103,
+    "es": "Está bien.",
+    "hy": "Լավ։"
+  },
+  {
+    "id": "c30-0387",
+    "episode": 30,
+    "timecode": "18:23",
+    "start": 1103,
+    "end": 1106,
+    "es": "Haremos lo que el señor Di Carlo nos pide.",
+    "hy": "Կանենք այն, ինչ պարոն Դի Կառլոն մեզանից խնդրում է։"
+  },
+  {
+    "id": "c30-0388",
+    "episode": 30,
+    "timecode": "18:26",
+    "start": 1106,
+    "end": 1108,
+    "es": "Gracias, madre.",
+    "hy": "Շնորհակալություն, մայրապետ։"
+  },
+  {
+    "id": "c30-0389",
+    "episode": 30,
+    "timecode": "18:28",
+    "start": 1108,
+    "end": 1114.5,
+    "es": "Muchísimas gracias.",
+    "hy": "Շատ-շատ շնորհակալություն։"
+  },
+  {
+    "id": "c30-0390",
+    "episode": 30,
+    "timecode": "18:38",
+    "start": 1118,
+    "end": 1119.5,
+    "es": "¿Qué te parece la novedad?",
+    "hy": "Ի՞նչ կարծիք ունես այս նորության մասին։"
+  },
+  {
+    "id": "c30-0391",
+    "episode": 30,
+    "timecode": "18:39",
+    "start": 1119,
+    "end": 1122,
+    "es": "No sé, me sorprende, sí.",
+    "hy": "Չգիտեմ, զարմացնում է ինձ, այո։"
+  },
+  {
+    "id": "c30-0392",
+    "episode": 30,
+    "timecode": "18:42",
+    "start": 1122,
+    "end": 1123.5,
+    "es": "A mí también.",
+    "hy": "Ինձ էլ։"
+  },
+  {
+    "id": "c30-0393",
+    "episode": 30,
+    "timecode": "18:43",
+    "start": 1123,
+    "end": 1125,
+    "es": "¿Qué opinás?",
+    "hy": "Ի՞նչ կարծիք ունես։"
+  },
+  {
+    "id": "c30-0394",
+    "episode": 30,
+    "timecode": "18:45",
+    "start": 1125,
+    "end": 1131,
+    "es": "Y no sé, me parece raro, me parece muy loco tener un hermano y no conocerlo.",
+    "hy": "Դե չգիտեմ, տարօրինակ է թվում, շատ խենթ բան է թվում եղբայր ունենալ ու նրան չճանաչել։"
+  },
+  {
+    "id": "c30-0395",
+    "episode": 30,
+    "timecode": "18:51",
+    "start": 1131,
+    "end": 1132.5,
+    "es": "¿Qué sé yo?",
+    "hy": "Ի՞նչ իմանամ։"
+  },
+  {
+    "id": "c30-0396",
+    "episode": 30,
+    "timecode": "18:51",
+    "start": 1132.5,
+    "end": 1134,
+    "es": "Me tiene muy mal, ¿sabés?",
+    "hy": "Ինձ շատ է տանջում, գիտե՞ս։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0397",
+    "episode": 30,
+    "timecode": "18:54",
+    "start": 1134,
+    "end": 1137,
+    "es": "Sí, pero bueno, ¿mal por qué?",
+    "hy": "Այո, բայց դե, ինչո՞ւ է տանջում։"
+  },
+  {
+    "id": "c30-0398",
+    "episode": 30,
+    "timecode": "18:57",
+    "start": 1137,
+    "end": 1143,
+    "es": "No sé, por ahí, por las ganas que siempre tuve de tener un hermano.",
+    "hy": "Չգիտեմ, գուցե այն մեծ ցանկության պատճառով, որ միշտ ունեցել եմ՝ եղբայր ունենալու։"
+  },
+  {
+    "id": "c30-0399",
+    "episode": 30,
+    "timecode": "19:03",
+    "start": 1143,
+    "end": 1145,
+    "es": "Bueno, tuviste, tenés a Vicky.",
+    "hy": "Դե, ունես Վիկիին։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0400",
+    "episode": 30,
+    "timecode": "19:05",
+    "start": 1145,
+    "end": 1146.5,
+    "es": "No, sí, pero Vicky es distinto.",
+    "hy": "Ոչ, այո, բայց Վիկին ուրիշ է։"
+  },
+  {
+    "id": "c30-0401",
+    "episode": 30,
+    "timecode": "19:06",
+    "start": 1146,
+    "end": 1149,
+    "es": "Vicky, Victoria es mujer...",
+    "hy": "Վիկին՝ Վիկտորիան, աղջիկ է..."
+  },
+  {
+    "id": "c30-0402",
+    "episode": 30,
+    "timecode": "19:09",
+    "start": 1149,
+    "end": 1151,
+    "es": "Es otra cosa, yo...",
+    "hy": "Դա ուրիշ բան է, ես..."
+  },
+  {
+    "id": "c30-0403",
+    "episode": 30,
+    "timecode": "19:11",
+    "start": 1151,
+    "end": 1154,
+    "es": "Cuando ella quería jugar a las muñecas, yo quería jugar al fútbol.",
+    "hy": "Երբ նա ուզում էր տիկնիկներով խաղալ, ես ուզում էի ֆուտբոլ խաղալ։"
+  },
+  {
+    "id": "c30-0404",
+    "episode": 30,
+    "timecode": "19:14",
+    "start": 1154,
+    "end": 1155.5,
+    "es": "Es diferente.",
+    "hy": "Տարբեր է։"
+  },
+  {
+    "id": "c30-0405",
+    "episode": 30,
+    "timecode": "19:15",
+    "start": 1155,
+    "end": 1158,
+    "es": "No, no, yo quería un compinche.",
+    "hy": "Ոչ, ոչ, ես մտերիմ ընկեր ու ընկերակից էի ուզում։",
+    "note": "«Compinche» (արգենտինյան) — Մտերիմ ընկեր, հավատարիմ ընկերակից։"
+  },
+  {
+    "id": "c30-0406",
+    "episode": 30,
+    "timecode": "19:18",
+    "start": 1158,
+    "end": 1159.5,
+    "es": "¿Como vos?",
+    "hy": "Քեզ պե՞ս։"
+  },
+  {
+    "id": "c30-0407",
+    "episode": 30,
+    "timecode": "19:19",
+    "start": 1159,
+    "end": 1161,
+    "es": "Sí.",
+    "hy": "Այո։"
+  },
+  {
+    "id": "c30-0408",
+    "episode": 30,
+    "timecode": "19:21",
+    "start": 1161,
+    "end": 1162.5,
+    "es": "Y ahora estás...",
+    "hy": "Իսկ հիմա դու..."
+  },
+  {
+    "id": "c30-0409",
+    "episode": 30,
+    "timecode": "19:22",
+    "start": 1162,
+    "end": 1165,
+    "es": "No sé, ¿te gustaría encontrarlo?",
+    "hy": "Չգիտեմ, կուզենայի՞ր գտնել նրան։"
+  },
+  {
+    "id": "c30-0410",
+    "episode": 30,
+    "timecode": "19:25",
+    "start": 1165,
+    "end": 1168,
+    "es": "No sabés cuánto.",
+    "hy": "Չես պատկերացնում՝ որքան։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0411",
+    "episode": 30,
+    "timecode": "19:28",
+    "start": 1168,
+    "end": 1173,
+    "es": "Pasa que pienso y pienso y no sé por dónde empezar a buscar.",
+    "hy": "Բանն այն է, որ մտածում եմ ու մտածում, բայց չգիտեմ՝ որտեղից սկսել փնտրել։"
+  },
+  {
+    "id": "c30-0412",
+    "episode": 30,
+    "timecode": "19:33",
+    "start": 1173,
+    "end": 1177,
+    "es": "Yo no tengo idea tampoco de por dónde empezar, pero te puedo ayudar si vos querés.",
+    "hy": "Ես էլ գաղափար չունեմ՝ որտեղից սկսել, բայց կարող եմ քեզ օգնել, եթե դու ուզում ես։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0413",
+    "episode": 30,
+    "timecode": "19:37",
+    "start": 1177,
+    "end": 1179,
+    "es": "Bueno, pero no podríamos hacer nada.",
+    "hy": "Դե, բայց մենք ոչինչ չէինք կարող անել։",
+    "grammar": "Condicional simple — Պայմանական եղանակ. ցանկություն, քաղաքավարի խնդրանք կամ ենթադրյալ արդյունք։"
+  },
+  {
+    "id": "c30-0414",
+    "episode": 30,
+    "timecode": "19:39",
+    "start": 1179,
+    "end": 1180,
+    "es": "¿Por qué?",
+    "hy": "Ինչո՞ւ։"
+  },
+  {
+    "id": "c30-0415",
+    "episode": 30,
+    "timecode": "19:39",
+    "start": 1180,
+    "end": 1181,
+    "es": "¿Sabés lo que me contó mi abuela?",
+    "hy": "Գիտե՞ս՝ տատիկս ինձ ինչ պատմեց։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0416",
+    "episode": 30,
+    "timecode": "19:41",
+    "start": 1181,
+    "end": 1183,
+    "es": "¿Qué?",
+    "hy": "Ի՞նչ։"
+  },
+  {
+    "id": "c30-0417",
+    "episode": 30,
+    "timecode": "19:41",
+    "start": 1183,
+    "end": 1185,
+    "es": "Que en todos estos años contrató 15 detectives.",
+    "hy": "Որ այս բոլոր տարիների ընթացքում 15 խուզարկու է վարձել։"
+  },
+  {
+    "id": "c30-0418",
+    "episode": 30,
+    "timecode": "19:45",
+    "start": 1185,
+    "end": 1186.5,
+    "es": "¡15, Bobby!",
+    "hy": "15 խուզարկու, Բոբի՛։"
+  },
+  {
+    "id": "c30-0419",
+    "episode": 30,
+    "timecode": "19:46",
+    "start": 1186,
+    "end": 1188,
+    "es": "¡15!",
+    "hy": "15։"
+  },
+  {
+    "id": "c30-0420",
+    "episode": 30,
+    "timecode": "19:46",
+    "start": 1188,
+    "end": 1190,
+    "es": "No, 15 detectives.",
+    "hy": "Ոչ, 15 խուզարկու։"
+  },
+  {
+    "id": "c30-0421",
+    "episode": 30,
+    "timecode": "19:50",
+    "start": 1190,
+    "end": 1192,
+    "es": "Bueno, ni ellos pudieron.",
+    "hy": "Դե, նույնիսկ նրանք չկարողացան։"
+  },
+  {
+    "id": "c30-0422",
+    "episode": 30,
+    "timecode": "19:52",
+    "start": 1192,
+    "end": 1198.5,
+    "es": "¿Qué podríamos hacer nosotros?",
+    "hy": "Մենք ի՞նչ կարող էինք անել։",
+    "grammar": "Condicional simple — Պայմանական եղանակ. ցանկություն, քաղաքավարի խնդրանք կամ ենթադրյալ արդյունք։"
+  },
+  {
+    "id": "c30-0423",
+    "episode": 30,
+    "timecode": "20:09",
+    "start": 1209,
+    "end": 1211,
+    "es": "Sí, vos extrañabas todo esto.",
+    "hy": "Այո, դու կարոտել էիր այս ամենին։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0424",
+    "episode": 30,
+    "timecode": "20:11",
+    "start": 1211,
+    "end": 1212.5,
+    "es": "¡Cambiá esa cara!",
+    "hy": "Փոխի՛ր այդ դեմքդ։"
+  },
+  {
+    "id": "c30-0425",
+    "episode": 30,
+    "timecode": "20:12",
+    "start": 1212,
+    "end": 1213.5,
+    "es": "Esa era Gloria, claro.",
+    "hy": "Այդպես է, Գլորիա, իհարկե։"
+  },
+  {
+    "id": "c30-0426",
+    "episode": 30,
+    "timecode": "20:13",
+    "start": 1213,
+    "end": 1216,
+    "es": "Eso era, Gloria, pero entendeme vos a mí, ¿viste?",
+    "hy": "Այդպես է, Գլորիա, բայց դու էլ ինձ հասկացիր, տեսա՞ր։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0427",
+    "episode": 30,
+    "timecode": "20:16",
+    "start": 1216,
+    "end": 1221,
+    "es": "Yo no volví a buscar un premio, es que a mí me rajaron de mi laburo.",
+    "hy": "Ես մրցանակ ստանալու համար չեմ վերադարձել, ինձ աշխատանքից հեռացրել են։",
+    "note": "«Laburo / laburar» (արգենտինյան) — Աշխատանք / աշխատել։ «Rajar» (արգենտինյան) — Հեռացնել աշխատանքից կամ արագ հեռանալ («¡Rajá de acá!» = Կորի՛ր այստեղից)։"
+  },
+  {
+    "id": "c30-0428",
+    "episode": 30,
+    "timecode": "20:21",
+    "start": 1221,
+    "end": 1223,
+    "es": "¿Por qué te rajaron?",
+    "hy": "Ինչո՞ւ քեզ հեռացրին։",
+    "note": "«Rajar» (արգենտինյան) — Հեռացնել աշխատանքից կամ արագ հեռանալ («¡Rajá de acá!» = Կորի՛ր այստեղից)։"
+  },
+  {
+    "id": "c30-0429",
+    "episode": 30,
+    "timecode": "20:23",
+    "start": 1223,
+    "end": 1224.5,
+    "es": "Sí, ya lo sé, me rajaron.",
+    "hy": "Այո, արդեն գիտեմ, հեռացրին։",
+    "note": "«Rajar» (արգենտինյան) — Հեռացնել աշխատանքից կամ արագ հեռանալ («¡Rajá de acá!» = Կորի՛ր այստեղից)։"
+  },
+  {
+    "id": "c30-0430",
+    "episode": 30,
+    "timecode": "20:24",
+    "start": 1224,
+    "end": 1226,
+    "es": "Ni siquiera me lo dijeron.",
+    "hy": "Նույնիսկ պատճառը չասացին։",
+    "grammar": "Pronombres de objeto directo e indirecto — Ուղիղ և անուղղակի խնդրի դերանունների համադրություն կամ միացում բային։"
+  },
+  {
+    "id": "c30-0431",
+    "episode": 30,
+    "timecode": "20:26",
+    "start": 1226,
+    "end": 1228,
+    "es": "Me rajaron así, chau.",
+    "hy": "Այդպես ուղղակի հանեցին, վերջ։",
+    "note": "«Rajar» (արգենտինյան) — Հեռացնել աշխատանքից կամ արագ հեռանալ («¡Rajá de acá!» = Կորի՛ր այստեղից)։"
+  },
+  {
+    "id": "c30-0432",
+    "episode": 30,
+    "timecode": "20:28",
+    "start": 1228,
+    "end": 1230,
+    "es": "Qué importa, no importa nada, ¿sabés qué?",
+    "hy": "Ի՞նչ կարևոր է, ոչինչ կարևոր չէ, գիտե՞ս ինչ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0433",
+    "episode": 30,
+    "timecode": "20:30",
+    "start": 1230,
+    "end": 1232,
+    "es": "Yo ya sé por qué me echaron.",
+    "hy": "Ես արդեն գիտեմ՝ ինչու ինձ հեռացրին։"
+  },
+  {
+    "id": "c30-0434",
+    "episode": 30,
+    "timecode": "20:32",
+    "start": 1232,
+    "end": 1233.5,
+    "es": "A ver, ¿por qué? Contame.",
+    "hy": "Տեսնենք՝ ինչո՞ւ։ Պատմիր ինձ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0435",
+    "episode": 30,
+    "timecode": "20:33",
+    "start": 1233,
+    "end": 1237,
+    "es": "Y por todas las macanas que me mandé, por eso.",
+    "hy": "Այն բոլոր անհաջողությունների ու սխալների պատճառով, որ արել եմ, դրա համար։",
+    "note": "«Macana» (արգենտինյան) — Սխալ, հիմարություն, ափսոսանք («qué macana»)։"
+  },
+  {
+    "id": "c30-0436",
+    "episode": 30,
+    "timecode": "20:37",
+    "start": 1237,
+    "end": 1242,
+    "es": "Aunque para mí Bernardo buchoneó lo de la foto, ¿sabés?",
+    "hy": "Թեև ինձ թվում է՝ Բեռնարդոն մատնեց լուսանկարի պատմությունը, գիտե՞ս։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0437",
+    "episode": 30,
+    "timecode": "20:42",
+    "start": 1242,
+    "end": 1246,
+    "es": "¿Qué foto?",
+    "hy": "Ի՞նչ լուսանկար։"
+  },
+  {
+    "id": "c30-0438",
+    "episode": 30,
+    "timecode": "20:46",
+    "start": 1246,
+    "end": 1252.5,
+    "es": "No importa qué foto.",
+    "hy": "Կարևոր չէ՝ ինչ լուսանկար։"
+  },
+  {
+    "id": "c30-0439",
+    "episode": 30,
+    "timecode": "20:55",
+    "start": 1255,
+    "end": 1258,
+    "es": "Ni siquiera me dejaron despedirme de la gente de la casa, ¿sí?",
+    "hy": "Նույնիսկ թույլ չտվեցին տան մարդկանց հրաժեշտ տալ, հասկանո՞ւմ ես։"
+  },
+  {
+    "id": "c30-0440",
+    "episode": 30,
+    "timecode": "20:58",
+    "start": 1258,
+    "end": 1264.5,
+    "es": "Yo le quería dar un beso a la doña, a la Mariposa, a Socorro, a Rocky, a Ramón, loco, es una macana, ¿eh?",
+    "hy": "Ես ուզում էի համբուրել տիկնոջը, Մարիպոսային, Սոկոռոյին, Ռոկիին, Ռամոնին, ի՜նչ ափսոս է, չէ՞։",
+    "note": "«Macana» (արգենտինյան) — Սխալ, հիմարություն, ափսոսանք («qué macana»)։"
+  },
+  {
+    "id": "c30-0441",
+    "episode": 30,
+    "timecode": "21:07",
+    "start": 1267,
+    "end": 1270,
+    "es": "Puede ser que cuando no te extraño a vos,",
+    "hy": "Կարող է լինել, որ երբ քեզ չեմ կարոտում,"
+  },
+  {
+    "id": "c30-0442",
+    "episode": 30,
+    "timecode": "21:10",
+    "start": 1270,
+    "end": 1274,
+    "es": "extraño a Cachete y si no extraño a la gente de la casa.",
+    "hy": "կարոտում եմ Կաչետեին, իսկ եթե ոչ՝ տան մարդկանց եմ կարոտում։"
+  },
+  {
+    "id": "c30-0443",
+    "episode": 30,
+    "timecode": "21:14",
+    "start": 1274,
+    "end": 1275.5,
+    "es": "¿Uno podrá vivir sin extrañar a alguien alguna vez?",
+    "hy": "Մարդ երբևէ կարո՞ղ է ապրել առանց որևէ մեկին կարոտելու։"
+  },
+  {
+    "id": "c30-0444",
+    "episode": 30,
+    "timecode": "21:15",
+    "start": 1275,
+    "end": 1278,
+    "es": "Y...",
+    "hy": "Եվ...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0445",
+    "episode": 30,
+    "timecode": "21:18",
+    "start": 1278,
+    "end": 1280,
+    "es": "No...",
+    "hy": "Ոչ...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0446",
+    "episode": 30,
+    "timecode": "21:20",
+    "start": 1280,
+    "end": 1286,
+    "es": "Y se...",
+    "hy": "Եվ...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0447",
+    "episode": 30,
+    "timecode": "21:26",
+    "start": 1286,
+    "end": 1288,
+    "es": "...puede...",
+    "hy": "...կարող է...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0448",
+    "episode": 30,
+    "timecode": "21:28",
+    "start": 1288,
+    "end": 1294.5,
+    "es": "...hacer.",
+    "hy": "...անել։",
+    "unclear": true
+  },
+  {
+    "id": "c30-0449",
+    "episode": 30,
+    "timecode": "21:40",
+    "start": 1300,
+    "end": 1302,
+    "es": "¡Leticia!",
+    "hy": "Լետիսիա՛։"
+  },
+  {
+    "id": "c30-0450",
+    "episode": 30,
+    "timecode": "21:42",
+    "start": 1302,
+    "end": 1308.5,
+    "es": "¡Ramón!",
+    "hy": "Ռամո՛ն։"
+  },
+  {
+    "id": "c30-0451",
+    "episode": 30,
+    "timecode": "21:49",
+    "start": 1309,
+    "end": 1313,
+    "es": "Nunca pude explicarte lo que pasó.",
+    "hy": "Երբեք չկարողացա քեզ բացատրել, թե ինչ պատահեց։"
+  },
+  {
+    "id": "c30-0452",
+    "episode": 30,
+    "timecode": "21:53",
+    "start": 1313,
+    "end": 1316,
+    "es": "¿Para qué?",
+    "hy": "Ինչի՞ համար։"
+  },
+  {
+    "id": "c30-0453",
+    "episode": 30,
+    "timecode": "21:56",
+    "start": 1316,
+    "end": 1321,
+    "es": "Pasó tanto tiempo, ya no tiene importancia.",
+    "hy": "Այնքան ժամանակ է անցել, այլևս կարևոր չէ։",
+    "note": "«No tiene importancia» — Կարևոր չէ, հոգ չէ։"
+  },
+  {
+    "id": "c30-0454",
+    "episode": 30,
+    "timecode": "22:01",
+    "start": 1321,
+    "end": 1324,
+    "es": "Pero veo que Ramón te mostró todo.",
+    "hy": "Բայց տեսնում եմ՝ Ռամոնը քեզ ամեն ինչ ցույց է տվել։"
+  },
+  {
+    "id": "c30-0455",
+    "episode": 30,
+    "timecode": "22:04",
+    "start": 1324,
+    "end": 1327,
+    "es": "Sí, es muy amable el señor jardinero.",
+    "hy": "Այո, շատ սիրալիր է պարոն այգեպանը։"
+  },
+  {
+    "id": "c30-0456",
+    "episode": 30,
+    "timecode": "22:07",
+    "start": 1327,
+    "end": 1331,
+    "es": "Pero si no te importa, tengo un dolor de cabeza espantoso.",
+    "hy": "Բայց եթե դեմ չես, սարսափելի գլխացավ ունեմ։"
+  },
+  {
+    "id": "c30-0457",
+    "episode": 30,
+    "timecode": "22:11",
+    "start": 1331,
+    "end": 1332.5,
+    "es": "Sí, vení.",
+    "hy": "Այո, արի։"
+  },
+  {
+    "id": "c30-0458",
+    "episode": 30,
+    "timecode": "22:12",
+    "start": 1332,
+    "end": 1337,
+    "es": "Te voy a dar una...",
+    "hy": "Քեզ մի դեղ կտամ...",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0459",
+    "episode": 30,
+    "timecode": "22:17",
+    "start": 1337,
+    "end": 1341,
+    "es": "Entrá, Mili, se te hizo tarde.",
+    "hy": "Ներս արի, Միլի, ուշացել ես։"
+  },
+  {
+    "id": "c30-0460",
+    "episode": 30,
+    "timecode": "22:21",
+    "start": 1341,
+    "end": 1343,
+    "es": "Soy Marta, señora.",
+    "hy": "Ես Մարտան եմ, տիկին։"
+  },
+  {
+    "id": "c30-0461",
+    "episode": 30,
+    "timecode": "22:23",
+    "start": 1343,
+    "end": 1345,
+    "es": "¿Cómo? ¿Qué pasa?",
+    "hy": "Ինչպե՞ս, ի՞նչ է պատահել։"
+  },
+  {
+    "id": "c30-0462",
+    "episode": 30,
+    "timecode": "22:23",
+    "start": 1345,
+    "end": 1347,
+    "es": "¿Dónde está Milagros?",
+    "hy": "Որտե՞ղ է Միլագրոսը։"
+  },
+  {
+    "id": "c30-0463",
+    "episode": 30,
+    "timecode": "22:27",
+    "start": 1347,
+    "end": 1349,
+    "es": "El té se lo sirvo yo hoy, señora.",
+    "hy": "Այսօր թեյը ես եմ ձեզ մատուցում, տիկին։",
+    "grammar": "Pronombres de objeto directo e indirecto — Ուղիղ և անուղղակի խնդրի դերանունների համադրություն կամ միացում բային։"
+  },
+  {
+    "id": "c30-0464",
+    "episode": 30,
+    "timecode": "22:29",
+    "start": 1349,
+    "end": 1351,
+    "es": "¿Pero qué pasa con ella, está enferma?",
+    "hy": "Բայց ի՞նչ է պատահել նրան, հիվա՞նդ է։"
+  },
+  {
+    "id": "c30-0465",
+    "episode": 30,
+    "timecode": "22:31",
+    "start": 1351,
+    "end": 1352.5,
+    "es": "No sé.",
+    "hy": "Չգիտեմ։"
+  },
+  {
+    "id": "c30-0466",
+    "episode": 30,
+    "timecode": "22:32",
+    "start": 1352,
+    "end": 1353.5,
+    "es": "¿Cómo que no sabés?",
+    "hy": "Ինչպե՞ս թե չգիտես։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0467",
+    "episode": 30,
+    "timecode": "22:33",
+    "start": 1353,
+    "end": 1356,
+    "es": "¿Está en la casa o salió?",
+    "hy": "Տա՞նն է, թե՞ դուրս է եկել։"
+  },
+  {
+    "id": "c30-0468",
+    "episode": 30,
+    "timecode": "22:36",
+    "start": 1356,
+    "end": 1357.5,
+    "es": "No me dijeron nada, señora.",
+    "hy": "Ինձ ոչինչ չեն ասել, տիկին։"
+  },
+  {
+    "id": "c30-0469",
+    "episode": 30,
+    "timecode": "22:37",
+    "start": 1357,
+    "end": 1361,
+    "es": "Bernardo solamente me ordenó subirle el té.",
+    "hy": "Բեռնարդոն ընդամենը հրամայեց ձեզ թեյը վերև բերել։"
+  },
+  {
+    "id": "c30-0470",
+    "episode": 30,
+    "timecode": "22:41",
+    "start": 1361,
+    "end": 1364,
+    "es": "No, no, no.",
+    "hy": "Ո՛չ, ո՛չ, ո՛չ։"
+  },
+  {
+    "id": "c30-0471",
+    "episode": 30,
+    "timecode": "22:44",
+    "start": 1364,
+    "end": 1365.5,
+    "es": "Milagros es mi empleada.",
+    "hy": "Միլագրոսն իմ սպասուհին է։"
+  },
+  {
+    "id": "c30-0472",
+    "episode": 30,
+    "timecode": "22:45",
+    "start": 1365,
+    "end": 1367,
+    "es": "Yo quiero que me traiga el té ella.",
+    "hy": "Ես ուզում եմ, որ թեյն ինձ նա բերի։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0473",
+    "episode": 30,
+    "timecode": "22:47",
+    "start": 1367,
+    "end": 1370,
+    "es": "Señora, le puedo servir el té y después la mando a buscar a Mili.",
+    "hy": "Տիկին, կարող եմ թեյը լցնել, իսկ հետո կուղարկեմ Միլիին կանչելու։"
+  },
+  {
+    "id": "c30-0474",
+    "episode": 30,
+    "timecode": "22:50",
+    "start": 1370,
+    "end": 1373,
+    "es": "¿Y por qué no la mandaron directamente a ella?",
+    "hy": "Իսկ ինչո՞ւ հենց իրեն չուղարկեցին։"
+  },
+  {
+    "id": "c30-0475",
+    "episode": 30,
+    "timecode": "22:53",
+    "start": 1373,
+    "end": 1375,
+    "es": "Que disfrute su té.",
+    "hy": "Անո՜ւշ լինի ձեր թեյը։"
+  },
+  {
+    "id": "c30-0476",
+    "episode": 30,
+    "timecode": "22:55",
+    "start": 1375,
+    "end": 1376.5,
+    "es": "Marta.",
+    "hy": "Մարտա։"
+  },
+  {
+    "id": "c30-0477",
+    "episode": 30,
+    "timecode": "22:56",
+    "start": 1376,
+    "end": 1377.5,
+    "es": "Señora.",
+    "hy": "Տիկին։"
+  },
+  {
+    "id": "c30-0478",
+    "episode": 30,
+    "timecode": "22:57",
+    "start": 1377,
+    "end": 1381,
+    "es": "Quiero que busques ya mismo a Milagros y la mandes para acá.",
+    "hy": "Ուզում եմ, որ հենց հիմա գտնես Միլագրոսին ու նրան այստեղ ուղարկես։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0479",
+    "episode": 30,
+    "timecode": "23:01",
+    "start": 1381,
+    "end": 1383,
+    "es": "Ya mismo.",
+    "hy": "Հենց հիմա։"
+  },
+  {
+    "id": "c30-0480",
+    "episode": 30,
+    "timecode": "23:03",
+    "start": 1383,
+    "end": 1385,
+    "es": "¿Oíste?",
+    "hy": "Լսեցի՞ր։"
+  },
+  {
+    "id": "c30-0481",
+    "episode": 30,
+    "timecode": "23:05",
+    "start": 1385,
+    "end": 1391.5,
+    "es": "Sí, señora, enseguida la mando.",
+    "hy": "Այո, տիկին, անմիջապես կուղարկեմ։"
+  },
+  {
+    "id": "c30-0482",
+    "episode": 30,
+    "timecode": "23:15",
+    "start": 1395,
+    "end": 1399,
+    "es": "¡Ay, Mili!",
+    "hy": "Ա՜յ, Միլի։"
+  },
+  {
+    "id": "c30-0483",
+    "episode": 30,
+    "timecode": "23:19",
+    "start": 1399,
+    "end": 1404,
+    "es": "Que venía...",
+    "hy": "Որ գալիս էր...",
+    "unclear": true,
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0484",
+    "episode": 30,
+    "timecode": "23:24",
+    "start": 1404,
+    "end": 1405.5,
+    "es": "¿Pero por qué?",
+    "hy": "Բայց ինչո՞ւ։"
+  },
+  {
+    "id": "c30-0485",
+    "episode": 30,
+    "timecode": "23:25",
+    "start": 1405,
+    "end": 1407,
+    "es": "Sin que usted me dijera nada encima.",
+    "hy": "Առանց ձեզ ոչինչ ասելու մի բան էլ։"
+  },
+  {
+    "id": "c30-0486",
+    "episode": 30,
+    "timecode": "23:27",
+    "start": 1407,
+    "end": 1408.5,
+    "es": "Ah, no.",
+    "hy": "Ա՜հ, ոչ։"
+  },
+  {
+    "id": "c30-0487",
+    "episode": 30,
+    "timecode": "23:28",
+    "start": 1408,
+    "end": 1410,
+    "es": "Muy mal hecho, Milagros.",
+    "hy": "Շատ վատ է արված, Միլագրոս։"
+  },
+  {
+    "id": "c30-0488",
+    "episode": 30,
+    "timecode": "23:30",
+    "start": 1410,
+    "end": 1413,
+    "es": "Muy mal hecho, porque vos tenés el derecho de saber la causa de tu despido.",
+    "hy": "Շատ վատ է, որովհետև դու իրավունք ունես իմանալու աշխատանքից հեռացվելուդ պատճառը։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0489",
+    "episode": 30,
+    "timecode": "23:33",
+    "start": 1413,
+    "end": 1419.5,
+    "es": "Yo que vos me iba inmediatamente y los intimaba a que me dijeran la causa.",
+    "hy": "Ես քո տեղում անմիջապես կգնայի ու կպահանջեի, որ ինձ պատճառն ասեն։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0490",
+    "episode": 30,
+    "timecode": "23:46",
+    "start": 1426,
+    "end": 1432.5,
+    "es": "¡No!",
+    "hy": "Ո՛չ։"
+  },
+  {
+    "id": "c30-0491",
+    "episode": 30,
+    "timecode": "23:55",
+    "start": 1435,
+    "end": 1438,
+    "es": "Yo siempre dejo las zapatillas en la ventana para que se aireen,",
+    "hy": "Ես միշտ սպորտային կոշիկներս պատուհանին եմ դնում, որ օդափոխվեն,",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0492",
+    "episode": 30,
+    "timecode": "23:58",
+    "start": 1438,
+    "end": 1440,
+    "es": "porque la verdad que nunca espero que me dejen nada.",
+    "hy": "որովհետև իրականում երբեք չեմ սպասում, որ ինձ մի բան թողնեն։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0493",
+    "episode": 30,
+    "timecode": "24:00",
+    "start": 1440,
+    "end": 1444,
+    "es": "Bueno, dejen de rezongar, la esperanza nunca se pierde, caramba.",
+    "hy": "Դե, դադարեք տրտնջալ, հույսը երբեք չի կորչում, չէ՞ որ։"
+  },
+  {
+    "id": "c30-0494",
+    "episode": 30,
+    "timecode": "24:04",
+    "start": 1444,
+    "end": 1445,
+    "es": "¿Qué esperanza?",
+    "hy": "Ի՞նչ հույս։"
+  },
+  {
+    "id": "c30-0495",
+    "episode": 30,
+    "timecode": "24:04",
+    "start": 1445,
+    "end": 1446,
+    "es": "¡Cachete, ninguna esperanza!",
+    "hy": "Կաչետե, ոչ մի հույս չկա։"
+  },
+  {
+    "id": "c30-0496",
+    "episode": 30,
+    "timecode": "24:06",
+    "start": 1446,
+    "end": 1449,
+    "es": "Mirá, los Reyes nunca se acordaron de mí cuando era chica.",
+    "hy": "Նայիր, մոգերը երբեք ինձ չհիշեցին, երբ փոքր էի։"
+  },
+  {
+    "id": "c30-0497",
+    "episode": 30,
+    "timecode": "24:09",
+    "start": 1449,
+    "end": 1455,
+    "es": "¿Se van a acordar de mí ahora que soy grande?",
+    "hy": "Հիմա՞ են հիշելու, երբ մեծ եմ։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0498",
+    "episode": 30,
+    "timecode": "24:15",
+    "start": 1455,
+    "end": 1456.5,
+    "es": "Mamá, me voy a poner una cosita de sal y una...",
+    "hy": "Մամա, մի քիչ աղ կլցնեմ ու...",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0499",
+    "episode": 30,
+    "timecode": "24:16",
+    "start": 1456,
+    "end": 1461,
+    "es": "¿Qué estás haciendo?",
+    "hy": "Ի՞նչ ես անում։"
+  },
+  {
+    "id": "c30-0500",
+    "episode": 30,
+    "timecode": "24:21",
+    "start": 1461,
+    "end": 1462,
+    "es": "¡Estoy embrujado! [Fragmento coloquial]",
+    "hy": "Հմայված եմ։ [Խոսակցական հատված]",
+    "unclear": true
+  },
+  {
+    "id": "c30-0501",
+    "episode": 30,
+    "timecode": "24:21",
+    "start": 1462,
+    "end": 1463,
+    "es": "¡Vino de tarde!",
+    "hy": "Կեսօրին եկավ։"
+  },
+  {
+    "id": "c30-0502",
+    "episode": 30,
+    "timecode": "24:23",
+    "start": 1463,
+    "end": 1466,
+    "es": "¡No sabés a quién vi!",
+    "hy": "Չես պատկերացնում՝ ում տեսա։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0503",
+    "episode": 30,
+    "timecode": "24:26",
+    "start": 1466,
+    "end": 1467.5,
+    "es": "¿A quién?",
+    "hy": "Ո՞ւմ։"
+  },
+  {
+    "id": "c30-0504",
+    "episode": 30,
+    "timecode": "24:27",
+    "start": 1467,
+    "end": 1468.5,
+    "es": "¡A ella!",
+    "hy": "Նրա՛ն։"
+  },
+  {
+    "id": "c30-0505",
+    "episode": 30,
+    "timecode": "24:28",
+    "start": 1468,
+    "end": 1469.5,
+    "es": "¿Ella quién?",
+    "hy": "Ո՞վ է «նա»։"
+  },
+  {
+    "id": "c30-0506",
+    "episode": 30,
+    "timecode": "24:29",
+    "start": 1469,
+    "end": 1470.5,
+    "es": "¡Leticia!",
+    "hy": "Լետիսիա՛ն։"
+  },
+  {
+    "id": "c30-0507",
+    "episode": 30,
+    "timecode": "24:30",
+    "start": 1470,
+    "end": 1475,
+    "es": "Que te hablé de una novia, de la que yo estaba muy enamorado, muerto por ella.",
+    "hy": "Որ քեզ պատմել էի մի ընկերուհու մասին, ում շատ էի սիրահարված, խելագարվում էի իր համար։",
+    "note": "«Enamorarse de alguien» — Սիրահարվել ինչ-որ մեկին։"
+  },
+  {
+    "id": "c30-0508",
+    "episode": 30,
+    "timecode": "24:35",
+    "start": 1475,
+    "end": 1477,
+    "es": "¿Esa que te enganchó cuando le estabas dando un beso a una amiga?",
+    "hy": "Այն մեկը, որ քեզ բռնացրեց, երբ ընկերուհուդ էիր համբուրո՞ւմ։"
+  },
+  {
+    "id": "c30-0509",
+    "episode": 30,
+    "timecode": "24:37",
+    "start": 1477,
+    "end": 1482,
+    "es": "Exacto.",
+    "hy": "Ճիշտ այդպես։"
+  },
+  {
+    "id": "c30-0510",
+    "episode": 30,
+    "timecode": "24:42",
+    "start": 1482,
+    "end": 1488.5,
+    "es": "Y por ahí vino a perdonarte.",
+    "hy": "Գուցե եկել է քեզ ներելու։"
+  },
+  {
+    "id": "c30-0511",
+    "episode": 30,
+    "timecode": "24:49",
+    "start": 1489,
+    "end": 1491,
+    "es": "¡Me mandó a llamar la señora!",
+    "hy": "Տիկինը ինձ կանչել է։"
+  },
+  {
+    "id": "c30-0512",
+    "episode": 30,
+    "timecode": "24:51",
+    "start": 1491,
+    "end": 1495,
+    "es": "Bernardo, a Mili, quiero verla de inmediato.",
+    "hy": "Բեռնարդո, Միլիին ուզում եմ տեսնել անմիջապես։"
+  },
+  {
+    "id": "c30-0513",
+    "episode": 30,
+    "timecode": "24:55",
+    "start": 1495,
+    "end": 1498,
+    "es": "Me temo que eso no será posible, señora.",
+    "hy": "Վախենամ՝ դա հնարավոր չլինի, տիկին։"
+  },
+  {
+    "id": "c30-0514",
+    "episode": 30,
+    "timecode": "24:58",
+    "start": 1498,
+    "end": 1499.5,
+    "es": "¿Cómo que no?",
+    "hy": "Ինչպե՞ս թե ոչ։"
+  },
+  {
+    "id": "c30-0515",
+    "episode": 30,
+    "timecode": "24:59",
+    "start": 1499,
+    "end": 1501,
+    "es": "¿Que no será posible?",
+    "hy": "Հնարավոր չի՞ լինի։"
+  },
+  {
+    "id": "c30-0516",
+    "episode": 30,
+    "timecode": "25:01",
+    "start": 1501,
+    "end": 1504,
+    "es": "Ya mismo quiero verla.",
+    "hy": "Հենց հիմա ուզում եմ տեսնել նրան։"
+  },
+  {
+    "id": "c30-0517",
+    "episode": 30,
+    "timecode": "25:04",
+    "start": 1504,
+    "end": 1508,
+    "es": "Bueno, la buscás y me la traés a la rastra si es necesario.",
+    "hy": "Լավ, փնտրիր ու եթե պետք է՝ քարշ տալով բեր ինձ մոտ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0518",
+    "episode": 30,
+    "timecode": "25:08",
+    "start": 1508,
+    "end": 1510,
+    "es": "Creo que usted no comprende, señora.",
+    "hy": "Կարծում եմ՝ դուք չեք հասկանում, տիկին։"
+  },
+  {
+    "id": "c30-0519",
+    "episode": 30,
+    "timecode": "25:10",
+    "start": 1510,
+    "end": 1513,
+    "es": "Milagros ya no está en la casa.",
+    "hy": "Միլագրոսն այլևս տանը չէ։"
+  },
+  {
+    "id": "c30-0520",
+    "episode": 30,
+    "timecode": "25:13",
+    "start": 1513,
+    "end": 1515,
+    "es": "¿Que salió?",
+    "hy": "Դո՞ւրս է եկել։"
+  },
+  {
+    "id": "c30-0521",
+    "episode": 30,
+    "timecode": "25:15",
+    "start": 1515,
+    "end": 1518,
+    "es": "Ya no trabaja aquí.",
+    "hy": "Նա այլևս այստեղ չի աշխատում։"
+  },
+  {
+    "id": "c30-0522",
+    "episode": 30,
+    "timecode": "25:18",
+    "start": 1518,
+    "end": 1523,
+    "es": "¿Que no trabaja? ¡Si es mi empleada!",
+    "hy": "Չի՞ աշխատում։ Բայց չէ՞ որ նա իմ սպասուհին է։"
+  },
+  {
+    "id": "c30-0523",
+    "episode": 30,
+    "timecode": "25:23",
+    "start": 1523,
+    "end": 1526,
+    "es": "¿Quién tuvo el coraje de echarla?",
+    "hy": "Ո՞վ է համարձակվել նրան հեռացնել։"
+  },
+  {
+    "id": "c30-0524",
+    "episode": 30,
+    "timecode": "25:26",
+    "start": 1526,
+    "end": 1530,
+    "es": "No, nadie la echó, señora, se fue sola.",
+    "hy": "Ոչ, ոչ ոք նրան չի հեռացրել, տիկին, ինքնակամ գնաց։"
+  },
+  {
+    "id": "c30-0525",
+    "episode": 30,
+    "timecode": "25:30",
+    "start": 1530,
+    "end": 1531.5,
+    "es": "¿Se fue, eh?",
+    "hy": "Գնա՞ց։"
+  },
+  {
+    "id": "c30-0526",
+    "episode": 30,
+    "timecode": "25:31",
+    "start": 1531,
+    "end": 1533,
+    "es": "Sí, se fue.",
+    "hy": "Այո, գնաց։"
+  },
+  {
+    "id": "c30-0527",
+    "episode": 30,
+    "timecode": "25:33",
+    "start": 1533,
+    "end": 1535,
+    "es": "Es lo que el señor Federico me encargó que le dijera.",
+    "hy": "Դա է, ինչ պարոն Ֆեդերիկոն ինձ հանձնարարեց ձեզ փոխանցել։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0528",
+    "episode": 30,
+    "timecode": "25:35",
+    "start": 1535,
+    "end": 1541,
+    "es": "Ella decidió irse y el señor Federico tuvo la gentileza de llevarla en su coche.",
+    "hy": "Նա որոշեց հեռանալ, և պարոն Ֆեդերիկոն սիրալիրություն ցուցաբերեց՝ նրան իր մեքենայով տանելու։"
+  },
+  {
+    "id": "c30-0529",
+    "episode": 30,
+    "timecode": "25:41",
+    "start": 1541,
+    "end": 1543,
+    "es": "Y se fue...",
+    "hy": "Եվ գնաց..."
+  },
+  {
+    "id": "c30-0530",
+    "episode": 30,
+    "timecode": "25:43",
+    "start": 1543,
+    "end": 1547,
+    "es": "...sin despedirse.",
+    "hy": "...առանց հրաժեշտ տալու։"
+  },
+  {
+    "id": "c30-0531",
+    "episode": 30,
+    "timecode": "25:47",
+    "start": 1547,
+    "end": 1553.5,
+    "es": "Con todo el afecto que le di, se fue sin despedirse.",
+    "hy": "Այն ամբողջ ջերմությունից հետո, որ նրան տվեցի, գնաց առանց հրաժեշտ տալու։"
+  },
+  {
+    "id": "c30-0532",
+    "episode": 30,
+    "timecode": "25:54",
+    "start": 1554,
+    "end": 1557,
+    "es": "Hay mujeres que son así, señora.",
+    "hy": "Կան կանայք, որ այդպիսին են, տիկին։"
+  },
+  {
+    "id": "c30-0533",
+    "episode": 30,
+    "timecode": "25:57",
+    "start": 1557,
+    "end": 1560,
+    "es": "Desagradecidas.",
+    "hy": "Աներախտ։"
+  },
+  {
+    "id": "c30-0534",
+    "episode": 30,
+    "timecode": "26:00",
+    "start": 1560,
+    "end": 1563,
+    "es": "A mi hermana la colmé de afecto...",
+    "hy": "Քրոջս ողողեցի սիրով ու ջերմությամբ..."
+  },
+  {
+    "id": "c30-0535",
+    "episode": 30,
+    "timecode": "26:03",
+    "start": 1563,
+    "end": 1565,
+    "es": "...y también se fue sin despedirse.",
+    "hy": "...և նա էլ գնաց առանց հրաժեշտ տալու։"
+  },
+  {
+    "id": "c30-0536",
+    "episode": 30,
+    "timecode": "26:05",
+    "start": 1565,
+    "end": 1566.5,
+    "es": "No, no.",
+    "hy": "Ոչ, ոչ։"
+  },
+  {
+    "id": "c30-0537",
+    "episode": 30,
+    "timecode": "26:06",
+    "start": 1566,
+    "end": 1570,
+    "es": "Sin embargo, no creo que Milagros...",
+    "hy": "Այնուամենայնիվ, չեմ հավատում, որ Միլագրոսը..."
+  },
+  {
+    "id": "c30-0538",
+    "episode": 30,
+    "timecode": "26:10",
+    "start": 1570,
+    "end": 1572,
+    "es": "...se fuera así, no, no, no.",
+    "hy": "...այդպես հեռանար, ոչ, ոչ, ոչ։"
+  },
+  {
+    "id": "c30-0539",
+    "episode": 30,
+    "timecode": "26:12",
+    "start": 1572,
+    "end": 1575,
+    "es": "No, algo tiene que haberle pasado a Milagros, no.",
+    "hy": "Ոչ, Միլագրոսին հաստատ մի բան պետք է պատահած լինի, ոչ։"
+  },
+  {
+    "id": "c30-0540",
+    "episode": 30,
+    "timecode": "26:15",
+    "start": 1575,
+    "end": 1577,
+    "es": "Tu hermana, bueno...",
+    "hy": "Քո քույրը, դե..."
+  },
+  {
+    "id": "c30-0541",
+    "episode": 30,
+    "timecode": "26:17",
+    "start": 1577,
+    "end": 1581,
+    "es": "...tu hermana lo hizo por una causa sí justificada, pobre, pero...",
+    "hy": "...քո քույրն արեց դա արդարացված պատճառով, խեղճը, բայց..."
+  },
+  {
+    "id": "c30-0542",
+    "episode": 30,
+    "timecode": "26:21",
+    "start": 1581,
+    "end": 1584,
+    "es": "...no, no.",
+    "hy": "...ոչ, ոչ։"
+  },
+  {
+    "id": "c30-0543",
+    "episode": 30,
+    "timecode": "26:24",
+    "start": 1584,
+    "end": 1590,
+    "es": "Es curioso, pero Milagros me hace acordar tanto a ella que...",
+    "hy": "Տարօրինակ է, բայց Միլագրոսն ինձ այնքան է հիշեցնում նրան, որ..."
+  },
+  {
+    "id": "c30-0544",
+    "episode": 30,
+    "timecode": "26:30",
+    "start": 1590,
+    "end": 1594,
+    "es": "Algo le tiene que haber pasado.",
+    "hy": "Նրան հաստատ մի բան պետք է պատահած լինի։"
+  },
+  {
+    "id": "c30-0545",
+    "episode": 30,
+    "timecode": "26:34",
+    "start": 1594,
+    "end": 1600.5,
+    "es": "Quiero ver a mi nieto, que Ivo venga acá inmediatamente.",
+    "hy": "Ուզում եմ տեսնել թոռանս, թող Իվոն անմիջապես այստեղ գա։"
+  },
+  {
+    "id": "c30-0546",
+    "episode": 30,
+    "timecode": "26:45",
+    "start": 1605,
+    "end": 1607,
+    "es": "¿Madre Superiora?",
+    "hy": "Մայրապե՞տ։"
+  },
+  {
+    "id": "c30-0547",
+    "episode": 30,
+    "timecode": "26:47",
+    "start": 1607,
+    "end": 1609,
+    "es": "Sí, padre Manuel.",
+    "hy": "Այո, հայր Մանուել։"
+  },
+  {
+    "id": "c30-0548",
+    "episode": 30,
+    "timecode": "26:49",
+    "start": 1609,
+    "end": 1610.5,
+    "es": "¿Qué sucede?",
+    "hy": "Ի՞նչ է պատահել։"
+  },
+  {
+    "id": "c30-0549",
+    "episode": 30,
+    "timecode": "26:50",
+    "start": 1610,
+    "end": 1612,
+    "es": "Problemas y más problemas.",
+    "hy": "Խնդիրներ ու էլի խնդիրներ։"
+  },
+  {
+    "id": "c30-0550",
+    "episode": 30,
+    "timecode": "26:52",
+    "start": 1612,
+    "end": 1613.5,
+    "es": "¿Qué pasa?",
+    "hy": "Ի՞նչ է եղել։"
+  },
+  {
+    "id": "c30-0551",
+    "episode": 30,
+    "timecode": "26:53",
+    "start": 1613,
+    "end": 1617,
+    "es": "Sor Cachete me confesó que metió la pata con la Cholito.",
+    "hy": "Քույր Կաչետեն ինձ խոստովանեց, որ սխալ է թույլ տվել Չոլիտոյի հետ։",
+    "note": "«Meter la pata» — Սխալ թույլ տալ, անհարմար վիճակում հայտնվել։"
+  },
+  {
+    "id": "c30-0552",
+    "episode": 30,
+    "timecode": "26:57",
+    "start": 1617,
+    "end": 1619,
+    "es": "Que...",
+    "hy": "Որ..."
+  },
+  {
+    "id": "c30-0553",
+    "episode": 30,
+    "timecode": "26:57",
+    "start": 1619,
+    "end": 1621,
+    "es": "...bueno, la convenció de que vaya a esa casa a averiguar el motivo del despido.",
+    "hy": "...դե, համոզել է նրան գնալ այդ տուն՝ հեռացման պատճառը պարզելու։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0554",
+    "episode": 30,
+    "timecode": "27:01",
+    "start": 1621,
+    "end": 1624,
+    "es": "No, no, por Dios, no, no, no.",
+    "hy": "Ոչ, ոչ, Աստծո սիրուն, ոչ, ոչ, ոչ։"
+  },
+  {
+    "id": "c30-0555",
+    "episode": 30,
+    "timecode": "27:04",
+    "start": 1624,
+    "end": 1626,
+    "es": "Eso sería un desastre.",
+    "hy": "Դա աղետ կլինի։",
+    "grammar": "Condicional simple — Պայմանական եղանակ. ցանկություն, քաղաքավարի խնդրանք կամ ենթադրյալ արդյունք։"
+  },
+  {
+    "id": "c30-0556",
+    "episode": 30,
+    "timecode": "27:06",
+    "start": 1626,
+    "end": 1632,
+    "es": "Usted lo oyó muy bien al señor Di Carlo, destruiríamos su familia.",
+    "hy": "Դուք շատ լավ լսեցիք պարոն Դի Կառլոյին, կկործանենք նրա ընտանիքը։"
+  },
+  {
+    "id": "c30-0557",
+    "episode": 30,
+    "timecode": "27:12",
+    "start": 1632,
+    "end": 1636,
+    "es": "¿Y qué le digo a Cholito si me pregunta el motivo?",
+    "hy": "Իսկ ի՞նչ ասեմ Չոլիտոյին, եթե ինձ հարցնի պատճառը։"
+  },
+  {
+    "id": "c30-0558",
+    "episode": 30,
+    "timecode": "27:16",
+    "start": 1636,
+    "end": 1638,
+    "es": "Bueno, no sé...",
+    "hy": "Դե, չգիտեմ..."
+  },
+  {
+    "id": "c30-0559",
+    "episode": 30,
+    "timecode": "27:18",
+    "start": 1638,
+    "end": 1642,
+    "es": "Invente una excusa creíble.",
+    "hy": "Հորինեք մի համոզիչ պատրվակ։"
+  },
+  {
+    "id": "c30-0560",
+    "episode": 30,
+    "timecode": "27:22",
+    "start": 1642,
+    "end": 1645,
+    "es": "Usted me está pidiendo que le mienta, madre.",
+    "hy": "Դուք ինձ խնդրում եք, որ նրան ստեմ, մայրապետ։"
+  },
+  {
+    "id": "c30-0561",
+    "episode": 30,
+    "timecode": "27:25",
+    "start": 1645,
+    "end": 1650,
+    "es": "A veces Dios comprende las mentiras piadosas.",
+    "hy": "Երբեմն Աստված հասկանում է բարի նպատակով ասված ստերը։"
+  },
+  {
+    "id": "c30-0562",
+    "episode": 30,
+    "timecode": "27:30",
+    "start": 1650,
+    "end": 1653,
+    "es": "¿Y si son más mentiras que piadosas?",
+    "hy": "Իսկ եթե դրանք ավելի շատ ստեր են, քան բարի՞։"
+  },
+  {
+    "id": "c30-0563",
+    "episode": 30,
+    "timecode": "27:33",
+    "start": 1653,
+    "end": 1655,
+    "es": "¿Cómo dijo, padre?",
+    "hy": "Ի՞նչ ասացիք, հայր։"
+  },
+  {
+    "id": "c30-0564",
+    "episode": 30,
+    "timecode": "27:35",
+    "start": 1655,
+    "end": 1660,
+    "es": "Nada, nada.",
+    "hy": "Ոչինչ, ոչինչ։"
+  },
+  {
+    "id": "c30-0565",
+    "episode": 30,
+    "timecode": "27:40",
+    "start": 1660,
+    "end": 1661.5,
+    "es": "No entiendo nada, abuela.",
+    "hy": "Ոչինչ չեմ հասկանում, տատիկ։"
+  },
+  {
+    "id": "c30-0566",
+    "episode": 30,
+    "timecode": "27:41",
+    "start": 1661,
+    "end": 1663,
+    "es": "Yo tampoco entiendo nada.",
+    "hy": "Ես էլ ոչինչ չեմ հասկանում։"
+  },
+  {
+    "id": "c30-0567",
+    "episode": 30,
+    "timecode": "27:43",
+    "start": 1663,
+    "end": 1666,
+    "es": "Mili no es de hacer una cosa así.",
+    "hy": "Միլին նման բան անող չէ։"
+  },
+  {
+    "id": "c30-0568",
+    "episode": 30,
+    "timecode": "27:46",
+    "start": 1666,
+    "end": 1669,
+    "es": "Algo tiene que haberle pasado.",
+    "hy": "Նրան հաստատ մի բան պետք է պատահած լինի։"
+  },
+  {
+    "id": "c30-0569",
+    "episode": 30,
+    "timecode": "27:49",
+    "start": 1669,
+    "end": 1672,
+    "es": "Y yo me imagino que ese algo...",
+    "hy": "Եվ ես պատկերացնում եմ, որ այդ «մի բանը»..."
+  },
+  {
+    "id": "c30-0570",
+    "episode": 30,
+    "timecode": "27:52",
+    "start": 1672,
+    "end": 1673.5,
+    "es": "...podés ser vos.",
+    "hy": "...կարող ես դու լինել։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0571",
+    "episode": 30,
+    "timecode": "27:53",
+    "start": 1673,
+    "end": 1677,
+    "es": "Abuela, te juro que yo no hice nada.",
+    "hy": "Տատիկ, երդվում եմ քեզ, որ ես ոչինչ չեմ արել։"
+  },
+  {
+    "id": "c30-0572",
+    "episode": 30,
+    "timecode": "27:57",
+    "start": 1677,
+    "end": 1678.5,
+    "es": "¿Estás seguro?",
+    "hy": "Վստա՞հ ես։"
+  },
+  {
+    "id": "c30-0573",
+    "episode": 30,
+    "timecode": "27:58",
+    "start": 1678,
+    "end": 1681,
+    "es": "Pero sí, tuvimos un par de encontronazos, pero yo siempre te lo venía a contar a vos.",
+    "hy": "Այո, մի երկու ընդհարում ունեցանք, բայց ես միշտ գալիս էի ու ամեն ինչ պատմում քեզ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0574",
+    "episode": 30,
+    "timecode": "28:01",
+    "start": 1681,
+    "end": 1685,
+    "es": "Ya te batía todo a vos, pero no pasó nada más que eso.",
+    "hy": "Ամեն ինչ քեզ էի պատմում, բայց դրանից ավելի ոչինչ չի եղել։"
+  },
+  {
+    "id": "c30-0575",
+    "episode": 30,
+    "timecode": "28:05",
+    "start": 1685,
+    "end": 1687,
+    "es": "No.",
+    "hy": "Ոչ։"
+  },
+  {
+    "id": "c30-0576",
+    "episode": 30,
+    "timecode": "28:05",
+    "start": 1687,
+    "end": 1689,
+    "es": "Pero, decime, ¿no hubo...",
+    "hy": "Բայց ասա ինձ, չի՞ եղել...",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0577",
+    "episode": 30,
+    "timecode": "28:09",
+    "start": 1689,
+    "end": 1690.5,
+    "es": "...nada,",
+    "hy": "...ոչինչ,"
+  },
+  {
+    "id": "c30-0578",
+    "episode": 30,
+    "timecode": "28:10",
+    "start": 1690,
+    "end": 1693,
+    "es": "nada entre ustedes?",
+    "hy": "ոչի՞նչ ձեր միջև։"
+  },
+  {
+    "id": "c30-0579",
+    "episode": 30,
+    "timecode": "28:13",
+    "start": 1693,
+    "end": 1694.5,
+    "es": "¿A qué te referís?",
+    "hy": "Ի՞նչ նկատի ունես։"
+  },
+  {
+    "id": "c30-0580",
+    "episode": 30,
+    "timecode": "28:14",
+    "start": 1694,
+    "end": 1700.5,
+    "es": "Vos sabés muy bien qué te quiero decir.",
+    "hy": "Դու շատ լավ գիտես՝ ինչ եմ ուզում ասել։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0581",
+    "episode": 30,
+    "timecode": "28:21",
+    "start": 1701,
+    "end": 1703,
+    "es": "No, no, no es lo que vos pensás.",
+    "hy": "Ոչ, ոչ, այն չէ, ինչ դու մտածում ես։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0582",
+    "episode": 30,
+    "timecode": "28:23",
+    "start": 1703,
+    "end": 1705,
+    "es": "Sí hubo un...",
+    "hy": "Այո, եղավ մի..."
+  },
+  {
+    "id": "c30-0583",
+    "episode": 30,
+    "timecode": "28:25",
+    "start": 1705,
+    "end": 1706.5,
+    "es": "...un...",
+    "hy": "...մի..."
+  },
+  {
+    "id": "c30-0584",
+    "episode": 30,
+    "timecode": "28:26",
+    "start": 1706,
+    "end": 1709,
+    "es": "...un beso a veces, pero nada más.",
+    "hy": "...մի համբույր, բայց ուրիշ ոչինչ։"
+  },
+  {
+    "id": "c30-0585",
+    "episode": 30,
+    "timecode": "28:29",
+    "start": 1709,
+    "end": 1710.5,
+    "es": "Nada más, y además ya fue, abuela.",
+    "hy": "Ուրիշ ոչինչ, ու բացի այդ՝ արդեն անցել-գնացել է, տատիկ։",
+    "note": "«Ya fue» (արգենտինյան) — Անցավ-գնաց, կարևոր չէ, մոռացիր։"
+  },
+  {
+    "id": "c30-0586",
+    "episode": 30,
+    "timecode": "28:30",
+    "start": 1710,
+    "end": 1710.75,
+    "es": "Ya fue.",
+    "hy": "Անցավ-գնաց։",
+    "note": "«Ya fue» (արգենտինյան) — Անցավ-գնաց, կարևոր չէ, մոռացիր։"
+  },
+  {
+    "id": "c30-0587",
+    "episode": 30,
+    "timecode": "28:30",
+    "start": 1710.75,
+    "end": 1711.5,
+    "es": "Ya está, terminó, ya está.",
+    "hy": "Վերջացավ, ավարտվեց, վերջ։"
+  },
+  {
+    "id": "c30-0588",
+    "episode": 30,
+    "timecode": "28:31",
+    "start": 1711,
+    "end": 1713,
+    "es": "Fue, fue.",
+    "hy": "Անցավ, գնաց։"
+  },
+  {
+    "id": "c30-0589",
+    "episode": 30,
+    "timecode": "28:33",
+    "start": 1713,
+    "end": 1717,
+    "es": "La besaste.",
+    "hy": "Համբուրեցիր նրան։"
+  },
+  {
+    "id": "c30-0590",
+    "episode": 30,
+    "timecode": "28:37",
+    "start": 1717,
+    "end": 1723.5,
+    "es": "Entonces ya sé por qué se fue.",
+    "hy": "Ուրեմն արդեն գիտեմ՝ ինչու գնաց։"
+  },
+  {
+    "id": "c30-0591",
+    "episode": 30,
+    "timecode": "28:44",
+    "start": 1724,
+    "end": 1725.5,
+    "es": "Bien, ¿la pasaste muy bien?",
+    "hy": "Լավ, շա՞տ լավ անցկացրիր։"
+  },
+  {
+    "id": "c30-0592",
+    "episode": 30,
+    "timecode": "28:45",
+    "start": 1725,
+    "end": 1727,
+    "es": "Pero bárbaro, bien, yo...",
+    "hy": "Հիանալի, լավ, ես...",
+    "note": "«Bárbaro/a» (արգենտինյան) — Հիանալի, սքանչելի, ընտիր։"
+  },
+  {
+    "id": "c30-0593",
+    "episode": 30,
+    "timecode": "28:47",
+    "start": 1727,
+    "end": 1728.5,
+    "es": "Claro que sí.",
+    "hy": "Իհարկե։"
+  },
+  {
+    "id": "c30-0594",
+    "episode": 30,
+    "timecode": "28:48",
+    "start": 1728,
+    "end": 1730,
+    "es": "Sí, vamos.",
+    "hy": "Այո, գնացինք։"
+  },
+  {
+    "id": "c30-0595",
+    "episode": 30,
+    "timecode": "28:50",
+    "start": 1730,
+    "end": 1732,
+    "es": "Ah, ¿sabés qué?",
+    "hy": "Ա՜հ, գիտե՞ս ինչ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0596",
+    "episode": 30,
+    "timecode": "28:52",
+    "start": 1732,
+    "end": 1733,
+    "es": "Sí.",
+    "hy": "Այո։"
+  },
+  {
+    "id": "c30-0597",
+    "episode": 30,
+    "timecode": "28:52",
+    "start": 1733,
+    "end": 1734,
+    "es": "Me acabo de dar cuenta de que no tengo los documentos.",
+    "hy": "Հենց նոր գիտակցեցի, որ փաստաթղթերս ինձ մոտ չեն։",
+    "note": "«Darse cuenta» — Գիտակցել, գլխի ընկնել, նկատել։",
+    "grammar": "Acabar de + infinitivo — Ցույց է տալիս հենց նոր ավարտված գործողություն («հենց նոր...»)։"
+  },
+  {
+    "id": "c30-0598",
+    "episode": 30,
+    "timecode": "28:54",
+    "start": 1734,
+    "end": 1735.5,
+    "es": "Tengo que ir a...",
+    "hy": "Պետք է գնամ..."
+  },
+  {
+    "id": "c30-0599",
+    "episode": 30,
+    "timecode": "28:55",
+    "start": 1735,
+    "end": 1736.5,
+    "es": "Te espero.",
+    "hy": "Կսպասեմ քեզ։"
+  },
+  {
+    "id": "c30-0600",
+    "episode": 30,
+    "timecode": "28:56",
+    "start": 1736,
+    "end": 1736.75,
+    "es": "¿Sí?",
+    "hy": "Այո՞։"
+  },
+  {
+    "id": "c30-0601",
+    "episode": 30,
+    "timecode": "28:56",
+    "start": 1736.75,
+    "end": 1737.5,
+    "es": "Claro.",
+    "hy": "Իհարկե։"
+  },
+  {
+    "id": "c30-0602",
+    "episode": 30,
+    "timecode": "28:57",
+    "start": 1737,
+    "end": 1739,
+    "es": "Claro.",
+    "hy": "Իհարկե։"
+  },
+  {
+    "id": "c30-0603",
+    "episode": 30,
+    "timecode": "28:59",
+    "start": 1739,
+    "end": 1741,
+    "es": "Usted es el mayordomo, ¿verdad?",
+    "hy": "Դուք պալատապետն եք, այնպես չէ՞։"
+  },
+  {
+    "id": "c30-0604",
+    "episode": 30,
+    "timecode": "29:01",
+    "start": 1741,
+    "end": 1744,
+    "es": "¿Cómo se dio cuenta?",
+    "hy": "Ինչպե՞ս գլխի ընկաք։",
+    "note": "«Darse cuenta» — Գիտակցել, գլխի ընկնել, նկատել։"
+  },
+  {
+    "id": "c30-0605",
+    "episode": 30,
+    "timecode": "29:04",
+    "start": 1744,
+    "end": 1746,
+    "es": "No sé, me pareció.",
+    "hy": "Չգիտեմ, ինձ այդպես թվաց։"
+  },
+  {
+    "id": "c30-0606",
+    "episode": 30,
+    "timecode": "29:06",
+    "start": 1746,
+    "end": 1748,
+    "es": "Sí, sí, soy el mayordomo.",
+    "hy": "Այո, այո, ես պալատապետն եմ։"
+  },
+  {
+    "id": "c30-0607",
+    "episode": 30,
+    "timecode": "29:08",
+    "start": 1748,
+    "end": 1749.5,
+    "es": "Bernardo.",
+    "hy": "Բեռնարդո։"
+  },
+  {
+    "id": "c30-0608",
+    "episode": 30,
+    "timecode": "29:09",
+    "start": 1749,
+    "end": 1751,
+    "es": "Señor Bernardo, para servirle.",
+    "hy": "Պարոն Բեռնարդո, ձեր ծառայությանը պատրաստ։"
+  },
+  {
+    "id": "c30-0609",
+    "episode": 30,
+    "timecode": "29:11",
+    "start": 1751,
+    "end": 1753,
+    "es": "Encantada, mucho gusto.",
+    "hy": "Շատ ուրախ եմ, հաճելի է։"
+  },
+  {
+    "id": "c30-0610",
+    "episode": 30,
+    "timecode": "29:13",
+    "start": 1753,
+    "end": 1756,
+    "es": "Perdóneme, Bernardo, a propósito...",
+    "hy": "Ներեցեք ինձ, Բեռնարդո, ի դեպ..."
+  },
+  {
+    "id": "c30-0611",
+    "episode": 30,
+    "timecode": "29:16",
+    "start": 1756,
+    "end": 1757.5,
+    "es": "...me llamó la atención...",
+    "hy": "...իմ ուշադրությունը գրավեց..."
+  },
+  {
+    "id": "c30-0612",
+    "episode": 30,
+    "timecode": "29:17",
+    "start": 1757,
+    "end": 1758.5,
+    "es": "...la...",
+    "hy": "...այն..."
+  },
+  {
+    "id": "c30-0613",
+    "episode": 30,
+    "timecode": "29:18",
+    "start": 1758,
+    "end": 1760,
+    "es": "...mucama Lina, me parece que...",
+    "hy": "...աղախին Լինան, ինձ թվում է..."
+  },
+  {
+    "id": "c30-0614",
+    "episode": 30,
+    "timecode": "29:20",
+    "start": 1760,
+    "end": 1761.5,
+    "es": "...que se llama así, ¿no?",
+    "hy": "...այդպես է կոչվում, չէ՞։"
+  },
+  {
+    "id": "c30-0615",
+    "episode": 30,
+    "timecode": "29:21",
+    "start": 1761,
+    "end": 1762.5,
+    "es": "Este...",
+    "hy": "Այս..."
+  },
+  {
+    "id": "c30-0616",
+    "episode": 30,
+    "timecode": "29:22",
+    "start": 1762,
+    "end": 1763.5,
+    "es": "Me llamó la atención.",
+    "hy": "Իմ ուշադրությունը գրավեց։"
+  },
+  {
+    "id": "c30-0617",
+    "episode": 30,
+    "timecode": "29:23",
+    "start": 1763,
+    "end": 1765,
+    "es": "¿De qué procedencia es?",
+    "hy": "Որտեղի՞ց է նա։"
+  },
+  {
+    "id": "c30-0618",
+    "episode": 30,
+    "timecode": "29:25",
+    "start": 1765,
+    "end": 1767,
+    "es": "¿Perdón?",
+    "hy": "Ներեցե՞ք։"
+  },
+  {
+    "id": "c30-0619",
+    "episode": 30,
+    "timecode": "29:27",
+    "start": 1767,
+    "end": 1768.5,
+    "es": "No, no.",
+    "hy": "Ոչ, ոչ։"
+  },
+  {
+    "id": "c30-0620",
+    "episode": 30,
+    "timecode": "29:28",
+    "start": 1768,
+    "end": 1769.5,
+    "es": "¿Por el nombre dice?",
+    "hy": "Անվա՞ն պատճառով եք հարցնում։"
+  },
+  {
+    "id": "c30-0621",
+    "episode": 30,
+    "timecode": "29:29",
+    "start": 1769,
+    "end": 1770,
+    "es": "Claro.",
+    "hy": "Իհարկե։"
+  },
+  {
+    "id": "c30-0622",
+    "episode": 30,
+    "timecode": "29:29",
+    "start": 1770,
+    "end": 1771,
+    "es": "No es un nombre.",
+    "hy": "Դա անուն չէ։"
+  },
+  {
+    "id": "c30-0623",
+    "episode": 30,
+    "timecode": "29:31",
+    "start": 1771,
+    "end": 1773,
+    "es": "Es un apodo.",
+    "hy": "Մականուն է։"
+  },
+  {
+    "id": "c30-0624",
+    "episode": 30,
+    "timecode": "29:33",
+    "start": 1773,
+    "end": 1779.5,
+    "es": "Su verdadero nombre es Adelina.",
+    "hy": "Նրա իրական անունը Ադելինա է։"
+  },
+  {
+    "id": "c30-0625",
+    "episode": 30,
+    "timecode": "29:41",
+    "start": 1781,
+    "end": 1783,
+    "es": "Vos no sabés lo que yo amé a esa mujer.",
+    "hy": "Դու չես պատկերացնում՝ որքան եմ սիրել այդ կնոջը։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0626",
+    "episode": 30,
+    "timecode": "29:43",
+    "start": 1783,
+    "end": 1789.5,
+    "es": "La quería con toda el alma.",
+    "hy": "Ամբողջ հոգով էի սիրում նրան։"
+  },
+  {
+    "id": "c30-0627",
+    "episode": 30,
+    "timecode": "29:50",
+    "start": 1790,
+    "end": 1795,
+    "es": "Cómo la amaba.",
+    "hy": "Ինչպե՜ս էի սիրում նրան։"
+  },
+  {
+    "id": "c30-0628",
+    "episode": 30,
+    "timecode": "29:55",
+    "start": 1795,
+    "end": 1797,
+    "es": "¿Y la canción de Alain Delon?",
+    "hy": "Իսկ Ալեն Դելոնի ե՞րգը։"
+  },
+  {
+    "id": "c30-0629",
+    "episode": 30,
+    "timecode": "29:57",
+    "start": 1797,
+    "end": 1802,
+    "es": "Alain Delon, ¿canta?",
+    "hy": "Ալեն Դելոնը երգո՞ւմ է։"
+  },
+  {
+    "id": "c30-0630",
+    "episode": 30,
+    "timecode": "30:02",
+    "start": 1802,
+    "end": 1805,
+    "es": "Y había un tema que fue un exitazo, este...",
+    "hy": "Եվ մի երգ կար, որը մեծ հիթ էր..."
+  },
+  {
+    "id": "c30-0631",
+    "episode": 30,
+    "timecode": "30:05",
+    "start": 1805,
+    "end": 1811.5,
+    "es": "«Leticia, je ne sais pas...»",
+    "hy": "«Լետիսիա, ես չգիտեմ...»"
+  },
+  {
+    "id": "c30-0632",
+    "episode": 30,
+    "timecode": "30:14",
+    "start": 1814,
+    "end": 1817,
+    "es": "...decía en vez de Leticia.",
+    "hy": "...ասում էր Լետիսիայի փոխարեն։"
+  },
+  {
+    "id": "c30-0633",
+    "episode": 30,
+    "timecode": "30:17",
+    "start": 1817,
+    "end": 1819,
+    "es": "Por favor, ni digan ese nombre.",
+    "hy": "Խնդրում եմ, այդ անունը նույնիսկ մի տվեք։"
+  },
+  {
+    "id": "c30-0634",
+    "episode": 30,
+    "timecode": "30:19",
+    "start": 1819,
+    "end": 1821,
+    "es": "¿Por qué no?",
+    "hy": "Ինչո՞ւ ոչ։"
+  },
+  {
+    "id": "c30-0635",
+    "episode": 30,
+    "timecode": "30:21",
+    "start": 1821,
+    "end": 1823,
+    "es": "Porque ese era el nombre de la cretina de mi vieja.",
+    "hy": "Որովհետև դա իմ անսիրտ մոր անունն էր։"
+  },
+  {
+    "id": "c30-0636",
+    "episode": 30,
+    "timecode": "30:23",
+    "start": 1823,
+    "end": 1825,
+    "es": "Eh, no se habla así de una madre.",
+    "hy": "Հե՛յ, մոր մասին այդպես չեն խոսում։"
+  },
+  {
+    "id": "c30-0637",
+    "episode": 30,
+    "timecode": "30:25",
+    "start": 1825,
+    "end": 1826.5,
+    "es": "Ah, ¿no?",
+    "hy": "Այո՞, ո՞չ։"
+  },
+  {
+    "id": "c30-0638",
+    "episode": 30,
+    "timecode": "30:26",
+    "start": 1826,
+    "end": 1830,
+    "es": "A ver, Rocky, ¿vos cómo llamarías a una mujer que abandona a su hija de ocho años para irse con un...",
+    "hy": "Տեսնենք, Ռոկի, դու ինչպե՞ս կանվանեիր մի կնոջ, որը լքում է իր ութ տարեկան աղջկան՝ գնալու մի...",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0639",
+    "episode": 30,
+    "timecode": "30:30",
+    "start": 1830,
+    "end": 1836.5,
+    "es": "...tipo?",
+    "hy": "...տղամարդու հետ։"
+  },
+  {
+    "id": "c30-0640",
+    "episode": 30,
+    "timecode": "30:38",
+    "start": 1838,
+    "end": 1840,
+    "es": "Dale, el tío Damián está de novio.",
+    "hy": "Արի, քեռի Դամիանը ընկերուհի ունի։"
+  },
+  {
+    "id": "c30-0641",
+    "episode": 30,
+    "timecode": "30:40",
+    "start": 1840,
+    "end": 1842,
+    "es": "¿Que tiene novia?",
+    "hy": "Ընկերուհի՞ ունի։"
+  },
+  {
+    "id": "c30-0642",
+    "episode": 30,
+    "timecode": "30:42",
+    "start": 1842,
+    "end": 1843.5,
+    "es": "Sí.",
+    "hy": "Այո։"
+  },
+  {
+    "id": "c30-0643",
+    "episode": 30,
+    "timecode": "30:43",
+    "start": 1843,
+    "end": 1844.5,
+    "es": "Sí, la trajo para presentarla acá.",
+    "hy": "Այո, բերել էր այստեղ՝ ծանոթացնելու։"
+  },
+  {
+    "id": "c30-0644",
+    "episode": 30,
+    "timecode": "30:44",
+    "start": 1844,
+    "end": 1847,
+    "es": "No, no es su novia, es su amiga.",
+    "hy": "Ոչ, ընկերուհին չէ, պարզապես ծանոթ ընկեր է։"
+  },
+  {
+    "id": "c30-0645",
+    "episode": 30,
+    "timecode": "30:47",
+    "start": 1847,
+    "end": 1848.5,
+    "es": "Qué raro.",
+    "hy": "Ի՜նչ տարօրինակ է։"
+  },
+  {
+    "id": "c30-0646",
+    "episode": 30,
+    "timecode": "30:48",
+    "start": 1848,
+    "end": 1850,
+    "es": "Damián jamás trajo una amiga a casa.",
+    "hy": "Դամիանը երբեք տուն ընկերուհի չի բերել։"
+  },
+  {
+    "id": "c30-0647",
+    "episode": 30,
+    "timecode": "30:50",
+    "start": 1850,
+    "end": 1852,
+    "es": "Por eso te digo, es su novia.",
+    "hy": "Դրա համար եմ քեզ ասում՝ իր սիրածն է։"
+  },
+  {
+    "id": "c30-0648",
+    "episode": 30,
+    "timecode": "30:52",
+    "start": 1852,
+    "end": 1854,
+    "es": "Papá, te quiero hacer una pregunta.",
+    "hy": "Հայրիկ, ուզում եմ քեզ մի հարց տալ։"
+  },
+  {
+    "id": "c30-0649",
+    "episode": 30,
+    "timecode": "30:54",
+    "start": 1854,
+    "end": 1855.5,
+    "es": "¡Uf!",
+    "hy": "Ու՜ֆ։"
+  },
+  {
+    "id": "c30-0650",
+    "episode": 30,
+    "timecode": "30:55",
+    "start": 1855,
+    "end": 1857,
+    "es": "¡Qué novedad hay ahora!",
+    "hy": "Հիմա էլ ի՞նչ նորություն կա։"
+  },
+  {
+    "id": "c30-0651",
+    "episode": 30,
+    "timecode": "30:57",
+    "start": 1857,
+    "end": 1858.5,
+    "es": "¿Por qué se fue Milagros?",
+    "hy": "Ինչո՞ւ հեռացավ Միլագրոսը։"
+  },
+  {
+    "id": "c30-0652",
+    "episode": 30,
+    "timecode": "30:58",
+    "start": 1858,
+    "end": 1859.5,
+    "es": "¿Se fue Milagros?",
+    "hy": "Միլագրոսը հեռացա՞վ։"
+  },
+  {
+    "id": "c30-0653",
+    "episode": 30,
+    "timecode": "30:59",
+    "start": 1859,
+    "end": 1861,
+    "es": "Ay, no lo puedo creer, hay que festejarlo, mami.",
+    "hy": "Ա՜յ, չեմ կարողանում հավատալ, պետք է տոնենք դա, մամի։",
+    "note": "«No puedo creerlo» — Չեմ կարող հավատալ։"
+  },
+  {
+    "id": "c30-0654",
+    "episode": 30,
+    "timecode": "31:01",
+    "start": 1861,
+    "end": 1862.5,
+    "es": "¿Te podés callar, Victoria?",
+    "hy": "Կարո՞ղ ես լռել, Վիկտորիա։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0655",
+    "episode": 30,
+    "timecode": "31:02",
+    "start": 1862,
+    "end": 1864,
+    "es": "¿Por qué me tengo que callar?",
+    "hy": "Ինչո՞ւ պետք է լռեմ։"
+  },
+  {
+    "id": "c30-0656",
+    "episode": 30,
+    "timecode": "31:04",
+    "start": 1864,
+    "end": 1864.75,
+    "es": "¿Eh?",
+    "hy": "Հը՞։"
+  },
+  {
+    "id": "c30-0657",
+    "episode": 30,
+    "timecode": "31:04",
+    "start": 1864.75,
+    "end": 1865.5,
+    "es": "No sé.",
+    "hy": "Չգիտեմ։"
+  },
+  {
+    "id": "c30-0658",
+    "episode": 30,
+    "timecode": "31:05",
+    "start": 1865,
+    "end": 1866.5,
+    "es": "¿Por qué?",
+    "hy": "Ինչո՞ւ։"
+  },
+  {
+    "id": "c30-0659",
+    "episode": 30,
+    "timecode": "31:06",
+    "start": 1866,
+    "end": 1870,
+    "es": "¿Qué interés tenés en esa chica vos?",
+    "hy": "Ի՞նչ հետաքրքրություն ունես դու այդ աղջկա հանդեպ։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0660",
+    "episode": 30,
+    "timecode": "31:10",
+    "start": 1870,
+    "end": 1872,
+    "es": "Tocan timbre, a ver si es la chirusa que se arrepentió y vuelve.",
+    "hy": "Զանգը հնչեց, տեսնես այդ լկտի աղջիկն է փոշմանել ու վերադառնում։",
+    "note": "«Chirusa» (արգենտինյան խոսակցական) — Անտաշ կամ լկտի աղջիկ (նվաստացուցիչ երանգով)։"
+  },
+  {
+    "id": "c30-0661",
+    "episode": 30,
+    "timecode": "31:12",
+    "start": 1872,
+    "end": 1874,
+    "es": "Qué tarada, qué tarada que sos.",
+    "hy": "Ի՜նչ հիմար ես, ի՜նչ հիմար ես դու։",
+    "note": "«Tarado/a» (արգենտինյան խոսակցական) — Հիմար, անխելք։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0662",
+    "episode": 30,
+    "timecode": "31:14",
+    "start": 1874,
+    "end": 1875.5,
+    "es": "¿Por qué me tratás así, nene?",
+    "hy": "Ինչո՞ւ ես ինձ այդպես վերաբերվում, տղա։"
+  },
+  {
+    "id": "c30-0663",
+    "episode": 30,
+    "timecode": "31:15",
+    "start": 1875,
+    "end": 1877,
+    "es": "¿Ves, mamá, cómo se pone por defender a la chirusa esa?",
+    "hy": "Տեսնո՞ւմ ես, մամա, ոնց է բորբոքվում այդ աղջկան պաշտպանելու համար։",
+    "note": "«Chirusa» (արգենտինյան խոսակցական) — Անտաշ կամ լկտի աղջիկ (նվաստացուցիչ երանգով)։"
+  },
+  {
+    "id": "c30-0664",
+    "episode": 30,
+    "timecode": "31:17",
+    "start": 1877,
+    "end": 1878.5,
+    "es": "Cierto, Ivo...",
+    "hy": "Ճիշտ է, Իվո..."
+  },
+  {
+    "id": "c30-0665",
+    "episode": 30,
+    "timecode": "31:18",
+    "start": 1878,
+    "end": 1880,
+    "es": "¿Por qué defendés a esa chica en vez de a tu hermana?",
+    "hy": "Ինչո՞ւ ես այդ աղջկան պաշտպանում քրոջդ փոխարեն։"
+  },
+  {
+    "id": "c30-0666",
+    "episode": 30,
+    "timecode": "31:20",
+    "start": 1880,
+    "end": 1881.5,
+    "es": "No la estoy defendiendo.",
+    "hy": "Ես նրան չեմ պաշտպանում։"
+  },
+  {
+    "id": "c30-0667",
+    "episode": 30,
+    "timecode": "31:21",
+    "start": 1881,
+    "end": 1884,
+    "es": "Quiero saber si alguien me puede contestar por qué se fue.",
+    "hy": "Ուզում եմ իմանալ՝ որևէ մեկը կարո՞ղ է ինձ պատասխանել, թե ինչու նա հեռացավ։"
+  },
+  {
+    "id": "c30-0668",
+    "episode": 30,
+    "timecode": "31:24",
+    "start": 1884,
+    "end": 1885.5,
+    "es": "No, no, no.",
+    "hy": "Ոչ, ոչ, ոչ։"
+  },
+  {
+    "id": "c30-0669",
+    "episode": 30,
+    "timecode": "31:25",
+    "start": 1885,
+    "end": 1886.5,
+    "es": "Solo se fue.",
+    "hy": "Պարզապես հեռացավ։"
+  },
+  {
+    "id": "c30-0670",
+    "episode": 30,
+    "timecode": "31:26",
+    "start": 1886,
+    "end": 1887.5,
+    "es": "Nada.",
+    "hy": "Ոչինչ։"
+  },
+  {
+    "id": "c30-0671",
+    "episode": 30,
+    "timecode": "31:27",
+    "start": 1887,
+    "end": 1888.5,
+    "es": "No está.",
+    "hy": "Այստեղ չէ։"
+  },
+  {
+    "id": "c30-0672",
+    "episode": 30,
+    "timecode": "31:28",
+    "start": 1888,
+    "end": 1889.5,
+    "es": "Ya te dije que no está, nene.",
+    "hy": "Արդեն քեզ ասացի, որ այստեղ չէ, տղա ջան։"
+  },
+  {
+    "id": "c30-0673",
+    "episode": 30,
+    "timecode": "31:29",
+    "start": 1889,
+    "end": 1891,
+    "es": "Pero si yo mismo la acompañé hasta la esquina.",
+    "hy": "Բայց չէ՞ որ ես ինքս նրան մինչև անկյուն ուղեկցեցի։"
+  },
+  {
+    "id": "c30-0674",
+    "episode": 30,
+    "timecode": "31:31",
+    "start": 1891,
+    "end": 1892.5,
+    "es": "Pero no está.",
+    "hy": "Բայց չկա։"
+  },
+  {
+    "id": "c30-0675",
+    "episode": 30,
+    "timecode": "31:32",
+    "start": 1892,
+    "end": 1895,
+    "es": "Se fue, la echaron.",
+    "hy": "Գնաց, նրան հեռացրին։"
+  },
+  {
+    "id": "c30-0676",
+    "episode": 30,
+    "timecode": "31:35",
+    "start": 1895,
+    "end": 1898,
+    "es": "Seguro vos la echaste.",
+    "hy": "Հաստատ դու ես նրան հեռացրել։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0677",
+    "episode": 30,
+    "timecode": "31:38",
+    "start": 1898,
+    "end": 1899.5,
+    "es": "¡Nene!",
+    "hy": "Տղա՛։"
+  },
+  {
+    "id": "c30-0678",
+    "episode": 30,
+    "timecode": "31:39",
+    "start": 1899,
+    "end": 1900.5,
+    "es": "¡Nene!",
+    "hy": "Տղա՛։"
+  },
+  {
+    "id": "c30-0679",
+    "episode": 30,
+    "timecode": "31:40",
+    "start": 1900,
+    "end": 1901.5,
+    "es": "¿Adónde vas?",
+    "hy": "Ո՞ւր ես գնում։"
+  },
+  {
+    "id": "c30-0680",
+    "episode": 30,
+    "timecode": "31:41",
+    "start": 1901,
+    "end": 1902.5,
+    "es": "¡Nene!",
+    "hy": "Տղա՛։"
+  },
+  {
+    "id": "c30-0681",
+    "episode": 30,
+    "timecode": "31:42",
+    "start": 1902,
+    "end": 1904,
+    "es": "¡Nene!",
+    "hy": "Տղա՛։"
+  },
+  {
+    "id": "c30-0682",
+    "episode": 30,
+    "timecode": "31:44",
+    "start": 1904,
+    "end": 1910.5,
+    "es": "Seguro que la echó el guacho ese.",
+    "hy": "Հաստատ այդ անսիրտն է նրան հեռացրել։"
+  },
+  {
+    "id": "c30-0683",
+    "episode": 30,
+    "timecode": "31:53",
+    "start": 1913,
+    "end": 1919.5,
+    "es": "Y...",
+    "hy": "Եվ...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0684",
+    "episode": 30,
+    "timecode": "32:05",
+    "start": 1925,
+    "end": 1930,
+    "es": "¿Qué querés entrar para hacerle algo, no, degenerado?",
+    "hy": "Ուզում ես ներս մտնել, որ մի վատ բան անես, չէ՞, այլասերված։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0685",
+    "episode": 30,
+    "timecode": "32:10",
+    "start": 1930,
+    "end": 1936.5,
+    "es": "Amiga...",
+    "hy": "Ընկերուհի..."
+  },
+  {
+    "id": "c30-0686",
+    "episode": 30,
+    "timecode": "32:22",
+    "start": 1942,
+    "end": 1948.5,
+    "es": "[Música de fondo]",
+    "hy": "[Ֆոնային երաժշտություն]",
+    "unclear": true
+  },
+  {
+    "id": "c30-0687",
+    "episode": 30,
+    "timecode": "32:45",
+    "start": 1965,
+    "end": 1967,
+    "es": "Hay que felicitar a Socorro.",
+    "hy": "Պետք է շնորհավորել Սոկոռոյին։"
+  },
+  {
+    "id": "c30-0688",
+    "episode": 30,
+    "timecode": "32:47",
+    "start": 1967,
+    "end": 1969,
+    "es": "¡Cómo voy a engordar en esta casa!",
+    "hy": "Ո՜նց եմ գիրանալու այս տանը։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0689",
+    "episode": 30,
+    "timecode": "32:49",
+    "start": 1969,
+    "end": 1972,
+    "es": "Es una maravilla de la cocina.",
+    "hy": "Նա խոհանոցի հրաշք է։"
+  },
+  {
+    "id": "c30-0690",
+    "episode": 30,
+    "timecode": "32:52",
+    "start": 1972,
+    "end": 1974,
+    "es": "Realmente es una cena para festejar.",
+    "hy": "Իսկապես տոնական ընթրիք է։"
+  },
+  {
+    "id": "c30-0691",
+    "episode": 30,
+    "timecode": "32:54",
+    "start": 1974,
+    "end": 1976,
+    "es": "Qué amoroso, Bernardo.",
+    "hy": "Ի՜նչ սիրալիր ես, Բեռնարդո։"
+  },
+  {
+    "id": "c30-0692",
+    "episode": 30,
+    "timecode": "32:56",
+    "start": 1976,
+    "end": 1977.5,
+    "es": "¿Cómo «para festejar»?",
+    "hy": "Ինչպե՞ս թե «տոնելու համար»։"
+  },
+  {
+    "id": "c30-0693",
+    "episode": 30,
+    "timecode": "32:57",
+    "start": 1977,
+    "end": 1979,
+    "es": "¿No te enteraste?",
+    "hy": "Չե՞ս իմացել։"
+  },
+  {
+    "id": "c30-0694",
+    "episode": 30,
+    "timecode": "32:59",
+    "start": 1979,
+    "end": 1980.5,
+    "es": "No.",
+    "hy": "Ոչ։"
+  },
+  {
+    "id": "c30-0695",
+    "episode": 30,
+    "timecode": "33:00",
+    "start": 1980,
+    "end": 1982,
+    "es": "Se fue la chirusa, mi amor.",
+    "hy": "Այդ լկտի աղջիկը հեռացավ, սիրելիս։",
+    "note": "«Chirusa» (արգենտինյան խոսակցական) — Անտաշ կամ լկտի աղջիկ (նվաստացուցիչ երանգով)։"
+  },
+  {
+    "id": "c30-0696",
+    "episode": 30,
+    "timecode": "33:02",
+    "start": 1982,
+    "end": 1984,
+    "es": "¡No!",
+    "hy": "Չի կարող լինել։"
+  },
+  {
+    "id": "c30-0697",
+    "episode": 30,
+    "timecode": "33:04",
+    "start": 1984,
+    "end": 1986,
+    "es": "¿Pero que se fue Milagros?",
+    "hy": "Ի՞նչ է, Միլագրոսը հեռացա՞վ։"
+  },
+  {
+    "id": "c30-0698",
+    "episode": 30,
+    "timecode": "33:06",
+    "start": 1986,
+    "end": 1986.75,
+    "es": "Bueno...",
+    "hy": "Դե..."
+  },
+  {
+    "id": "c30-0699",
+    "episode": 30,
+    "timecode": "33:06",
+    "start": 1986.75,
+    "end": 1987.5,
+    "es": "Sí, sí, es así.",
+    "hy": "Այո, այո, այդպես է։"
+  },
+  {
+    "id": "c30-0700",
+    "episode": 30,
+    "timecode": "33:07",
+    "start": 1987,
+    "end": 1989,
+    "es": "Pero, este...",
+    "hy": "Բայց, այս..."
+  },
+  {
+    "id": "c30-0701",
+    "episode": 30,
+    "timecode": "33:09",
+    "start": 1989,
+    "end": 1990.5,
+    "es": "Cambiando de tema...",
+    "hy": "Թեման փոխելով..."
+  },
+  {
+    "id": "c30-0702",
+    "episode": 30,
+    "timecode": "33:10",
+    "start": 1990,
+    "end": 1991.5,
+    "es": "Me dijeron que estás de novio, ¿sí?",
+    "hy": "Ինձ ասացին, որ ընկերուհի ունես, այո՞։"
+  },
+  {
+    "id": "c30-0703",
+    "episode": 30,
+    "timecode": "33:11",
+    "start": 1991,
+    "end": 1995,
+    "es": "Bueno, yo los dejo.",
+    "hy": "Լավ, ես ձեզ թողնում եմ։"
+  },
+  {
+    "id": "c30-0704",
+    "episode": 30,
+    "timecode": "33:15",
+    "start": 1995,
+    "end": 1996,
+    "es": "¿Qué?",
+    "hy": "Ի՞նչ։"
+  },
+  {
+    "id": "c30-0705",
+    "episode": 30,
+    "timecode": "33:15",
+    "start": 1996,
+    "end": 1997,
+    "es": "¿Ahora vas a salir a esta hora?",
+    "hy": "Հիմա՞ ես դուրս գալիս այս ժամին։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0706",
+    "episode": 30,
+    "timecode": "33:17",
+    "start": 1997,
+    "end": 1999,
+    "es": "Sí, mi amor, no te olvides que hoy es noche de Reyes,",
+    "hy": "Այո, սիրելիս, մի մոռացիր, որ այսօր Մոգերի գիշերն է,"
+  },
+  {
+    "id": "c30-0707",
+    "episode": 30,
+    "timecode": "33:19",
+    "start": 1999,
+    "end": 2001,
+    "es": "así que no te olvides de poner los zapatitos.",
+    "hy": "այնպես որ մի մոռացիր կոշիկներդ դնել։"
+  },
+  {
+    "id": "c30-0708",
+    "episode": 30,
+    "timecode": "33:21",
+    "start": 2001,
+    "end": 2003,
+    "es": "¿Están abiertos los shoppings toda la noche?",
+    "hy": "Առևտրի կենտրոնները ամբողջ գիշեր բա՞ց են։"
+  },
+  {
+    "id": "c30-0709",
+    "episode": 30,
+    "timecode": "33:23",
+    "start": 2003,
+    "end": 2004,
+    "es": "Algunos, ¿sabés?",
+    "hy": "Ոմանք՝ այո, գիտե՞ս։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0710",
+    "episode": 30,
+    "timecode": "33:23",
+    "start": 2004,
+    "end": 2005,
+    "es": "No, no.",
+    "hy": "Ոչ, ոչ։"
+  },
+  {
+    "id": "c30-0711",
+    "episode": 30,
+    "timecode": "33:25",
+    "start": 2005,
+    "end": 2007,
+    "es": "Dale un beso de armada... [Fragmento coloquial]",
+    "hy": "Համբուրիր նրան... [Խոսակցական հատված]",
+    "unclear": true
+  },
+  {
+    "id": "c30-0712",
+    "episode": 30,
+    "timecode": "33:27",
+    "start": 2007,
+    "end": 2009,
+    "es": "¡Uy, qué onda!",
+    "hy": "Օ՜յ, ի՜նչ կայֆ է։"
+  },
+  {
+    "id": "c30-0713",
+    "episode": 30,
+    "timecode": "33:29",
+    "start": 2009,
+    "end": 2012,
+    "es": "¿Vas a ver que te va a regalar un osito de peluche?",
+    "hy": "Կտեսնես՝ քեզ փափուկ արջուկ է նվիրելու։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0714",
+    "episode": 30,
+    "timecode": "33:32",
+    "start": 2012,
+    "end": 2014,
+    "es": "¿Por qué un osito de peluche?",
+    "hy": "Ինչո՞ւ փափուկ արջուկ։"
+  },
+  {
+    "id": "c30-0715",
+    "episode": 30,
+    "timecode": "33:34",
+    "start": 2014,
+    "end": 2016,
+    "es": "Ay, tío, porque todos los hombres son iguales.",
+    "hy": "Ա՜յ, քեռի, որովհետև բոլոր տղամարդիկ նույնն են։"
+  },
+  {
+    "id": "c30-0716",
+    "episode": 30,
+    "timecode": "33:36",
+    "start": 2016,
+    "end": 2018,
+    "es": "¿Qué va a regalar, una pulserita?",
+    "hy": "Ի՞նչ է նվիրելու, մի ապարանջա՞ն։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0717",
+    "episode": 30,
+    "timecode": "33:38",
+    "start": 2018,
+    "end": 2018.75,
+    "es": "No.",
+    "hy": "Ոչ։"
+  },
+  {
+    "id": "c30-0718",
+    "episode": 30,
+    "timecode": "33:38",
+    "start": 2018.75,
+    "end": 2019.5,
+    "es": "¿Un osito de peluche?",
+    "hy": "Փափուկ արջո՞ւկ։"
+  },
+  {
+    "id": "c30-0719",
+    "episode": 30,
+    "timecode": "33:39",
+    "start": 2019,
+    "end": 2025.5,
+    "es": "¿Qué novia no tiene cinco ositos de peluche en su haber?",
+    "hy": "Ո՞ր ընկերուհին իր հավաքածուում հինգ փափուկ արջուկ չունի։"
+  },
+  {
+    "id": "c30-0720",
+    "episode": 30,
+    "timecode": "33:46",
+    "start": 2026,
+    "end": 2027.5,
+    "es": "¡Vení!",
+    "hy": "Արի՛։"
+  },
+  {
+    "id": "c30-0721",
+    "episode": 30,
+    "timecode": "33:47",
+    "start": 2027,
+    "end": 2030,
+    "es": "Dale, vení a poner tus zapatillas acá, al lado de las mías.",
+    "hy": "Արի, սպորտային կոշիկներդ դիր այստեղ՝ իմ կողքին։"
+  },
+  {
+    "id": "c30-0722",
+    "episode": 30,
+    "timecode": "33:50",
+    "start": 2030,
+    "end": 2033,
+    "es": "No.",
+    "hy": "Ո՛չ։"
+  },
+  {
+    "id": "c30-0723",
+    "episode": 30,
+    "timecode": "33:53",
+    "start": 2033,
+    "end": 2034.5,
+    "es": "Dale.",
+    "hy": "Դե արի։"
+  },
+  {
+    "id": "c30-0724",
+    "episode": 30,
+    "timecode": "33:54",
+    "start": 2034,
+    "end": 2036,
+    "es": "Para airearlas, como decís vos, por lo menos.",
+    "hy": "Գոնե օդափոխելու համար, ինչպես դու ես ասում։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0725",
+    "episode": 30,
+    "timecode": "33:56",
+    "start": 2036,
+    "end": 2037.5,
+    "es": "¡No!",
+    "hy": "Ո՛չ։"
+  },
+  {
+    "id": "c30-0726",
+    "episode": 30,
+    "timecode": "33:57",
+    "start": 2037,
+    "end": 2043,
+    "es": "Te dije que no quiero.",
+    "hy": "Քեզ ասացի, որ չեմ ուզում։"
+  },
+  {
+    "id": "c30-0727",
+    "episode": 30,
+    "timecode": "34:03",
+    "start": 2043,
+    "end": 2045,
+    "es": "Ni la esperanza de recibir un regalo quiero tener hoy.",
+    "hy": "Այսօր նույնիսկ նվեր ստանալու հույս չեմ ուզում ունենալ։"
+  },
+  {
+    "id": "c30-0728",
+    "episode": 30,
+    "timecode": "34:05",
+    "start": 2045,
+    "end": 2047,
+    "es": "Total...",
+    "hy": "Միևնույն է..."
+  },
+  {
+    "id": "c30-0729",
+    "episode": 30,
+    "timecode": "34:07",
+    "start": 2047,
+    "end": 2048.5,
+    "es": "¿Pa' qué, si los camellos nunca pasan por acá?",
+    "hy": "Ինչի՞ համար, եթե ուղտերը երբեք այստեղով չեն անցնում։"
+  },
+  {
+    "id": "c30-0730",
+    "episode": 30,
+    "timecode": "34:08",
+    "start": 2048,
+    "end": 2050,
+    "es": "No las pongo nada.",
+    "hy": "Ընդհանրապես չեմ դնելու։"
+  },
+  {
+    "id": "c30-0731",
+    "episode": 30,
+    "timecode": "34:10",
+    "start": 2050,
+    "end": 2051.5,
+    "es": "No seas pesimista.",
+    "hy": "Հոռետես մի եղիր։",
+    "grammar": "Imperativo negativo — Արգելական հրամայական, որը կազմվում է «no + Presente de subjuntivo» բանաձևով։"
+  },
+  {
+    "id": "c30-0732",
+    "episode": 30,
+    "timecode": "34:11",
+    "start": 2051,
+    "end": 2055,
+    "es": "Gloria...",
+    "hy": "Գլորիա..."
+  },
+  {
+    "id": "c30-0733",
+    "episode": 30,
+    "timecode": "34:15",
+    "start": 2055,
+    "end": 2057,
+    "es": "...jamás...",
+    "hy": "...երբեք..."
+  },
+  {
+    "id": "c30-0734",
+    "episode": 30,
+    "timecode": "34:17",
+    "start": 2057,
+    "end": 2060,
+    "es": "...recibí un regalo de los Reyes.",
+    "hy": "...Մոգերից նվեր չեմ ստացել։"
+  },
+  {
+    "id": "c30-0735",
+    "episode": 30,
+    "timecode": "34:20",
+    "start": 2060,
+    "end": 2064,
+    "es": "Nunca en mi vida me dejaron nada.",
+    "hy": "Կյանքումս երբեք ինձ ոչինչ չեն թողել։"
+  },
+  {
+    "id": "c30-0736",
+    "episode": 30,
+    "timecode": "34:24",
+    "start": 2064,
+    "end": 2066,
+    "es": "Mirá que les he dejado el pastito,",
+    "hy": "Տես՝ խոտ էլ եմ թողել նրանց համար,"
+  },
+  {
+    "id": "c30-0737",
+    "episode": 30,
+    "timecode": "34:26",
+    "start": 2066,
+    "end": 2070,
+    "es": "el agua, pero nunca venían por acá.",
+    "hy": "ջուր էլ, բայց երբեք այստեղ չեն եկել։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0738",
+    "episode": 30,
+    "timecode": "34:30",
+    "start": 2070,
+    "end": 2074,
+    "es": "Siempre hacían escala en la casa de los chicos ricos.",
+    "hy": "Միշտ կանգ էին առնում հարուստ երեխաների տանը։"
+  },
+  {
+    "id": "c30-0739",
+    "episode": 30,
+    "timecode": "34:34",
+    "start": 2074,
+    "end": 2078,
+    "es": "Cuando los zapatitos son caros te dejan un montón de cosas.",
+    "hy": "Երբ կոշիկները թանկարժեք են, մի լիքը բան են թողնում։"
+  },
+  {
+    "id": "c30-0740",
+    "episode": 30,
+    "timecode": "34:38",
+    "start": 2078,
+    "end": 2081,
+    "es": "Si no, chupate un clavo.",
+    "hy": "Իսկ եթե ոչ՝ դատարկաձեռն ես մնում։",
+    "note": "«Chupate un clavo» (արգենտինյան խոսակցական) — Դատարկաձեռն մնալ, ոչինչ չստանալ։"
+  },
+  {
+    "id": "c30-0741",
+    "episode": 30,
+    "timecode": "34:41",
+    "start": 2081,
+    "end": 2084,
+    "es": "Te pido por favor, hacelo por mí.",
+    "hy": "Խնդրում եմ քեզ, իմ սիրուն արա։",
+    "grammar": "Voseo argentino — Արգենտինյան «vos» դերանունն ու նրա բայական ձևերը (օրինակ՝ vos tenés, querés, mirá, vení, decime)։"
+  },
+  {
+    "id": "c30-0742",
+    "episode": 30,
+    "timecode": "34:44",
+    "start": 2084,
+    "end": 2085.5,
+    "es": "Tengo la ilusión de que, no sé...",
+    "hy": "Հույս ու երազանք ունեմ, որ չգիտեմ..."
+  },
+  {
+    "id": "c30-0743",
+    "episode": 30,
+    "timecode": "34:45",
+    "start": 2085,
+    "end": 2090,
+    "es": "...pero de verdad, no perdés nada...",
+    "hy": "...բայց իսկապես, ոչինչ չես կորցնում..."
+  },
+  {
+    "id": "c30-0744",
+    "episode": 30,
+    "timecode": "34:50",
+    "start": 2090,
+    "end": 2093,
+    "es": "¿Qué se pierde, no?",
+    "hy": "Ի՞նչ է կորչում, չէ՞։"
+  },
+  {
+    "id": "c30-0745",
+    "episode": 30,
+    "timecode": "34:53",
+    "start": 2093,
+    "end": 2095,
+    "es": "Está bien, ingenua.",
+    "hy": "Լավ, միամիտ։"
+  },
+  {
+    "id": "c30-0746",
+    "episode": 30,
+    "timecode": "34:55",
+    "start": 2095,
+    "end": 2098,
+    "es": "Las voy a dejar por vos.",
+    "hy": "Քո պատճառով կթողնեմ։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0747",
+    "episode": 30,
+    "timecode": "34:58",
+    "start": 2098,
+    "end": 2101,
+    "es": "Pero vas a ver mañana tu esperanza...",
+    "hy": "Բայց վաղը կտեսնես քո հույսը...",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0748",
+    "episode": 30,
+    "timecode": "35:01",
+    "start": 2101,
+    "end": 2107,
+    "es": "...hecha pelota con tu suerte.",
+    "hy": "...ջարդուփշուր եղած քո բախտի հետ։",
+    "note": "«Hecho/a pelota» (արգենտինյան) — Ջարդուփշուր եղած, կործանված, շատ հոգնած։"
+  },
+  {
+    "id": "c30-0749",
+    "episode": 30,
+    "timecode": "35:07",
+    "start": 2107,
+    "end": 2112,
+    "es": "[Canción de fondo]",
+    "hy": "[Երգ՝ ֆոնին]",
+    "unclear": true
+  },
+  {
+    "id": "c30-0750",
+    "episode": 30,
+    "timecode": "35:12",
+    "start": 2112,
+    "end": 2117,
+    "es": "Y...",
+    "hy": "Եվ...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0751",
+    "episode": 30,
+    "timecode": "35:17",
+    "start": 2117,
+    "end": 2121,
+    "es": "A...",
+    "hy": "Ա...",
+    "unclear": true
+  },
+  {
+    "id": "c30-0752",
+    "episode": 30,
+    "timecode": "35:21",
+    "start": 2121,
+    "end": 2127.5,
+    "es": "[Canción de fondo]",
+    "hy": "[Երգ՝ ֆոնին]",
+    "unclear": true
+  },
+  {
+    "id": "c30-0753",
+    "episode": 30,
+    "timecode": "35:32",
+    "start": 2132,
+    "end": 2135,
+    "es": "Cuando la puerta...",
+    "hy": "Երբ դուռը..."
+  },
+  {
+    "id": "c30-0754",
+    "episode": 30,
+    "timecode": "35:35",
+    "start": 2135,
+    "end": 2141.5,
+    "es": "...justo cuando te pedía un poco más.",
+    "hy": "...հենց այն պահին, երբ քեզանից մի քիչ ավելին էի խնդրում։"
+  },
+  {
+    "id": "c30-0755",
+    "episode": 30,
+    "timecode": "35:42",
+    "start": 2142,
+    "end": 2145,
+    "es": "El miedo te alejó...",
+    "hy": "Վախը քեզ հեռացրեց..."
+  },
+  {
+    "id": "c30-0756",
+    "episode": 30,
+    "timecode": "35:45",
+    "start": 2145,
+    "end": 2148,
+    "es": "...del miedo...",
+    "hy": "...վախից..."
+  },
+  {
+    "id": "c30-0757",
+    "episode": 30,
+    "timecode": "35:48",
+    "start": 2148,
+    "end": 2151,
+    "es": "...sin respuesta.",
+    "hy": "...անպատասխան։"
+  },
+  {
+    "id": "c30-0758",
+    "episode": 30,
+    "timecode": "35:51",
+    "start": 2151,
+    "end": 2157.5,
+    "es": "Dejando un corazón herido...",
+    "hy": "Թողնելով վիրավոր սիրտ..."
+  },
+  {
+    "id": "c30-0759",
+    "episode": 30,
+    "timecode": "35:59",
+    "start": 2159,
+    "end": 2165.5,
+    "es": "Y ahora me muero de amor si no estás, me muero y no puedo esperar...",
+    "hy": "Եվ հիմա սիրուց մեռնում եմ, եթե դու չկաս, մեռնում եմ ու չեմ կարող սպասել..."
+  },
+  {
+    "id": "c30-0760",
+    "episode": 30,
+    "timecode": "36:07",
+    "start": 2167,
+    "end": 2173.5,
+    "es": "...para que vuelvas de nuevo aquí, junto a mí.",
+    "hy": "...որ նորից վերադառնաս այստեղ՝ իմ կողքին։",
+    "grammar": "Subjuntivo / Estilo indirecto — Ցանկություն, նպատակ կամ ուրիշի խոսքի փոխանցում (անուղղակի խոսք)։"
+  },
+  {
+    "id": "c30-0761",
+    "episode": 30,
+    "timecode": "36:19",
+    "start": 2179,
+    "end": 2181,
+    "es": "Sí, que lo sé, que dejé todo.",
+    "hy": "Այո, գիտեմ, որ ամեն ինչ թողեցի։"
+  },
+  {
+    "id": "c30-0762",
+    "episode": 30,
+    "timecode": "36:21",
+    "start": 2181,
+    "end": 2183,
+    "es": "¡Muchas gracias!",
+    "hy": "Շատ շնորհակալություն։"
+  },
+  {
+    "id": "c30-0763",
+    "episode": 30,
+    "timecode": "36:23",
+    "start": 2183,
+    "end": 2185,
+    "es": "No puede ser, Gloria.",
+    "hy": "Չի կարող լինել, Գլորիա։"
+  },
+  {
+    "id": "c30-0764",
+    "episode": 30,
+    "timecode": "36:25",
+    "start": 2185,
+    "end": 2187,
+    "es": "No puede ser, se equivocaron.",
+    "hy": "Չի կարող լինել, սխալվել են։"
+  },
+  {
+    "id": "c30-0765",
+    "episode": 30,
+    "timecode": "36:27",
+    "start": 2187,
+    "end": 2188.5,
+    "es": "¿Qué se van a equivocar?",
+    "hy": "Ի՞նչ պիտի սխալվեն։",
+    "grammar": "Ir a + infinitivo — Մոտ ապագա կամ հստակ մտադրություն արտահայտող կառույց։"
+  },
+  {
+    "id": "c30-0766",
+    "episode": 30,
+    "timecode": "36:28",
+    "start": 2188,
+    "end": 2189.5,
+    "es": "Mirá, esta tarjeta lo dice:",
+    "hy": "Նայիր, այս բացիկը գրում է."
+  },
+  {
+    "id": "c30-0767",
+    "episode": 30,
+    "timecode": "36:29",
+    "start": 2189,
+    "end": 2192,
+    "es": "«Para Milagros, los cuatro Reyes Magos».",
+    "hy": "«Միլագրոսին՝ չորս Մոգերից»։"
+  },
+  {
+    "id": "c30-0768",
+    "episode": 30,
+    "timecode": "36:32",
+    "start": 2192,
+    "end": 2195,
+    "es": "¡Magos!",
+    "hy": "Մոգե՛ր։"
+  },
+  {
+    "id": "c30-0769",
+    "episode": 30,
+    "timecode": "36:35",
+    "start": 2195,
+    "end": 2199,
+    "es": "¿Quién es el cuarto rey?",
+    "hy": "Ո՞վ է չորրորդ արքան։"
+  }
+]

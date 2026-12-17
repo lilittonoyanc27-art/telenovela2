@@ -1,0 +1,6 @@
+{
+  "name": "Muñeca Brava — Aprende español",
+  "description": "Plataforma interactiva para aprender español argentino con Muñeca Brava (Capítulos 29 y 30) con subtítulos en armenio, gramática, vocabulario y juegos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
